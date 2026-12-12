@@ -88,9 +88,9 @@ export function cardNet(b) {
 
 const PRESETS = [
   { id: "cast", name: "Cast vs length", x: "words", y: "nodes",
-    note: "Casts grow more slowly than books: roughly as length to the power 0.8 (r = 0.88), so doubling the length adds about 70% more characters." },
+    note: "Casts grow more slowly than books: roughly as length to the power 0.8 (r = 0.89), so doubling the length adds about 70% more characters." },
   { id: "degree", name: "Degree vs clustering", x: "mean_degree", y: "avg_clustering",
-    note: "Books where characters have more relationships also close more triangles (r = 0.65). Pride and Prejudice is the tightest social world; Les Misérables, the Odyssey and Moby Dick, full of characters met once, are the loosest." },
+    note: "Books where characters have more relationships also close more triangles (r = 0.65). Pride and Prejudice is the tightest social world; Les Misérables and Moby Dick, full of characters met once, are the loosest." },
   { id: "density", name: "Size vs density", x: "nodes", y: "density",
     note: "Density falls roughly as 1/n: characters keep a similar number of ties however big the cast. The line is ⟨k⟩ = 4.",
     ref: { f: (n) => 4 / (n - 1), label: "⟨k⟩ = 4" } },
@@ -98,7 +98,7 @@ const PRESETS = [
     note: "Path length grows only with the logarithm of the cast, and stays below a random graph's ln n / ln ⟨k⟩ at ⟨k⟩ = 4 (dashed line): a few protagonists link everyone.",
     ref: { f: (n) => Math.log(n) / Math.log(4), label: "random, ⟨k⟩ = 4" } },
   { id: "comm", name: "Communities", x: "nodes", y: "modularity",
-    note: "Bigger casts split into more separate circles (r = 0.74). Les Misérables scores highest, then the Sherlock Holmes stories and Don Quixote, where each adventure has its own cast; Pride and Prejudice is one close-knit circle." },
+    note: "Bigger casts split into more separate circles (r = 0.73). Les Misérables scores highest, then the Sherlock Holmes stories and Don Quixote, where each adventure has its own cast; Pride and Prejudice is one close-knit circle." },
   { id: "hubs", name: "Hubs", x: "hub_share", y: "assortativity",
     note: "Every book is hub-and-spoke: assortativity is negative, so main characters link to minor ones more than to each other. Further right, one protagonist reaches more of the cast; Tom Sawyer, Peter Pan and Dorian Gray each reach about two-thirds; War and Peace, with no single centre, sits furthest left." },
 ];

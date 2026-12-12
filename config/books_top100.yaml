@@ -33,7 +33,7 @@ books:
   - {id: 65238, slug: secret-of-chimneys, title: The Secret of Chimneys, author: Agatha Christie, kind: novel, group: top100}  #  20. 50,307
   # - {id: 2600, slug: war-and-peace}  #  21. 48,773 downloads, moved to books.yaml
   - {id: 1259, slug: twenty-years-after, title: Twenty Years After, author: Alexandre Dumas, kind: novel, group: top100}  #  22. 46,606
-  # - {id: 1727, slug: odyssey}  #  23. 46,518 downloads, moved to books.yaml
+  # - {id: 1727, slug: odyssey}  #  23. 46,518 downloads, done as PG 1728 (Butcher & Lang, Greek names)
   - {id: 394, slug: cranford, title: Cranford, author: Elizabeth Gaskell, kind: novel, group: top100}  #  24. 44,534
   - {id: 2160, slug: humphry-clinker, title: The Expedition of Humphry Clinker, author: Tobias Smollett, kind: epistolary, group: top100}  #  25. 43,773
   - {id: 16389, slug: enchanted-april, title: The Enchanted April, author: Elizabeth von Arnim, kind: novel, group: top100}  #  26. 42,814

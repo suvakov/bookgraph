@@ -15,6 +15,9 @@ data/raw/
 data/work/
 data/cache/
 
+# processed books kept locally but not published (see archive/*/README.md)
+archive/
+
 # os / editors
 .claude/
 .DS_Store

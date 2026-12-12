@@ -130,4 +130,12 @@ books:
       heading: '^CHAPTER [IVXLC]+\.$'
       part: '^Volume II$'                # Part I chapters carry no part; Part II restarts at CHAPTER I.
       extra: '^(?:DEDICATION OF VOLUME II\.|THE AUTHOR’S PREFACE)$'
-  - {id: 1727, slug: odyssey, title: The Odyssey, author: Homer, kind: novel, group: top100}
+  - id: 1728                           # Butcher & Lang: Greek names (Odysseus, Athene, Zeus); Butler's PG 1727 is in archive/
+    slug: odyssey
+    title: The Odyssey
+    author: Homer
+    kind: novel
+    group: top100
+    structure:
+      start_at: '^BOOK I\.$'           # skip the prefaces and introduction (TOC lines are indented)
+      end_at: '^Homer, thy song men liken'   # drop Lang's closing sonnet

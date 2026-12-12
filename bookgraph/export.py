@@ -308,7 +308,8 @@ def build_bundle(book: Book) -> dict:
     chapters = [{"idx": c["idx"], "label": c["label"], "title": c.get("title"), "p_first": c["p_first"],
                  "p_last": c["p_last"], "n_paragraphs": c["n_paragraphs"]} for c in meta["chapters"]]
     return {
-        "book": {**g["book"], "n_paragraphs": meta["n_paragraphs"], "n_tokens": meta["n_tokens"]},
+        "book": {**g["book"], "title": book.title, "author": book.author,  # books.yaml wins over older stage files
+                 "n_paragraphs": meta["n_paragraphs"], "n_tokens": meta["n_tokens"]},
         "chapters": chapters,
         "characters": sorted(chars, key=lambda c: -c["importance"]),
         "relations": sorted(rels.values(), key=lambda r: -r["weight"]),

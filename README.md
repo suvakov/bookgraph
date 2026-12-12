@@ -78,7 +78,7 @@ OpenRouter, S3, S5 and portrait prompts are estimated from the call log):
 <!-- costs:start -->
 | Book | Words | Characters | Relationships | Quotes | Text pipeline (S0–S6) | Portrait prompts | Images | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Romeo and Juliet | 24,652 | 43 | 93 | 844 | $0.05 | $0.01 | $0.19 | $0.25 |
+| Romeo and Juliet | 24,652 | 43 | 93 | 844 | $0.06 | $0.01 | $0.19 | $0.25 |
 | Alice's Adventures in Wonderland | 26,315 | 44 | 83 | 624 | $0.08 | $0.01 | $0.19 | $0.27 |
 | Peter Pan | 47,033 | 46 | 139 | 1,156 | $0.16 | $0.01 | $0.19 | $0.36 |
 | The Adventures of Tom Sawyer | 69,746 | 92 | 105 | 1,212 | $0.08 | $0.01 | $0.19 | $0.27 |
@@ -86,8 +86,8 @@ OpenRouter, S3, S5 and portrait prompts are estimated from the call log):
 | The Picture of Dorian Gray | 78,886 | 73 | 87 | 1,672 | $0.09 | $0.01 | $0.19 | $0.29 |
 | The Adventures of Sherlock Holmes | 104,347 | 123 | 191 | 1,926 | $0.35 | $0.01 | $0.19 | $0.55 |
 | Pride and Prejudice | 121,581 | 69 | 195 | 2,385 | $0.14 | $0.01 | $0.19 | $0.34 |
-| The Odyssey | 126,619 | 303 | 413 | 1,756 | $0.15 | $0.01 | $0.19 | $0.34 |
 | A Tale of Two Cities | 135,411 | 122 | 213 | 2,296 | $0.15 | $0.01 | $0.19 | $0.35 |
+| The Odyssey | 136,143 | 276 | 412 | 1,949 | $0.15 | $0.01 | $0.19 | $0.35 |
 | Dracula | 160,269 | 79 | 146 | 2,067 | $0.28 | $0.01 | $0.19 | $0.47 |
 | Crime and Punishment | 202,613 | 152 | 207 | 3,158 | $0.20 | $0.01 | $0.19 | $0.40 |
 | Moby Dick | 207,792 | 136 | 201 | 1,934 | $0.17 | $0.01 | $0.19 | $0.37 |
@@ -98,10 +98,10 @@ OpenRouter, S3, S5 and portrait prompts are estimated from the call log):
 | The Count of Monte Cristo | 459,812 | 255 | 553 | 8,918 | $0.52 | $0.01 | $0.19 | $0.72 |
 | Les Misérables | 556,865 | 503 | 611 | 5,793 | $0.47 | $0.01 | $0.19 | $0.67 |
 | War and Peace | 561,677 | 844 | 1423 | 8,848 | $0.64 | $0.01 | $0.19 | $0.84 |
-| **Average** | 213,435 | 207 | 336 | 3,335 | **$0.29** | **$0.01** | **$0.19** | **$0.49** |
-| **Total (20 books)** | 4,268,718 | 4,147 | 6,739 | 66,703 | $5.81 | $0.20 | $3.73 | $9.74 |
+| **Average** | 213,912 | 206 | 336 | 3,344 | **$0.29** | **$0.01** | **$0.19** | **$0.49** |
+| **Total (20 books)** | 4,278,242 | 4,120 | 6,738 | 66,896 | $5.82 | $0.19 | $3.73 | $9.75 |
 
-By step, all books: S0 $0.33, S1 $3.44, S3 $0.19, S5 $0.89, S6 $0.96. Claude Haiku stood in for the free model on at least one whole-book call (S0 or S6) for 7 of the 20 books (Alice's Adventures in Wonderland, Peter Pan, Frankenstein, The Adventures of Sherlock Holmes, Dracula, Middlemarch, Anna Karenina). The table counts the final run of each book; failed attempts and development reruns added about 15% on top.
+By step, all books: S0 $0.33, S1 $3.44, S3 $0.20, S5 $0.90, S6 $0.96. Claude Haiku stood in for the free model on at least one whole-book call (S0 or S6) for 7 of the 20 books (Alice's Adventures in Wonderland, Peter Pan, Frankenstein, The Adventures of Sherlock Holmes, Dracula, Middlemarch, Anna Karenina). The table counts the final run of each book; failed attempts and development reruns added about 15% on top.
 <!-- costs:end -->
 
 ## Evaluation
@@ -155,7 +155,8 @@ A static site with no server, database or tracking: everything is precomputed in
 | [`.github/workflows/`](.github/workflows/) | Builds `web/` and publishes it to GitHub Pages. |
 
 Not in the repository (re-creatable): `data/raw/` (downloaded texts), `data/work/` (intermediate files of every
-step), `data/cache/` (LLM response cache and call log), `.env` (API key).
+step), `data/cache/` (LLM response cache and call log), `archive/` (processed books kept aside, such as Butler's translation
+of the Odyssey), `.env` (API key).
 
 ## Run it yourself
 
