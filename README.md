@@ -2,10 +2,6 @@
 
 **Character networks from classic novels: every relationship is backed by quotes checked against the text.**
 
-[Live demo](https://suvakov.github.io/bookgraph/) · [How it works](#how-it-works) · [Models and costs](#models-and-costs) · [Evaluation](#evaluation) · [Run it yourself](#run-it-yourself)
-
-![BookGraph: the character network of Pride and Prejudice with Elizabeth Bennet selected](docs/screenshot.jpg)
-
 Two years ago I ran a small experiment, [chargraph](https://github.com/suvakov/chargraph), to see how good LLMs are at
 extracting information about characters when given an entire book in a single prompt. Here I vibe coded its
 extension: a pipeline that extracts characters, their relationships and how those relationships change over the
@@ -14,6 +10,12 @@ answer, the book is read in small passages, every claim has to come with a quote
 the original text. A free long-context model then reads the whole book again to review the draft graph. A full
 novel costs a few tens of cents, and the results can be explored in a static web app: the network of each book, the
 evidence behind every relationship read in context, and network measures compared across the whole collection.
+
+---
+
+[Live demo](https://suvakov.github.io/bookgraph/) · [How it works](#how-it-works) · [Models and costs](#models-and-costs) · [Evaluation](#evaluation) · [Run it yourself](#run-it-yourself)
+
+[![BookGraph: the character network of Pride and Prejudice with Elizabeth Bennet selected](docs/screenshot.jpg)](https://suvakov.github.io/bookgraph/)
 
 ## Highlights
 
