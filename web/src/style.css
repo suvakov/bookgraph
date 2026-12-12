@@ -612,3 +612,10 @@ details.sub > summary { font-weight: 500; color: var(--fg-2); }
   details.sub { margin-left: 0; }
   .chain-role { width: auto; }
 }
+
+/* GitHub links: header icon, library hero, About */
+#lnk-github { text-decoration: none; }
+.hero-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.hero-links .link-btn { margin: 0; }
+.gh-link { display: inline-flex !important; align-items: center; gap: 7px; text-decoration: none; color: var(--fg); }
+.gh-link svg { width: 15px; height: 15px; }

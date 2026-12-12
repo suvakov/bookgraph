@@ -1,5 +1,5 @@
 // "How this was made": the extraction pipeline, quality scores and the portrait generator.
-import { esc, h } from "./util.js";
+import { esc, h, REPO } from "./util.js";
 
 const STAGES = {
   s0: { name: "Cast list", llm: true,
@@ -179,6 +179,8 @@ function webSection(data) {
     <p class="lead">A static site: no server, no database and no tracking. Everything is precomputed by <code>bookgraph export</code>
       and read as JSON files, so it can be served from GitHub Pages or opened from a folder.</p>
     <dl class="facts-grid detail-grid">
+      <dt>Source code</dt><dd><a href="${REPO}" target="_blank" rel="noopener">${REPO.replace("https://", "")}</a>:
+        the pipeline, prompts, evaluation and this app. The README has the setup, the models and the cost per book.</dd>
       <dt>Built with</dt><dd><a href="https://vitejs.dev" target="_blank" rel="noopener">Vite</a> and plain JavaScript, no framework.
         <a href="https://js.cytoscape.org" target="_blank" rel="noopener">Cytoscape.js</a> draws the graph;
         <a href="https://d3js.org/d3-force" target="_blank" rel="noopener">d3-force</a> runs the live physics layout.

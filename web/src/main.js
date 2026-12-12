@@ -5,7 +5,7 @@ import { hideTip } from "./charts.js";
 import { createGraph } from "./graph.js";
 import { characterPanel, overviewPanel, relationPanel } from "./panels.js";
 import { loadChapter, nameMatcher, readerView } from "./reader.js";
-import { esc, h, TYPE_GROUPS } from "./util.js";
+import { esc, GITHUB_ICON, h, REPO, TYPE_GROUPS } from "./util.js";
 
 const BASE = import.meta.env.BASE_URL;
 const app = document.getElementById("app");
@@ -161,7 +161,10 @@ async function showLibrary() {
       <h1>Who's who in the classics</h1>
       <p>Character networks of Project Gutenberg books, built passage by passage. Every relationship is backed by quotes
         you can open in the original text.</p>
-      <button class="link-btn" data-about>How this was made →</button>
+      <div class="hero-links">
+        <button class="link-btn" data-about>How this was made →</button>
+        <a class="link-btn gh-link" href="${REPO}" target="_blank" rel="noopener">${GITHUB_ICON} Source code on GitHub</a>
+      </div>
     </section>
     ${corpusStrip(idx)}
     <div class="cards">${idx.books.map((b) => h`
