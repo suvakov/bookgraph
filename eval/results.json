@@ -1,0 +1,1234 @@
+{
+ "peter-pan": {
+  "gold": {
+   "characters": 38,
+   "relations": 58,
+   "tier1": 31
+  },
+  "systems": {
+   "chargraph-0": {
+    "characters": {
+     "predicted": 33,
+     "precision": 1.0,
+     "recall": 0.7631578947368421,
+     "recall_individuals": 0.8787878787878788,
+     "optional": 4,
+     "duplicates": 0,
+     "false_positives": [],
+     "missed": [
+      "Ed Teynte",
+      "Lean Wolf",
+      "the Never bird",
+      "the crocodile",
+      "the fairies",
+      "the lost boys",
+      "the mermaids",
+      "the pirates",
+      "the redskins"
+     ]
+    },
+    "relations": {
+     "predicted": 87,
+     "recall": 0.5,
+     "recall_individuals": 0.6590909090909091,
+     "n_individual_relations": 44,
+     "recall_tier1": 0.6451612903225806,
+     "type_accuracy": 0.9655172413793104,
+     "missed": [
+      "Nana – Michael",
+      "Nana – Mr. Darling",
+      "Nana – Mrs. Darling",
+      "Liza – ['Mrs. Darling', 'Mr. Darling']",
+      "Peter – the lost boys",
+      "Wendy – the lost boys",
+      "Peter – Mrs. Darling",
+      "Tootles – Wendy",
+      "Tinker Bell – Tootles",
+      "Peter – the Never bird",
+      "Peter – the mermaids",
+      "Mr. Darling – the lost boys",
+      "Mrs. Darling – the lost boys",
+      "Wendy – Margaret",
+      "Captain Hook – the pirates",
+      "Captain Hook – the crocodile",
+      "Captain Hook – John",
+      "Captain Hook – Michael",
+      "Captain Hook – Tinker Bell",
+      "Captain Hook – Tiger Lily",
+      "Captain Hook – the redskins",
+      "Captain Hook – ['the lost boys', 'Slightly', 'Tootles']",
+      "Smee – the pirates",
+      "Peter – the pirates",
+      "the lost boys – the pirates",
+      "Tiger Lily – the redskins",
+      "Great Big Little Panther – the redskins",
+      "the redskins – the pirates",
+      "the redskins – ['the lost boys', 'Peter']"
+     ],
+     "family_claims": 12,
+     "wrong_family": [],
+     "precision_at_k": 0.5344827586206896,
+     "precision_judged": 1.0,
+     "k": 58,
+     "judged_wrong": []
+    }
+   },
+   "chargraph-9": {
+    "characters": {
+     "predicted": 34,
+     "precision": 1.0,
+     "recall": 0.7894736842105263,
+     "recall_individuals": 0.9090909090909091,
+     "optional": 4,
+     "duplicates": 0,
+     "false_positives": [],
+     "missed": [
+      "Lean Wolf",
+      "the Never bird",
+      "the crocodile",
+      "the fairies",
+      "the lost boys",
+      "the mermaids",
+      "the pirates",
+      "the redskins"
+     ]
+    },
+    "relations": {
+     "predicted": 88,
+     "recall": 0.5,
+     "recall_individuals": 0.6590909090909091,
+     "n_individual_relations": 44,
+     "recall_tier1": 0.6451612903225806,
+     "type_accuracy": 0.9655172413793104,
+     "missed": [
+      "Nana – Michael",
+      "Nana – Mr. Darling",
+      "Nana – Mrs. Darling",
+      "Liza – ['Mrs. Darling', 'Mr. Darling']",
+      "Peter – the lost boys",
+      "Wendy – the lost boys",
+      "Peter – Mrs. Darling",
+      "Tootles – Wendy",
+      "Tinker Bell – Tootles",
+      "Peter – the Never bird",
+      "Peter – the mermaids",
+      "Mr. Darling – the lost boys",
+      "Mrs. Darling – the lost boys",
+      "Wendy – Margaret",
+      "Captain Hook – the pirates",
+      "Captain Hook – the crocodile",
+      "Captain Hook – John",
+      "Captain Hook – Michael",
+      "Captain Hook – Tinker Bell",
+      "Captain Hook – Tiger Lily",
+      "Captain Hook – the redskins",
+      "Captain Hook – ['the lost boys', 'Slightly', 'Tootles']",
+      "Smee – the pirates",
+      "Peter – the pirates",
+      "the lost boys – the pirates",
+      "Tiger Lily – the redskins",
+      "Great Big Little Panther – the redskins",
+      "the redskins – the pirates",
+      "the redskins – ['the lost boys', 'Peter']"
+     ],
+     "family_claims": 12,
+     "wrong_family": [],
+     "precision_at_k": 0.5344827586206896,
+     "precision_judged": 0.9827586206896551,
+     "k": 58,
+     "judged_wrong": [
+      "Ed Teynte – Peter Pan"
+     ]
+    }
+   },
+   "zeroshot-0": {
+    "characters": {
+     "predicted": 37,
+     "precision": 0.9705882352941176,
+     "recall": 0.868421052631579,
+     "recall_individuals": 1.0,
+     "optional": 3,
+     "duplicates": 1,
+     "false_positives": [
+      "Second Twin (duplicate of the twins)"
+     ],
+     "missed": [
+      "the fairies",
+      "the lost boys",
+      "the mermaids",
+      "the pirates",
+      "the redskins"
+     ]
+    },
+    "relations": {
+     "predicted": 220,
+     "recall": 0.7586206896551724,
+     "recall_individuals": 1.0,
+     "n_individual_relations": 44,
+     "recall_tier1": 0.7741935483870968,
+     "type_accuracy": 0.9545454545454546,
+     "missed": [
+      "Peter – the lost boys",
+      "Wendy – the lost boys",
+      "Peter – the mermaids",
+      "Mr. Darling – the lost boys",
+      "Mrs. Darling – the lost boys",
+      "Captain Hook – the pirates",
+      "Captain Hook – the redskins",
+      "Smee – the pirates",
+      "Peter – the pirates",
+      "the lost boys – the pirates",
+      "Tiger Lily – the redskins",
+      "Great Big Little Panther – the redskins",
+      "the redskins – the pirates",
+      "the redskins – ['the lost boys', 'Peter']"
+     ],
+     "family_claims": 26,
+     "wrong_family": [
+      "Peter Pan – Wendy Moira Angela Darling: parent_child",
+      "Peter Pan – Jane: parent_child",
+      "Peter Pan – Margaret: parent_child",
+      "Wendy Moira Angela Darling – Michael Darling: parent_child, siblings",
+      "Wendy Moira Angela Darling – Nana: parent_child",
+      "Wendy Moira Angela Darling – Nibs: parent_child",
+      "Wendy Moira Angela Darling – Slightly: parent_child",
+      "Wendy Moira Angela Darling – Curly: parent_child",
+      "Wendy Moira Angela Darling – the twins: parent_child",
+      "John Darling – Nana: parent_child",
+      "Michael Darling – Nana: parent_child",
+      "Liza – John Darling: parent_child",
+      "Liza – Michael Darling: parent_child",
+      "Cookson – Black Murphy: siblings"
+     ],
+     "precision_at_k": 0.7241379310344828,
+     "precision_judged": 0.9827586206896551,
+     "k": 58,
+     "judged_wrong": [
+      "the twins – the twins (character not in gold)"
+     ]
+    }
+   },
+   "zeroshot-1": {
+    "characters": {
+     "predicted": 40,
+     "precision": 0.9705882352941176,
+     "recall": 0.868421052631579,
+     "recall_individuals": 1.0,
+     "optional": 6,
+     "duplicates": 1,
+     "false_positives": [
+      "Second Twin (duplicate of the twins)"
+     ],
+     "missed": [
+      "the fairies",
+      "the lost boys",
+      "the mermaids",
+      "the pirates",
+      "the redskins"
+     ]
+    },
+    "relations": {
+     "predicted": 229,
+     "recall": 0.7586206896551724,
+     "recall_individuals": 1.0,
+     "n_individual_relations": 44,
+     "recall_tier1": 0.7741935483870968,
+     "type_accuracy": 0.9545454545454546,
+     "missed": [
+      "Peter – the lost boys",
+      "Wendy – the lost boys",
+      "Peter – the mermaids",
+      "Mr. Darling – the lost boys",
+      "Mrs. Darling – the lost boys",
+      "Captain Hook – the pirates",
+      "Captain Hook – the redskins",
+      "Smee – the pirates",
+      "Peter – the pirates",
+      "the lost boys – the pirates",
+      "Tiger Lily – the redskins",
+      "Great Big Little Panther – the redskins",
+      "the redskins – the pirates",
+      "the redskins – ['the lost boys', 'Peter']"
+     ],
+     "family_claims": 26,
+     "wrong_family": [
+      "Peter Pan – Wendy Moira Angela Darling: parent_child",
+      "Peter Pan – Jane: parent_child",
+      "Peter Pan – Margaret: parent_child",
+      "Wendy Moira Angela Darling – Michael Darling: parent_child, siblings",
+      "Wendy Moira Angela Darling – Nana: parent_child",
+      "Wendy Moira Angela Darling – Nibs: parent_child",
+      "Wendy Moira Angela Darling – Slightly: parent_child",
+      "Wendy Moira Angela Darling – Curly: parent_child",
+      "Wendy Moira Angela Darling – the twins: parent_child",
+      "John Darling – Nana: parent_child",
+      "Michael Darling – Nana: parent_child",
+      "Liza – John Darling: parent_child",
+      "Liza – Michael Darling: parent_child",
+      "Cookson – Black Murphy: siblings"
+     ],
+     "precision_at_k": 0.7241379310344828,
+     "precision_judged": 0.9827586206896551,
+     "k": 58,
+     "judged_wrong": [
+      "the twins – the twins (character not in gold)"
+     ]
+    }
+   },
+   "pipeline-draft": {
+    "characters": {
+     "predicted": 46,
+     "precision": 1.0,
+     "recall": 0.9736842105263158,
+     "recall_individuals": 0.9696969696969697,
+     "optional": 9,
+     "duplicates": 0,
+     "false_positives": [],
+     "missed": [
+      "Black Murphy"
+     ]
+    },
+    "relations": {
+     "predicted": 139,
+     "recall": 0.9655172413793104,
+     "recall_individuals": 0.9545454545454546,
+     "n_individual_relations": 44,
+     "recall_tier1": 1.0,
+     "type_accuracy": 0.9795918367346939,
+     "missed": [
+      "Wendy – Margaret",
+      "Captain Hook – Tinker Bell"
+     ],
+     "family_claims": 15,
+     "wrong_family": [
+      "Wendy Moira Angela Darling – the lost boys: parent_child",
+      "Wendy Moira Angela Darling – Curly: parent_child"
+     ],
+     "precision_at_k": 0.7068965517241379,
+     "precision_judged": 0.9827586206896551,
+     "k": 58,
+     "judged_wrong": [
+      "Peter Pan – Robert Mullins"
+     ]
+    }
+   },
+   "pipeline": {
+    "characters": {
+     "predicted": 46,
+     "precision": 1.0,
+     "recall": 0.9736842105263158,
+     "recall_individuals": 0.9696969696969697,
+     "optional": 9,
+     "duplicates": 0,
+     "false_positives": [],
+     "missed": [
+      "Black Murphy"
+     ]
+    },
+    "relations": {
+     "predicted": 139,
+     "recall": 0.9655172413793104,
+     "recall_individuals": 0.9545454545454546,
+     "n_individual_relations": 44,
+     "recall_tier1": 1.0,
+     "type_accuracy": 0.9803921568627451,
+     "missed": [
+      "Wendy – Margaret",
+      "Captain Hook – Tinker Bell"
+     ],
+     "family_claims": 13,
+     "wrong_family": [],
+     "precision_at_k": 0.7068965517241379,
+     "precision_judged": 0.9827586206896551,
+     "k": 58,
+     "judged_wrong": [
+      "Peter Pan – Robert Mullins"
+     ]
+    }
+   }
+  },
+  "evidence": {
+   "pipeline": {
+    "n": 49,
+    "supported": 39,
+    "partly": 9,
+    "unsupported": 1,
+    "precision": 0.7959183673469388,
+    "precision_lenient": 0.9795918367346939,
+    "examples_unsupported": [
+     {
+      "id": "e00837",
+      "claim": "[33] CLAIM: Slightly → the Twins (dialogue): Slightly mournfully asks the Twin whether his mother would like him to be a pirate",
+      "reason": "Slightly is the one answering mournfully ('I don't think so'), not the one asking. The question about the Twin's mother is put by someone else, so the speaker and direction are wrong."
+     }
+    ],
+    "items": [
+     {
+      "id": "e00724",
+      "verdict": "supported",
+      "reason": "Wendy replies 'At once' resolutely to the lost boys' question about staying, so she is the speaker directing the lost boys to go.",
+      "claim": "Wendy Moira Angela Darling → the lost boys (dialogue): Wendy resolutely replies they must go at once",
+      "quote": "“At once,” Wendy replied resolutely, for the horrible thought had come to her"
+     },
+     {
+      "id": "e00337",
+      "verdict": "supported",
+      "reason": "The text names Smee as Irish bo'sun in Hook's crew, so he is a pirate.",
+      "claim": "Smee is a member of the pirates",
+      "quote": "the only Non-conformist in Hook’s crew"
+     },
+     {
+      "id": "e00886",
+      "verdict": "partly",
+      "reason": "Starkey growls to wait for Cecco and the others take up the cry, which is accurate, but the line is not explicitly addressed to Hook.",
+      "claim": "Starkey → Captain Hook (dialogue): Starkey growls that they should wait till Cecco comes out, and the others support him.",
+      "quote": "“Wait till Cecco comes out,” growled Starkey, and the others took up the cry."
+     },
+     {
+      "id": "e00109",
+      "verdict": "supported",
+      "reason": "'Neither am I frightened' is followed by 'Well, then, take it,' which fits Michael daring his father to take the medicine.",
+      "claim": "Michael Darling → Mr. Darling (dialogue): Michael challenges his father to take the medicine.",
+      "quote": "Well, then, take it."
+     },
+     {
+      "id": "e00165",
+      "verdict": "supported",
+      "reason": "Wendy says she will sew the shadow on for Peter and sews it onto his foot.",
+      "claim": "Wendy Moira Angela Darling → Peter Pan (action): Wendy sews Peter's shadow onto his foot",
+      "quote": "“I shall sew it on for you, my little man,” she said, though he was tall as herself, and she got out her housewife, and sewed the shadow on to Peter’s foot."
+     },
+     {
+      "id": "e00213",
+      "verdict": "supported",
+      "reason": "Wendy excitedly tells Peter the story was Cinderella and that they lived happily ever after.",
+      "claim": "Wendy Moira Angela Darling → Peter Pan (dialogue): Wendy excitedly tells Peter the story was Cinderella and they lived happily ever after",
+      "quote": "“Peter,” said Wendy excitedly, “that was Cinderella, and he found her, and they lived happily ever after.”"
+     },
+     {
+      "id": "e00817",
+      "verdict": "supported",
+      "reason": "Tink arrives and Peter unbars the door for her, showing she is with him, though 'companion' is a mild inference from this single scene.",
+      "claim": "Tinker Bell is the companion of Peter Pan",
+      "quote": "It was Tink, and quickly he unbarred to her."
+     },
+     {
+      "id": "e00130",
+      "verdict": "supported",
+      "reason": "Mrs. Darling refers to Liza as one of the servants in the household, which matches Liza serving the Darlings.",
+      "claim": "Liza is the servant of Mr. Darling",
+      "quote": "they had got into the way of calling Liza the servants"
+     },
+     {
+      "id": "e00483",
+      "verdict": "supported",
+      "reason": "Peter measures Wendy, John and Michael for hollow trees the next day.",
+      "claim": "Peter Pan → Michael Darling (action): Peter measures Michael for a hollow tree",
+      "quote": "One of the first things Peter did next day was to measure Wendy and John and Michael for hollow trees."
+     },
+     {
+      "id": "e00086",
+      "verdict": "supported",
+      "reason": "Wendy addresses Mr. Darling as 'father' while speaking of the medicine he takes, establishing him as her father.",
+      "claim": "Mr. Darling is the father of Wendy Moira Angela Darling",
+      "quote": "That medicine you sometimes take, father"
+     },
+     {
+      "id": "e00197",
+      "verdict": "supported",
+      "reason": "Peter says 'I'm captain' in answer to 'Who are they?' about the lost boys, so he claims the captaincy.",
+      "claim": "Peter Pan is the captain of the lost boys",
+      "quote": "If they are not claimed in seven days they are sent far away to the Neverland to defray expenses. I’m captain."
+     },
+     {
+      "id": "e00976",
+      "verdict": "partly",
+      "reason": "Mr. Darling gives his hat to Liza, but the text never states she is his servant. That is an inference from her role.",
+      "claim": "Liza is the servant of Mr. Darling",
+      "quote": "He gave his hat to Liza, who took it scornfully"
+     },
+     {
+      "id": "e00937",
+      "verdict": "supported",
+      "reason": "Hook cries 'To't again' despairingly, which matches the claim. The text does not name the addressee, but the fight context supports it.",
+      "claim": "Captain Hook → Peter Pan (dialogue): Hook cries despairingly for them to fight again",
+      "quote": "“To’t again,” he cried despairingly."
+     },
+     {
+      "id": "e00160",
+      "verdict": "supported",
+      "reason": "Peter says sharply that his name is shortish, and Wendy replies 'I'm so sorry,' which matches the apology.",
+      "claim": "Wendy Moira Angela Darling → Peter Pan (dialogue): Wendy apologizes for implying Peter's name is short",
+      "quote": "“I’m so sorry,” said Wendy Moira Angela."
+     },
+     {
+      "id": "e00542",
+      "verdict": "partly",
+      "reason": "Hook does tell the others to question the voice. The text says nothing about Smee being unable to think of anything, so that detail is not supported.",
+      "claim": "Captain Hook → Smee (dialogue): Hook asks the others to question the voice; Smee cannot think of a thing",
+      "quote": "“You ask him some questions,” he said to the others, wiping his damp brow."
+     },
+     {
+      "id": "e00206",
+      "verdict": "supported",
+      "reason": "Peter thimbles Wendy and she almost immediately screeches, matching the direction of the action.",
+      "claim": "Peter Pan → Wendy Moira Angela Darling (action): Peter thimbles Wendy, and she screeches",
+      "quote": "Peter thimbled her, and almost immediately she screeched."
+     },
+     {
+      "id": "e00952",
+      "verdict": "supported",
+      "reason": "Peter cries in his sleep for a long time and Wendy holds him tightly, so she acts on him as claimed.",
+      "claim": "Wendy Moira Angela Darling → Peter Pan (action): Wendy holds Peter tightly as he cries in his sleep",
+      "quote": "cried in his sleep for a long time, and Wendy held him tightly"
+     },
+     {
+      "id": "e00133",
+      "verdict": "supported",
+      "reason": "Nana runs to Mr. Darling beseechingly and he waves her back, matching the claim.",
+      "claim": "Nana → Mr. Darling (action): Nana runs to Mr. Darling beseechingly but he waves her back.",
+      "quote": "Nana ran to him beseechingly, but he waved her back"
+     },
+     {
+      "id": "e00277",
+      "verdict": "supported",
+      "reason": "Wendy asks 'And who is to get food for us, John?' which matches the dialogue claim.",
+      "claim": "Wendy Moira Angela Darling → John Darling (dialogue): Wendy asks who will get food",
+      "quote": "“And who is to get food for us, John?”"
+     },
+     {
+      "id": "e00503",
+      "verdict": "supported",
+      "reason": "John introduces a new way of hitting the bubble with the head, and the mermaids adopt it, so the direction is correct.",
+      "claim": "John Darling → the mermaids (action): John introduces a new way of hitting the bubble and the mermaids adopt it.",
+      "quote": "John introduced a new way of hitting the bubble, with the head instead of the hand, and the mermaids adopted it"
+     },
+     {
+      "id": "e00138",
+      "verdict": "supported",
+      "reason": "Michael flings his arms round his mother and tells her \"I'm glad of you.\"",
+      "claim": "Michael Darling → Mrs. Darling (action): Michael flings his arms round his mother and says he is glad of her.",
+      "quote": "little Michael flung his arms round her."
+     },
+     {
+      "id": "e00890",
+      "verdict": "supported",
+      "reason": "Hook asks \"Is this mutiny?\" and names Starkey as the ringleader.",
+      "claim": "Captain Hook → Starkey (dialogue): Hook accuses Starkey of being the ringleader of mutiny.",
+      "quote": "“Is this mutiny?” asked Hook more pleasantly than ever. “Starkey’s ringleader!”"
+     },
+     {
+      "id": "e00112",
+      "verdict": "supported",
+      "reason": "Mr. Darling says \"Certainly\" and then asks \"Are you ready, Michael?\"",
+      "claim": "Mr. Darling → Michael Darling (dialogue): Mr. Darling agrees and asks Michael if he is ready.",
+      "quote": "Are you ready, Michael?"
+     },
+     {
+      "id": "e00498",
+      "verdict": "supported",
+      "reason": "Tinker Bell's attempt, with street fairies, to have the sleeping Wendy conveyed on a leaf to the mainland is stated directly.",
+      "claim": "Tinker Bell → Wendy Moira Angela Darling (action): Tinker Bell attempts to have Wendy conveyed to the mainland",
+      "quote": "Tinker Bell’s attempt, with the help of some street fairies, to have the sleeping Wendy conveyed on a great floating leaf to the mainland."
+     },
+     {
+      "id": "e00106",
+      "verdict": "partly",
+      "reason": "The retort \"So are you a cowardly custard\" matches the claim, but the passage does not attribute it to Mr. Darling, so the speaker is unconfirmed.",
+      "claim": "Mr. Darling → Michael Darling (dialogue): Mr. Darling retorts that Michael is a cowardly custard too.",
+      "quote": "So are you a cowardly custard."
+     },
+     {
+      "id": "e00296",
+      "verdict": "supported",
+      "reason": "John replies to Wendy's claim about her boat with \"No, it isn't. Why, we burned your boat.\"",
+      "claim": "John Darling → Wendy Moira Angela Darling (dialogue): John corrects Wendy about the boat",
+      "quote": "“No, it isn’t. Why, we burned your boat.”"
+     },
+     {
+      "id": "e00939",
+      "verdict": "partly",
+      "reason": "Hook does abandon the fight and fire the powder magazine, but the text names no recipient (Peter Pan) and does not say the blast was meant to blow up the ship.",
+      "claim": "Captain Hook → Peter Pan (action): Hook abandons the fight and fires the powder magazine to blow up the ship",
+      "quote": "Abandoning the fight he rushed into the powder magazine and fired it."
+     },
+     {
+      "id": "e00322",
+      "verdict": "supported",
+      "reason": "John \"almost ordered\" \"Then tell her to sleep at once,\" and the context shows he is speaking to Peter about Tinker Bell.",
+      "claim": "John Darling → Peter Pan (dialogue): John almost orders Peter to tell Tinker Bell to sleep at once.",
+      "quote": "\"Then tell her to sleep at once,\" John almost ordered."
+     },
+     {
+      "id": "e00264",
+      "verdict": "supported",
+      "reason": "The text states \"John and Michael raced, Michael getting a start.\"",
+      "claim": "John Darling → Michael Darling (action): John and Michael race",
+      "quote": "John and Michael raced, Michael getting a start."
+     },
+     {
+      "id": "e00692",
+      "verdict": "supported",
+      "reason": "Nibs says \"It's an awfully good story\" in response to Wendy's story.",
+      "claim": "Nibs → Wendy Moira Angela Darling (dialogue): Nibs praises Wendy's story as awfully good",
+      "quote": "“It’s an awfully good story,” said Nibs."
+     },
+     {
+      "id": "e00413",
+      "verdict": "partly",
+      "reason": "The excerpt supports Tootles confessing he shot the lady, but nothing in the text says he must go because he fears Peter.",
+      "claim": "Tootles → the lost boys (dialogue): Tootles confesses he shot the lady and says he must go because he fears Peter",
+      "quote": "“I did it,” he said, reflecting. “When ladies used to come to me in dreams, I said, ‘Pretty mother, pretty mother.’ But when at last she really came, I shot her.”"
+     },
+     {
+      "id": "e00234",
+      "verdict": "supported",
+      "reason": "Liza speaks of 'master and missus' and threatens Nana with a whipping from master, and she is hauling Nana out of the room, which implies she is the Darlings' servant.",
+      "claim": "Liza is the servant of Mr. Darling",
+      "quote": "I warn you if you bark again I shall go straight for master and missus and bring them home from the party, and then, oh, won’t master whip you, just."
+     },
+     {
+      "id": "e00427",
+      "verdict": "supported",
+      "reason": "The narrator says Tinker Bell was not grateful to Wendy for raising her arm and 'never wanted to pinch her so much'.",
+      "claim": "Tinker Bell → Wendy Moira Angela Darling (thought): Tinker Bell is ungrateful to Wendy and longs to pinch her",
+      "quote": "Do you think Tinker Bell was grateful to Wendy for raising her arm? Oh dear no, never wanted to pinch her so much."
+     },
+     {
+      "id": "e00837",
+      "verdict": "unsupported",
+      "reason": "Slightly is the one answering mournfully ('I don't think so'), not the one asking. The question about the Twin's mother is put by someone else, so the speaker and direction are wrong.",
+      "claim": "Slightly → the Twins (dialogue): Slightly mournfully asks the Twin whether his mother would like him to be a pirate",
+      "quote": "“Would your mother like you to be a pirate, Twin?”"
+     },
+     {
+      "id": "e00220",
+      "verdict": "supported",
+      "reason": "After Wendy says she can't fly, Peter replies 'I'll teach you.'",
+      "claim": "Peter Pan → Wendy Moira Angela Darling (dialogue): Peter offers to teach Wendy to fly",
+      "quote": "“I’ll teach you.”"
+     },
+     {
+      "id": "e00141",
+      "verdict": "supported",
+      "reason": "The smallest of the stars in the Milky Way screams 'Now, Peter!' to start the commotion. The claim's 'to begin' is a mild gloss on the same action.",
+      "claim": "the smallest star → Peter Pan (dialogue): The smallest star screams out to Peter to begin.",
+      "quote": "Now, Peter!"
+     },
+     {
+      "id": "e00134",
+      "verdict": "supported",
+      "reason": "Mrs. Darling whispers 'George, George,' and asks him to remember what she told him about that boy.",
+      "claim": "Mrs. Darling → Mr. Darling (dialogue): Mrs. Darling whispers to George to remember what she told him about that boy.",
+      "quote": "remember what I told you about that boy."
+     },
+     {
+      "id": "e00464",
+      "verdict": "supported",
+      "reason": "Peter snatches the hat off John's head, knocks out the bottom, and puts it on the roof as a chimney.",
+      "claim": "Peter Pan → John Darling (action): Peter snatches John's hat, knocks out the bottom, and uses it as a chimney",
+      "quote": "He snatched the hat off John’s head, knocked out the bottom, and put the hat on the roof."
+     },
+     {
+      "id": "e01119",
+      "verdict": "supported",
+      "reason": "Wendy asks if he expects her to fly away with him, and Peter answers 'Of course; that is why I have come', adding a sharp reminder that it is spring cleaning time.",
+      "claim": "Peter Pan → Wendy Moira Angela Darling (dialogue): Peter tells Wendy he has come for spring cleaning time and expects her to fly away with him.",
+      "quote": "“Of course; that is why I have come.” He added a little sternly, “Have you forgotten that this is spring cleaning time?”"
+     },
+     {
+      "id": "e00958",
+      "verdict": "supported",
+      "reason": "Captain Pan (Peter) treats the crew as dogs, and Slightly 'got a dozen' for looking perplexed when told to take soundings.",
+      "claim": "Peter Pan → Slightly (action): Peter has Slightly given a dozen lashes for looking perplexed when told to take soundings",
+      "quote": "Slightly got a dozen for looking perplexed when told to take soundings."
+     },
+     {
+      "id": "e00704",
+      "verdict": "supported",
+      "reason": "Wendy says 'Let us now... take a peep into the future' to the boys, and they take up the twist to do so.",
+      "claim": "Wendy Moira Angela Darling → the lost boys (dialogue): Wendy invites the boys to take a peep into the future",
+      "quote": "“Let us now,” said Wendy, bracing herself up for her finest effort, “take a peep into the future;”"
+     },
+     {
+      "id": "e01045",
+      "verdict": "partly",
+      "reason": "Mr. Darling does cry 'Then follow the leader' and 'Hoop la!', but the text never says he dances off through the house with the boys following.",
+      "claim": "Mr. Darling → the lost boys (action): Mr. Darling cries 'follow the leader' and dances off through the house with all the boys following",
+      "quote": "“Then follow the leader,” he cried gaily. “Mind you, I am not sure that we have a drawing-room, but we pretend we have, and it’s all the same. Hoop la!”"
+     },
+     {
+      "id": "e01018",
+      "verdict": "supported",
+      "reason": "Wendy cries 'Mother!' in the scene with her mother, so the direction to Mrs. Darling is clear from context.",
+      "claim": "Wendy Moira Angela Darling → Mrs. Darling (dialogue): Wendy cries out 'Mother!' to Mrs. Darling.",
+      "quote": "\"Mother!\" Wendy cried."
+     },
+     {
+      "id": "e00805",
+      "verdict": "partly",
+      "reason": "Hook does sign that the captives are to be conveyed to the ship, and the boys are the captives, but he signals his pirates rather than the boys themselves.",
+      "claim": "Captain Hook → the lost boys (action): Hook signs that the captive children are to be conveyed to the ship",
+      "quote": "he merely signed that the captives were to be conveyed to the ship"
+     },
+     {
+      "id": "e00674",
+      "verdict": "supported",
+      "reason": "Tootles asks 'Are you glad, John?' and John replies 'Of course I am.'",
+      "claim": "John Darling → Tootles (dialogue): John answers Tootles that he is glad",
+      "quote": "“Of course I am.”"
+     },
+     {
+      "id": "e00562",
+      "verdict": "supported",
+      "reason": "The text states that a mermaid caught Wendy by the feet and began pulling her softly into the water.",
+      "claim": "the mermaids → Wendy Moira Angela Darling (action): A mermaid catches Wendy by the feet and pulls her into the water",
+      "quote": "As they lay side by side a mermaid caught Wendy by the feet, and began pulling her softly into the water."
+     },
+     {
+      "id": "e00410",
+      "verdict": "supported",
+      "reason": "One twin says 'A lady to take care of us at last... and you have killed her!', blaming Tootles, who killed Wendy.",
+      "claim": "the Twins → Tootles (dialogue): One of the twins laments that Tootles has killed the lady who was to care for them",
+      "quote": "“A lady to take care of us at last,” said one of the twins, “and you have killed her!”"
+     },
+     {
+      "id": "e00550",
+      "verdict": "supported",
+      "reason": "The text states that the corkscrew of Smee got Tootles in the fourth rib.",
+      "claim": "Smee → Tootles (action): Smee's corkscrew wounds Tootles in the fourth rib",
+      "quote": "The corkscrew of Smee got Tootles in the fourth rib"
+     },
+     {
+      "id": "e00188",
+      "verdict": "partly",
+      "reason": "Tinker Bell does answer insolently after Peter mentions Wendy, but the quote does not show her insulting Wendy directly; the insult is inferred from the word 'insolently'.",
+      "claim": "Tinker Bell → Wendy Moira Angela Darling (dialogue): Tinker Bell insolently insults Wendy",
+      "quote": "Tinker Bell answered insolently."
+     }
+    ]
+   }
+  },
+  "quote_verification": {
+   "pipeline": 1.0
+  }
+ },
+ "alice-in-wonderland": {
+  "gold": {
+   "characters": 35,
+   "relations": 54,
+   "tier1": 22
+  },
+  "systems": {
+   "zeroshot-0": {
+    "characters": {
+     "predicted": 57,
+     "precision": 1.0,
+     "recall": 0.9142857142857143,
+     "recall_individuals": 1.0,
+     "optional": 25,
+     "duplicates": 0,
+     "false_positives": [],
+     "missed": [
+      "the guinea-pigs",
+      "the jury",
+      "the soldiers"
+     ]
+    },
+    "relations": {
+     "predicted": 91,
+     "recall": 0.9074074074074074,
+     "recall_individuals": 0.9423076923076923,
+     "n_individual_relations": 52,
+     "recall_tier1": 1.0,
+     "type_accuracy": 0.673469387755102,
+     "missed": [
+      "Alice – the cook",
+      "the King of Hearts – the Hatter",
+      "the Queen of Hearts – the soldiers",
+      "the King of Hearts – the jury",
+      "the Duchess – the Frog-Footman"
+     ],
+     "family_claims": 4,
+     "wrong_family": [],
+     "precision_at_k": 0.9074074074074074,
+     "precision_judged": 0.9814814814814815,
+     "k": 54,
+     "judged_wrong": [
+      "Alice – the Knave of Hearts"
+     ]
+    }
+   },
+   "zeroshot-1": {
+    "characters": {
+     "predicted": 62,
+     "precision": 1.0,
+     "recall": 0.9142857142857143,
+     "recall_individuals": 1.0,
+     "optional": 30,
+     "duplicates": 0,
+     "false_positives": [],
+     "missed": [
+      "the guinea-pigs",
+      "the jury",
+      "the soldiers"
+     ]
+    },
+    "relations": {
+     "predicted": 93,
+     "recall": 0.9074074074074074,
+     "recall_individuals": 0.9423076923076923,
+     "n_individual_relations": 52,
+     "recall_tier1": 1.0,
+     "type_accuracy": 0.673469387755102,
+     "missed": [
+      "Alice – the cook",
+      "the King of Hearts – the Hatter",
+      "the Queen of Hearts – the soldiers",
+      "the King of Hearts – the jury",
+      "the Duchess – the Frog-Footman"
+     ],
+     "family_claims": 4,
+     "wrong_family": [],
+     "precision_at_k": 0.9259259259259259,
+     "precision_judged": 0.9814814814814815,
+     "k": 54,
+     "judged_wrong": [
+      "Alice – the Knave of Hearts"
+     ]
+    }
+   },
+   "pipeline-draft": {
+    "characters": {
+     "predicted": 44,
+     "precision": 1.0,
+     "recall": 1.0,
+     "recall_individuals": 1.0,
+     "optional": 9,
+     "duplicates": 0,
+     "false_positives": [],
+     "missed": []
+    },
+    "relations": {
+     "predicted": 81,
+     "recall": 0.9444444444444444,
+     "recall_individuals": 0.9423076923076923,
+     "n_individual_relations": 52,
+     "recall_tier1": 1.0,
+     "type_accuracy": 0.9743589743589743,
+     "missed": [
+      "White Rabbit – the Duchess",
+      "White Rabbit – Bill the Lizard",
+      "the Mouse – the Dodo"
+     ],
+     "family_claims": 3,
+     "wrong_family": [],
+     "precision_at_k": 0.8703703703703703,
+     "precision_judged": 0.9629629629629629,
+     "k": 54,
+     "judged_wrong": [
+      "Bill the Lizard – the Queen of Hearts",
+      "the Duchess – the Fish-Footman"
+     ]
+    }
+   },
+   "pipeline": {
+    "characters": {
+     "predicted": 44,
+     "precision": 1.0,
+     "recall": 1.0,
+     "recall_individuals": 1.0,
+     "optional": 9,
+     "duplicates": 0,
+     "false_positives": [],
+     "missed": []
+    },
+    "relations": {
+     "predicted": 83,
+     "recall": 0.9814814814814815,
+     "recall_individuals": 0.9807692307692307,
+     "n_individual_relations": 52,
+     "recall_tier1": 1.0,
+     "type_accuracy": 0.9777777777777777,
+     "missed": [
+      "the Mouse – the Dodo"
+     ],
+     "family_claims": 3,
+     "wrong_family": [],
+     "precision_at_k": 0.8703703703703703,
+     "precision_judged": 0.9629629629629629,
+     "k": 54,
+     "judged_wrong": [
+      "Bill the Lizard – the Queen of Hearts",
+      "the Duchess – the Fish-Footman"
+     ]
+    }
+   }
+  },
+  "evidence": {
+   "pipeline": {
+    "n": 49,
+    "supported": 43,
+    "partly": 5,
+    "unsupported": 1,
+    "precision": 0.8775510204081632,
+    "precision_lenient": 0.9795918367346939,
+    "examples_unsupported": [
+     {
+      "id": "e00262",
+      "claim": "[24] CLAIM: Two is a subject of the Queen of Hearts",
+      "reason": "The quoted line is Five's remark that 'the Queen say only yesterday you deserved to be beheaded', addressed to a 'you' who is not identified as Two in the excerpt, and the claim's relation to the Queen of Hearts is not established by the text shown."
+     }
+    ],
+    "items": [
+     {
+      "id": "e00374",
+      "verdict": "supported",
+      "reason": "The King says in a low voice to the company generally, 'You are all pardoned.'",
+      "claim": "the King of Hearts → the guests (dialogue): The King pardons the company in a low voice.",
+      "quote": "You are all pardoned."
+     },
+     {
+      "id": "e00188",
+      "verdict": "supported",
+      "reason": "The Cat says 'we're all mad here. I'm mad. You're mad,' which includes itself and Alice.",
+      "claim": "the Cheshire Cat → Alice (dialogue): The Cat insists that everyone here is mad, including itself and Alice",
+      "quote": "“Oh, you can’t help that,” said the Cat: “we’re all mad here. I’m mad. You’re mad.”"
+     },
+     {
+      "id": "e00452",
+      "verdict": "supported",
+      "reason": "The Gryphon replies 'Soles and eels, of course' rather impatiently.",
+      "claim": "the Gryphon → Alice (dialogue): The Gryphon impatiently says soles and eels",
+      "quote": "Soles and eels, of course"
+     },
+     {
+      "id": "e00063",
+      "verdict": "supported",
+      "reason": "The young Crab says 'Hold your tongue, Ma!' a little snappishly to her mother.",
+      "claim": "the young Crab → the old Crab (dialogue): The young Crab snappishly tells her mother to hold her tongue.",
+      "quote": "\"Hold your tongue, Ma!\" said the young Crab, a little snappishly."
+     },
+     {
+      "id": "e00094",
+      "verdict": "partly",
+      "reason": "The Caterpillar does speak contemptuously and asks who Alice is, but the excerpt does not show him repeating the question; the 'repeats' element is not established in the passage.",
+      "claim": "the Caterpillar → Alice (dialogue): The Caterpillar contemptuously repeats his question about who Alice is.",
+      "quote": "“You!” said the Caterpillar contemptuously. “Who are _you?_”"
+     },
+     {
+      "id": "e00119",
+      "verdict": "supported",
+      "reason": "Alice says 'I have tasted eggs, certainly,' as a truthful child, noting little girls eat eggs as serpents do.",
+      "claim": "Alice → the Pigeon (dialogue): Alice truthfully says she has tasted eggs, as little girls do.",
+      "quote": "“I _have_ tasted eggs, certainly,” said Alice, who was a very truthful child"
+     },
+     {
+      "id": "e00421",
+      "verdict": "supported",
+      "reason": "Alice goes on eagerly, asking 'And how did you manage on the twelfth?'",
+      "claim": "Alice → the Mock Turtle (dialogue): Alice eagerly asks how they managed on the twelfth day.",
+      "quote": "And how did you manage on the twelfth?"
+     },
+     {
+      "id": "e00076",
+      "verdict": "partly",
+      "reason": "Alice does snatch at the air after waiting for the Rabbit under the window, but she did not catch anything and only concludes it is 'just possible' he fell into a cucumber-frame; the claim states the causal fall as fact.",
+      "claim": "Alice → White Rabbit (action): Alice snatches at the air as the Rabbit comes under the window, making him fall into a cucumber-frame.",
+      "quote": "she suddenly spread out her hand, and made a snatch in the air"
+     },
+     {
+      "id": "e00574",
+      "verdict": "supported",
+      "reason": "The King says 'Read them,' directing the White Rabbit to read the verses.",
+      "claim": "the King of Hearts → White Rabbit (dialogue): The King orders the White Rabbit to read the verses.",
+      "quote": "“Read them,” said the King."
+     },
+     {
+      "id": "e00255",
+      "verdict": "partly",
+      "reason": "Alice does address the Dormouse about the sisters being 'in the well,' but she is asserting this rather than asking where treacle was drawn from, so the claimed question is slightly off.",
+      "claim": "Alice → the Dormouse (dialogue): Alice asks the Dormouse where the sisters drew treacle from",
+      "quote": "“But they were _in_ the well,” Alice said to the Dormouse, not choosing to notice this last remark."
+     },
+     {
+      "id": "e00051",
+      "verdict": "supported",
+      "reason": "Alice looks down with wonder at the Mouse's tail, remarks it is a long tail, and asks 'why do you call it sad?'",
+      "claim": "Alice → the Mouse (dialogue): Alice wonders at the Mouse's tail and asks why he calls it sad.",
+      "quote": "\"It _is_ a long tail, certainly,\" said Alice, looking down with wonder at the Mouse's tail"
+     },
+     {
+      "id": "e00111",
+      "verdict": "supported",
+      "reason": "Alice says 'I'm not a serpent!' indignantly and asks the Pigeon to let her alone.",
+      "claim": "Alice → the Pigeon (dialogue): Alice indignantly denies being a serpent and asks to be left alone.",
+      "quote": "“I’m _not_ a serpent!” said Alice indignantly. “Let me alone!”"
+     },
+     {
+      "id": "e00495",
+      "verdict": "supported",
+      "reason": "Alice goes round the court, gets behind Bill the Lizard, and takes his squeaking pencil away; 'sneaks' is a mild embellishment of 'got behind him'.",
+      "claim": "Alice → Bill the Lizard (action): Alice sneaks behind Bill the Lizard and takes away his squeaking pencil",
+      "quote": "she went round the court and got behind him, and very soon found an opportunity of taking it away"
+     },
+     {
+      "id": "e00476",
+      "verdict": "supported",
+      "reason": "Alice says 'It's the first position in dancing,' but is dreadfully puzzled by the whole thing.",
+      "claim": "Alice → the Mock Turtle (dialogue): Alice says it's the first position in dancing but is puzzled",
+      "quote": "It’s the first position in dancing."
+     },
+     {
+      "id": "e00090",
+      "verdict": "supported",
+      "reason": "Alice exclaims 'what a dear little puppy it was!' and says she would have liked teaching it tricks.",
+      "claim": "Alice → the puppy (thought): Alice fondly calls the puppy a dear little thing and wishes she could teach it tricks.",
+      "quote": "“And yet what a dear little puppy it was!” said Alice"
+     },
+     {
+      "id": "e00285",
+      "verdict": "supported",
+      "reason": "Asked by the Queen about the gardeners, Alice says 'How should I know?' and 'It's no business of mine.'",
+      "claim": "Alice → the Queen of Hearts (dialogue): Alice boldly says she does not know and it is not her business.",
+      "quote": "How should _I_ know?"
+     },
+     {
+      "id": "e00115",
+      "verdict": "supported",
+      "reason": "Alice insists 'I'm not a serpent, I tell you!' and begins 'I'm a—I'm a—'.",
+      "claim": "Alice → the Pigeon (dialogue): Alice insists again that she is not a serpent and starts to say what she is.",
+      "quote": "“But I’m _not_ a serpent, I tell you!” said Alice. “I’m a—I’m a—”"
+     },
+     {
+      "id": "e00482",
+      "verdict": "supported",
+      "reason": "Alice replies eagerly 'Oh, a song, please, if the Mock Turtle would be so kind' when the Gryphon offers one.",
+      "claim": "Alice → the Mock Turtle (dialogue): Alice eagerly asks for a song from the Mock Turtle",
+      "quote": "Oh, a song, please, if the Mock Turtle would be so kind"
+     },
+     {
+      "id": "e00077",
+      "verdict": "supported",
+      "reason": "The Rabbit calls 'Pat! Pat! Where are you?' and Pat answers 'Digging for apples, yer honour!', which implies he serves the Rabbit.",
+      "claim": "Pat is the servant of White Rabbit",
+      "quote": "Pat! Pat! Where are you?"
+     },
+     {
+      "id": "e00155",
+      "verdict": "partly",
+      "reason": "The cook is in the Duchess's kitchen and throws things at the Duchess and baby, but the text never explicitly says she is the Duchess's cook; the ownership is inferred.",
+      "claim": "the Duchess's cook is the cook of the Duchess",
+      "quote": "the cook took the cauldron of soup off the fire"
+     },
+     {
+      "id": "e00264",
+      "verdict": "supported",
+      "reason": "Seven says 'That's none of your business, Two!' to Two, matching the claim's direction and content.",
+      "claim": "Seven → Two (dialogue): Seven tells Two it is none of his business.",
+      "quote": "That’s none of _your_ business, Two!"
+     },
+     {
+      "id": "e00080",
+      "verdict": "supported",
+      "reason": "Pat replies 'Sure, it does, yer honour', and the following line 'Well, it's got no business there... go and take it away!' is the Rabbit's order to Pat. The speaker attribution is implied rather than stated in the excerpt.",
+      "claim": "White Rabbit → Pat (dialogue): The Rabbit orders Pat to go and take the arm away.",
+      "quote": "Well, it’s got no business there, at any rate: go and take it away!"
+     },
+     {
+      "id": "e00454",
+      "verdict": "supported",
+      "reason": "The Mock Turtle says 'no wise fish would go anywhere without a porpoise' in the quoted line.",
+      "claim": "the Mock Turtle → Alice (dialogue): The Mock Turtle says no wise fish would go anywhere without a porpoise",
+      "quote": "no wise fish would go anywhere without a porpoise."
+     },
+     {
+      "id": "e00064",
+      "verdict": "supported",
+      "reason": "Alice says aloud, addressing nobody in particular, 'I wish I had our Dinah here... She'd soon fetch it back!', where 'it' refers to the Mouse. The claim's 'aloud' and 'wishes' match.",
+      "claim": "Alice → Dinah (thought): Alice wishes aloud that her cat Dinah were there to fetch the Mouse back.",
+      "quote": "\"I wish I had our Dinah here, I know I do!\" said Alice aloud"
+     },
+     {
+      "id": "e00262",
+      "verdict": "unsupported",
+      "reason": "The quoted line is Five's remark that 'the Queen say only yesterday you deserved to be beheaded', addressed to a 'you' who is not identified as Two in the excerpt, and the claim's relation to the Queen of Hearts is not established by the text shown.",
+      "claim": "Two is a subject of the Queen of Hearts",
+      "quote": "I heard the Queen say only yesterday you deserved to be beheaded!"
+     },
+     {
+      "id": "e00061",
+      "verdict": "supported",
+      "reason": "The old Crab speaks 'to her daughter', and the young Crab answers 'Hold your tongue, Ma!', confirming the parent-child relation.",
+      "claim": "the young Crab is the daughter of the old Crab",
+      "quote": "an old Crab took the opportunity of saying to her daughter"
+     },
+     {
+      "id": "e00166",
+      "verdict": "supported",
+      "reason": "The text says the Duchess 'kept tossing the baby violently up and down' while singing the second verse, and the baby howls.",
+      "claim": "the Duchess → the baby (action): The Duchess tosses the baby violently up and down while singing",
+      "quote": "she kept tossing the baby violently up and down, and the poor little thing howled so"
+     },
+     {
+      "id": "e00336",
+      "verdict": "supported",
+      "reason": "Alice says 'It belongs to the Duchess: you'd better ask her about it.' to the crowd, matching the claim.",
+      "claim": "Alice → the Duchess (mention): Alice tells the crowd the Cat belongs to the Duchess and they should ask her",
+      "quote": "“It belongs to the Duchess: you’d better ask _her_ about it.”"
+     },
+     {
+      "id": "e00477",
+      "verdict": "supported",
+      "reason": "The Gryphon 'repeated impatiently: Go on with the next verse' to Alice.",
+      "claim": "the Gryphon → Alice (dialogue): The Gryphon impatiently tells Alice to go on with the next verse",
+      "quote": "Go on with the next verse"
+     },
+     {
+      "id": "e00181",
+      "verdict": "supported",
+      "reason": "Alice addresses the Cat as 'Cheshire Puss,' timidly, and asks 'which way I ought to go from here?'",
+      "claim": "Alice → the Cheshire Cat (dialogue): Alice timidly addresses the Cat as Cheshire Puss and asks which way she ought to go",
+      "quote": "“Cheshire Puss,” she began, rather timidly, as she did not at all know whether it would like the name"
+     },
+     {
+      "id": "e00357",
+      "verdict": "supported",
+      "reason": "Alice replies to the Duchess's mustard remark, exclaiming 'it's a vegetable.'",
+      "claim": "Alice → the Duchess (dialogue): Alice exclaims that mustard is a vegetable.",
+      "quote": "Oh, I know!"
+     },
+     {
+      "id": "e00220",
+      "verdict": "supported",
+      "reason": "The Hatter asks 'What day of the month is it?' while turning to Alice and looking at his watch.",
+      "claim": "the Hatter → Alice (dialogue): The Hatter asks Alice what day of the month it is while examining his watch.",
+      "quote": "“What day of the month is it?” he said, turning to Alice"
+     },
+     {
+      "id": "e00132",
+      "verdict": "supported",
+      "reason": "The text says 'Then they both bowed low, and their curls got entangled together,' so the mutual bow and tangled curls are described.",
+      "claim": "the Frog-Footman → the Fish-Footman (action): The two footmen bow low to each other and their curls entangle",
+      "quote": "Then they both bowed low, and their curls got entangled together."
+     },
+     {
+      "id": "e00227",
+      "verdict": "supported",
+      "reason": "The Hatter 'poured a little hot tea upon' the sleeping Dormouse's nose.",
+      "claim": "the Hatter → the Dormouse (action): The Hatter pours hot tea on the sleeping Dormouse's nose.",
+      "quote": "“The Dormouse is asleep again,” said the Hatter, and he poured a little hot tea upon its nose."
+     },
+     {
+      "id": "e00429",
+      "verdict": "supported",
+      "reason": "Alice timidly says 'It must be a very pretty dance,' in response to the Mock Turtle.",
+      "claim": "Alice → the Mock Turtle (dialogue): Alice timidly remarks that the dance must be very pretty",
+      "quote": "It must be a very pretty dance"
+     },
+     {
+      "id": "e00122",
+      "verdict": "supported",
+      "reason": "Alice says the matter matters to her, that she is not looking for eggs, and that she doesn't like them raw, so she wouldn't want the Pigeon's.",
+      "claim": "Alice → the Pigeon (dialogue): Alice says it matters to her and that she does not want the Pigeon's eggs raw.",
+      "quote": "“It matters a good deal to _me_,” said Alice hastily; “but I’m not looking for eggs”"
+     },
+     {
+      "id": "e00081",
+      "verdict": "supported",
+      "reason": "Pat's whispered line 'Sure, I don't like it, yer honour, at all, at all!' is addressed to the Rabbit and expresses his dislike of the task.",
+      "claim": "Pat → White Rabbit (dialogue): Pat tells the Rabbit he does not like the task at all.",
+      "quote": "Sure, I don’t like it, yer honour, at all, at all!"
+     },
+     {
+      "id": "e00078",
+      "verdict": "supported",
+      "reason": "The Rabbit calls 'Pat! Pat! Where are you?' in an angry voice and then says angrily 'Come and help me out of this!'",
+      "claim": "White Rabbit → Pat (dialogue): The Rabbit calls angrily for Pat and orders him to help him out of the cucumber-frame.",
+      "quote": "Here! Come and help me out of _this!_"
+     },
+     {
+      "id": "e00246",
+      "verdict": "supported",
+      "reason": "Alice replies 'in an offended tone' to the March Hare's offer of more tea that she has had nothing yet.",
+      "claim": "Alice → the March Hare (dialogue): Alice replies offended that she has had nothing yet",
+      "quote": "“I’ve had nothing yet,” Alice replied in an offended tone, “so I can’t take more.”"
+     },
+     {
+      "id": "e00563",
+      "verdict": "supported",
+      "reason": "The White Rabbit says 'I haven't opened it yet... but it seems to be a letter, written by the prisoner to—to somebody,' in reply to the Queen.",
+      "claim": "White Rabbit → the Queen of Hearts (dialogue): The White Rabbit says he hasn't opened it but it seems to be a letter from the prisoner.",
+      "quote": "“I haven’t opened it yet,” said the White Rabbit, “but it seems to be a letter, written by the prisoner to—to somebody.”"
+     },
+     {
+      "id": "e00604",
+      "verdict": "supported",
+      "reason": "The quote and text confirm the sister is Alice's own little sister, though the claim is circular as phrased.",
+      "claim": "Alice's sister is the sister of Alice",
+      "quote": "this same little sister of hers would, in the after-time, be herself a grown woman"
+     },
+     {
+      "id": "e00486",
+      "verdict": "supported",
+      "reason": "The Gryphon cries 'Chorus again!' and the Mock Turtle begins to repeat it, matching the claimed direction and action.",
+      "claim": "the Gryphon → the Mock Turtle (dialogue): The Gryphon calls for a chorus again",
+      "quote": "Chorus again!"
+     },
+     {
+      "id": "e00363",
+      "verdict": "supported",
+      "reason": "The Duchess asks 'Thinking again?' with another dig of her chin, addressed to Alice.",
+      "claim": "the Duchess → Alice (dialogue): The Duchess asks if Alice is thinking again, digging her chin.",
+      "quote": "Thinking again?"
+     },
+     {
+      "id": "e00530",
+      "verdict": "partly",
+      "reason": "The text says the other guinea-pig cheered and was suppressed, but it is passive and never names the officers as the agents.",
+      "claim": "the officers of the court → the guinea-pigs (action): The officers suppress the other cheering guinea-pig",
+      "quote": "Here the other guinea-pig cheered, and was suppressed."
+     },
+     {
+      "id": "e00518",
+      "verdict": "supported",
+      "reason": "The March Hare interrupts the Hatter in a great hurry to say 'I didn't!', denying what the Hatter was saying.",
+      "claim": "the March Hare → the Hatter (dialogue): The March Hare interrupts to deny what the Hatter said",
+      "quote": "\"I didn't!\" the March Hare interrupted in a great hurry."
+     },
+     {
+      "id": "e00417",
+      "verdict": "supported",
+      "reason": "Alice exclaims 'What a curious plan!' right after the Mock Turtle describes the schedule.",
+      "claim": "Alice → the Mock Turtle (dialogue): Alice exclaims that the plan is curious.",
+      "quote": "What a curious plan!"
+     },
+     {
+      "id": "e00348",
+      "verdict": "supported",
+      "reason": "Alice whispers 'Somebody said, ... that it's done by everybody minding their own business!' in response to the Duchess.",
+      "claim": "Alice → the Duchess (dialogue): Alice whispers that the world is kept going by everyone minding their own business.",
+      "quote": "Somebody said,"
+     },
+     {
+      "id": "e00294",
+      "verdict": "supported",
+      "reason": "The Queen orders 'Turn them over!' and the Knave does so very carefully with one foot.",
+      "claim": "the Knave of Hearts → the three gardeners (action): The Knave carefully turns the gardeners over with one foot.",
+      "quote": "The Knave did so, very carefully, with one foot."
+     },
+     {
+      "id": "e00219",
+      "verdict": "supported",
+      "reason": "The Dormouse offers the 'breathe/sleep' equivalence and the Hatter replies 'It is the same thing with you'; the Hatter is addressing the Dormouse.",
+      "claim": "the Hatter → the Dormouse (dialogue): The Hatter tells the Dormouse that for it the two statements are the same.",
+      "quote": "“It _is_ the same thing with you,” said the Hatter"
+     }
+    ]
+   }
+  },
+  "quote_verification": {
+   "pipeline": 0.9984
+  }
+ }
+}

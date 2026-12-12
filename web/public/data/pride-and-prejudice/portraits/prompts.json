@@ -1,0 +1,240 @@
+{
+ "book": "pride-and-prejudice",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c006",
+   "name": "Elizabeth Bennet",
+   "kind": "person",
+   "prompt": "A young woman of about twenty, fair countenance and a thin face with plain, unremarkable features, a nose lacking character and tolerable teeth. Her dark eyes are bright and fine, with a beautiful, intelligent expression and fine colour, shape and eyelashes. Her hair is plainly dressed in soft brown curls. She has a light, pleasing figure, shown in a simple high-waisted white muslin gown with a modest neckline and a narrow ribbon sash. She stands with a slight, spirited tilt of the head, one hand resting at her waist, her expression quick and observant. Background: a softly blurred English country drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c012",
+   "name": "Fitzwilliam Darcy",
+   "kind": "person",
+   "prompt": "A tall, handsome gentleman in his late twenties, with a fine upright figure and noble bearing. His face has perfectly good features, a pleasing mouth when he speaks, and a very satirical eye; his expression is serious and a little stately, with a forbidding, proud countenance. Dark hair neatly styled. He wears a dark high-collared coat, white cravat and waistcoat, standing head-and-shoulders with a dignified, reserved pose. Background: softly blurred drawing room of a grand country house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 12,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c007",
+   "name": "Jane Bennet",
+   "kind": "person",
+   "prompt": "A young woman in her early twenties, gentle and handsome, with a lovely, healthful face and a warm complexion. Her light brown hair is simply dressed in soft curls framing her face. She has kind, expressive eyes and a sweet, serene expression with a soft smile. She wears a modest, pale muslin gown with a delicate fichu and a simple ribbon at the waist. She stands in a calm, graceful pose, hands lightly clasped, head-and-shoulders view. Background: a softly lit drawing room with pale curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c009",
+   "name": "Mrs. Bennet",
+   "kind": "person",
+   "prompt": "A middle-aged woman of handsome features, her face still comely though she speaks of her beauty being past its prime. She has a fair complexion, dark eyes, and brown hair dressed in soft curls beneath a modest lace cap. She wears a high-waisted muslin gown with a fichu and a small brooch at the throat. Her expression is animated and eager, one hand raised as if pressing a point in conversation. Background: a bright morning room at Longbourn. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "Charles Bingley",
+   "kind": "person",
+   "prompt": "A young gentleman of about three-and-twenty, good-looking and gentlemanlike, with a pleasant, open countenance and a warm, easy smile. His hair is light brown, neatly cut and slightly waved, and his eyes are friendly and blue. He has a slim, upright build and wears a well-cut dark blue tailcoat, a white cravat and a pale waistcoat. He stands relaxed, one hand resting at his side, looking directly and kindly at the viewer. Background: a sunlit country drawing room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c029",
+   "name": "George Wickham",
+   "kind": "person",
+   "prompt": "A handsome young man of about twenty-five, clean-shaven with a fine countenance and an open, pleasing expression that suggests goodness. He has a good figure and a confident, easy bearing. His hair is neatly cut and dark brown. He wears the red coat of a militia officer with a white cross-belt and a high collar, and a sword hilt shows at his side. He stands head-and-shoulders, turned slightly toward the viewer with a charming, agreeable smile. Background: a sunlit Meryton street with blurred redcoats. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c025",
+   "name": "Mr. Collins",
+   "kind": "person",
+   "prompt": "A tall, heavy-looking young man of twenty-five, with a full face, pale complexion and neatly combed dark hair. He wears a sober dark clerical coat with a high white collar and a plain waistcoat. His expression is grave and stately, chin slightly lifted, one hand resting formally at his breast in a stiff, self-important pose. Background: a quiet parsonage study with shelves of books. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "Mr. Bennet",
+   "kind": "person",
+   "prompt": "A middle-aged English gentleman of about fifty, with a lean face, a high forehead, and thinning dark hair greying at the temples. His eyes are shrewd and amused, one eyebrow slightly raised, and his mouth curves in a dry, ironic half-smile. He wears a plain dark coat, a waistcoat, and a white cravat, and holds a small book loosely in one hand, his posture relaxed and faintly detached. Background: a quiet, book-lined study with soft daylight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Lydia Bennet",
+   "kind": "person",
+   "prompt": "A tall, stout, well-grown fifteen-year-old English girl with a fine complexion and a good-humoured countenance, her light brown hair gathered in loose curls under a simple bonnet, bright eager eyes and a wide, self-satisfied smile. She wears a light muslin day dress with a fichu and a ribbon sash, one hand raised in a lively, fearless gesture, her pose unabashed and noisy, head tilted as if flirting with someone just out of view. Background: a sunlit Meryton street with red-coated figures blurred. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "Charlotte Lucas",
+   "kind": "person",
+   "prompt": "A plain-featured English gentlewoman of about twenty-seven, with a sensible, composed face, a modest nose and a calm, observant expression. Her hair is brown and plainly dressed, gathered smoothly beneath a simple cap. She wears a high-waisted, unadorned day gown of muted grey-green with a modest neckline and a small fichu. She stands head-and-shoulders, turned slightly, hands folded quietly, her pose attentive and good-humoured. Background: a quiet drawing-room with soft daylight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c026",
+   "name": "Lady Catherine de Bourgh",
+   "kind": "person",
+   "prompt": "A tall, large, imposing middle-aged woman with strongly-marked features, a high nose and firm jaw, her dark hair dressed in long curls like black candles beneath a small plumed hat. She wears a rich dark gown with a lace collar and a heavy shawl, one gloved hand raised in an authoritative gesture. Her expression is haughty and self-important, chin lifted, eyes sharp and appraising, shoulders squared as she addresses the viewer. Background: a grand drawing-room with tall windows and heavy drapes. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c014",
+   "name": "Caroline Bingley",
+   "kind": "person",
+   "prompt": "A handsome young woman of about twenty-five, with an elegant figure and graceful bearing, shown head and shoulders. Her face is fine-featured and composed, with a cool, appraising expression and a slight, self-satisfied smile. Her dark hair is arranged in a fashionable upswept style with soft curls at the sides. She wears a rich, high-waisted gown of deep amber silk with a fine lace collar and a small pearl pendant, one gloved hand resting lightly at her shoulder. Background: a softly lit drawing room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c010",
+   "name": "Kitty Bennet",
+   "kind": "person",
+   "prompt": "A young English gentlewoman of about seventeen, slight and delicate in build, shown head and shoulders. She has a soft oval face with a fair complexion, light brown hair dressed in a simple knot with a few loose curls, and pale blue eyes. She wears a plain white muslin gown with a modest neckline and a thin ribbon at the waist, and holds a folded fan. Her expression is fretful and petulant, lips slightly pursed, head tilted as if complaining. Background: a sunlit drawing-room window with pale curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c030",
+   "name": "Mrs. Gardiner",
+   "kind": "person",
+   "prompt": "A woman in her mid-thirties, elegant and composed, with a calm intelligent face, softly arched brows and warm observant eyes. Her hair is plainly dressed and neat, and she wears a modest high-waisted day dress with a light shawl and a small bonnet or cap. She holds a folded letter or a small reticule, her expression kindly and thoughtful, turned slightly toward the viewer in a gentle, attentive pose. Background: a quiet drawing-room with soft daylight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "Sir William Lucas",
+   "kind": "person",
+   "prompt": "A middle-aged English gentleman of comfortable build, with a round, ruddy, good-humoured face, short greying brown hair receding at the temples, and warm dark eyes. He wears a neat dark-blue tailcoat of the period, a white cravat and waistcoat, and a courteous, genial expression, half-bowing with one hand raised in a gallant gesture of greeting. Background: a softly blurred assembly-room interior with candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c031",
+   "name": "Mr. Gardiner",
+   "kind": "person",
+   "prompt": "A middle-aged English gentleman of sensible, gentlemanlike appearance, with a calm, intelligent face, neatly combed brown hair touched with grey, and observant dark eyes. He has a modest, upright build and wears a plain dark coat, a white cravat and a waistcoat suited to the early nineteenth century. His expression is kind and composed, and he stands with a relaxed, attentive pose, one hand resting lightly at his side. Background: a softly blurred drawing room with a window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "Georgiana Darcy",
+   "kind": "person",
+   "prompt": "A tall, graceful girl of about sixteen, with a womanly figure and a face showing sense and good-humour rather than striking beauty. Her hair is plainly dressed, her eyes gentle and shy, her expression modest and unassuming. She wears a simple, high-waisted pale muslin gown with a modest neckline and a light shawl, hands lightly clasped, standing with quiet, diffident posture. Background: a softly blurred drawing-room at Pemberley. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "Mrs. Philips",
+   "kind": "person",
+   "prompt": "A middle-aged English woman of comfortable, rounded build, with a plump face, a small nose, and bright, sociable dark eyes. Her hair is dressed in short curls beneath a soft lace cap. She wears a modest, well-made gown of muted plum with a fichu and a plain brooch at the throat, and a shawl over her shoulders. She holds a small coffee cup and saucer, smiling warmly and leaning slightly forward as if mid-conversation. Background: a softly lit Meryton drawing room with a card table. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c033",
+   "name": "Colonel Fitzwilliam",
+   "kind": "person",
+   "prompt": "A gentleman of about thirty years old, male, with a plain, not handsome face, a pleasant open expression and a gentlemanly bearing. He has short dark brown hair, brown eyes and a neat, upright build. He wears a dark blue regimental coat with a high collar, gold buttons and a white cravat, one hand resting on a folded newspaper. He stands in a relaxed, attentive pose, head slightly turned as if listening. Background: a softly lit drawing room with a window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c015",
+   "name": "Louisa Hurst",
+   "kind": "person",
+   "prompt": "A handsome woman in her late twenties, fair-complexioned with a smooth oval face and calm, slightly haughty grey eyes. Her brown hair is arranged in an elegant evening style with soft curls framing her temples. She has a full, well-fed figure and wears a rich, high-waisted silk gown in muted rose with a lace fichu and a small pearl pendant. She stands with one gloved hand resting lightly on her other arm, her expression composed and faintly disdainful. Background: a softly lit drawing room in an English townhouse. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c011",
+   "name": "Mary Bennet",
+   "kind": "person",
+   "prompt": "A young woman of about nineteen, the plainest of her sisters, with a thin, serious face, small dark eyes, and brown hair dressed in a simple knot. She wears a modest high-necked grey muslin gown with a plain white collar. She holds an open book against her chest and a folded sheet of extracts in one hand, her lips slightly parted as if moralizing, her expression earnest and a little self-satisfied. Background: a quiet, softly blurred book-lined parlour. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "Lady Lucas",
+   "kind": "person",
+   "prompt": "A middle-aged English gentlewoman of comfortable, rounded build, with a pleasant, softly lined face and a small, knowing smile. Her hair is grey-streaked and dressed plainly under a modest lace cap. She wears a high-necked, long-sleeved gown of muted plum silk with a fine fichu and a simple brooch at the throat. She stands with her hands lightly clasped, head slightly tilted, wearing the expression of a satisfied neighbour paying a call. Background: a sunlit drawing-room with floral wallpaper. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c019",
+   "name": "Colonel Forster",
+   "kind": "person",
+   "prompt": "A middle-aged man, around forty-five, with a ruddy, weathered complexion and a firm jaw, short dark hair greying at the temples, and steady brown eyes. He wears a scarlet militia colonel's coat with gold epaulettes, a high collar, and a white stock at the throat. His expression is grave and concerned, shoulders squared, one gloved hand resting on the hilt of a dress sword at his side. Background: a softly blurred regimental parade ground at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c027",
+   "name": "Miss de Bourgh",
+   "kind": "person",
+   "prompt": "A young woman of distinguished birth, thin and small in build, with a pale, sickly complexion and insignificant features that nonetheless mark her gentle lineage. Her hair is plainly dressed, her eyes lowered, her expression cross-looking and weary. She wears a modest high-waisted pale gown with a simple shawl, seated with hands folded, speaking very little in a low voice. Background: a softly blurred drawing room at Rosings. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c013",
+   "name": "Mr. Hurst",
+   "kind": "person",
+   "prompt": "A middle-aged English gentleman of the Regency period, stout and comfortably built, with a full face, ruddy cheeks, and short dark hair receding at the temples. He wears a dark high-collared coat, a white cravat, and a waistcoat, holding a playing card loosely between two fingers. His expression is indolent and self-satisfied, with a slight, indifferent smile, and he stands in a relaxed, half-turned pose. Background: a softly lit drawing room with a card table. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

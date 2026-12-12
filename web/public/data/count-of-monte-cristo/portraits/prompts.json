@@ -1,0 +1,243 @@
+{
+ "book": "count-of-monte-cristo",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c003",
+   "name": "Edmond Dantès",
+   "kind": "person",
+   "prompt": "A tall, slim man of about thirty-three with a rounded, muscular figure, an oval face lengthened and pale, a high forehead with furrowed brow and arched eyebrows, black eyes and hair as dark as a raven's wing, thick lips and pearly teeth, a firm mouth and a countenance marked by an indelible sadness, melancholy eyes with gloomy fires. He wears a plain dark high-collared coat of the 1830s and stands head-and-shoulders, one hand resting on a folded letter, expression stern and immovable yet mild. Background: a dim study with tall shuttered windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 15,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c036",
+   "name": "Albert de Morcerf",
+   "kind": "person",
+   "prompt": "A young man of about twenty, elegant and well-looking, with a notably pale complexion of which he is proud. His face is smooth and refined, with dark eyes and neatly groomed dark hair. He wears clothes of a most antiquated cut: a close-fitting high-collared coat with old-fashioned wide lapels, a waistcoat and a knotted cravat. He stands head-and-shoulders, one gloved hand resting lightly on a slender walking cane, his expression composed and slightly proud. Background: a softly blurred Parisian drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "Danglars",
+   "kind": "person",
+   "prompt": "A man of about twenty-six with dark hair falling low over his brow and neatly groomed features. He is stout, with a broad, well-fed build, wearing a fine greatcoat bearing the ribbon of the Legion of Honor. He stands turned slightly, one hand resting at his coat, his expression cool and calculating. Background: a dimly lit Parisian banking office. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 10,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Pseudo-scientific caricature of features (flat forehead, enlarged skull, coarse ears, projecting cheekbones, harsh features, heartless smile) that demeans the character through exaggerated, animal-like traits. Rewritten with ordinary features, keeping age, build, hair, costume, pose and the calculating expression."
+  },
+  {
+   "id": "c009",
+   "name": "Valentine de Villefort",
+   "kind": "person",
+   "prompt": "A tall, graceful nineteen-year-old young woman of fair complexion, with bright chestnut hair softly framing her face, deep blue eyes with a soft, languishing gaze, and cheeks tinted with varying hues. She has a pearly neck and slender white fingers, one hand lightly raised as if in gratitude. She wears a modest high-necked pale muslin gown of the 1830s with a small lace collar, her expression gentle and earnest, head slightly tilted in a quiet, hopeful pose. Background: a softly blurred moonlit garden with an iron gate. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c013",
+   "name": "Gérard de Villefort",
+   "kind": "person",
+   "prompt": "A twenty-seven-year-old man of slender, meagre build, with a pale, now yellow complexion and a grave, severe face held in a calm expression. His noble countenance shows a severe brow, deep-set, hollow, haggard eyes, and a set mouth. He wears gold spectacles that seem part of his face, is dressed entirely in black with a white tie, and has a slight red ribbon in his button-hole like a streak of blood. He stands with a haughty bearing and a piercing, inquisitorial look, glacial politeness in his pose. Background: a dim, severe magistrate's study with dark wood panels. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c045",
+   "name": "Franz d'Épinay",
+   "kind": "person",
+   "prompt": "A young adult man of about twenty-five, clean-shaven with a smooth oval face, dark brown hair neatly parted and slightly waved, calm dark eyes, and a slim upright build. He is dressed half artist, half dandy: a velvet-collared dark coat over a loose cravat, a waistcoat with a fine chain, and a soft wide-brimmed hat held in one hand. His expression is curious and level-headed, head slightly tilted as if questioning, shoulders relaxed. Background: a softly blurred Italian hotel salon by lamplight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c007",
+   "name": "Caderousse",
+   "kind": "person",
+   "prompt": "A tall, strong man of about forty-five with a weathered, sun-browned complexion and a thick curly beard slightly grayed. His dark, deep-set eyes are bright and watchful, and his teeth are ordinary and even. He wears a red handkerchief twisted round his gray hair and worn, dirty garments over sturdy limbs. One large hand holds a knife at his side. He has a straight, ordinary nose and a wary, resentful expression, shown head-and-shoulders. Background: a dim, grimy inn doorway at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Animal-like features (teeth sharp as a wolf's), hooked nose and dark complexion framed as menacing, and a brutish, gigantic, bony caricature of a man of colour-coded appearance; features need neutral dignified description while keeping the rough innkeeper look."
+  },
+  {
+   "id": "c019",
+   "name": "M. Noirtier",
+   "kind": "person",
+   "prompt": "An elderly man, about fifty, with a dark complexion, long white hair flowing over his shoulders, thick black eyebrows and lashes shading bright, expressive, intelligent eyes. His rigid, marble-like features hold a noble and austere expression, though his body is paralyzed and immovable, one withered hand resting still. He is seated in a chair, wearing a blue frock-coat buttoned up close and decorated with the Legion of Honor, his eloquent eyes communicating silently. Background: a quiet dimly lit study with dark wood panels. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 12,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c044",
+   "name": "Maximilien Morrel",
+   "kind": "person",
+   "prompt": "A tall, powerful young man of about twenty-five with a refined, dignified bearing, a large open brow and piercing bright eyes. His rich glossy black hair is swept back, and he wears a black moustache and beard. His noble, sincere countenance has fine features and a grave, modest expression. He wears a rich uniform, half French and half Oriental, its broad chest decorated with the Legion of Honor. He stands head-and-shoulders, turned slightly, one hand resting at his breast. Background: a softly blurred Parisian salon with warm lamplight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c073",
+   "name": "Benedetto",
+   "kind": "person",
+   "prompt": "A tall, well-proportioned young man of about twenty-five with a fair complexion, very light blond hair curled and well-kept, and a red moustache over a smooth chin. His large, deep blue eyes hold a vivacious, calm and brilliant look, and a faint malicious smile plays on his lips. He is fashionably dressed in a dark coat and white waistcoat, one white-gloved hand resting on his hat, the other tucked into the waistcoat, an embroidered handkerchief showing, polished boots below. Background: a softly blurred Parisian drawing-room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "Mercédès",
+   "kind": "person",
+   "prompt": "A young woman of seventeen with a dark complexion, black hair, and bright jet-black eyes veiled beneath thickly fringed lashes. Her face is radiant, with ripe, round, coral lips. She is slender, with brown arms bare to the elbow and delicately moulded fingers. She wears a simple Catalan dress of red cotton with a gray and blue clocked stocking, her arched foot in a light shoe. Her expression is sweet and high-bearing, her pose light and free. Background: sunlit Marseilles harbour with moored fishing boats. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c067",
+   "name": "Baroness Danglars",
+   "kind": "person",
+   "prompt": "A woman in her late thirties, still strikingly handsome though past the first bloom of youth, with a white complexion and brilliant sparkling eyes. Her dark hair is dressed in smooth, elegant curls framing her face. She wears a rich Parisian evening gown of the 1830s, a silk shawl over her shoulders and a single strand of pearls at her throat. Her expression is composed and watchful, lips faintly curved, one gloved hand resting lightly at her collarbone. Background: a softly lit Parisian drawing room with gilded mirrors. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c077",
+   "name": "Madame de Villefort",
+   "kind": "person",
+   "prompt": "A woman of about twenty-five, fair-skinned, with a round face and fair, round arms visible at the edge of her sleeves. Her hair is dark and dressed smoothly back. She has thin lips, calm pale eyes, and a composed, watchful expression. She wears a high-waisted dark silk gown of the 1830s with a modest neckline, a small brooch at her throat, and long gloves; one gloved hand rests lightly at her waist. Her pose is upright and still, head slightly turned. Background: a softly blurred drawing room with heavy drapes. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Fernand Mondego",
+   "kind": "person",
+   "prompt": "A tall, strapping man of about forty-five with a dark complexion and red-tinged skin, black eyes glistening fiercely beneath black eyebrows, a black moustache, and short-cropped almost white hair in military fashion. His careworn, livid face is wrinkled by time, making him look older than his years. He wears plain dark clothes with the ribbons of his orders at his button-hole, and a large wound shows on his right hand. He stands head-and-shoulders, expression grim and guarded. Background: a dimly lit Parisian salon with heavy drapes. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "M. Morrel",
+   "kind": "person",
+   "prompt": "An older man of about sixty, clean-shaven, with white hair combed back and deep furrows on his brow. His eyes carry an irresolute, wandering look, and his face shows the strain of worry. He wears a sober dark coat of the 1830s with a high-collared shirt and plain cravat. He is shown head and shoulders, turned slightly, one hand resting on a folded ledger, his expression anxious yet dignified. Background: a dim merchant's office with ledgers and a window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c071",
+   "name": "Eugénie Danglars",
+   "kind": "person",
+   "prompt": "A young woman of about twenty with a naturally pale complexion, raven black hair with rebellious natural waves and magnificent braids, a white rose half concealed in it. Large black eyes under well-arched ebony brows, a habitual frown, a nose like a chiselled Juno, a large mouth with pearly white teeth and carmine lips, a dark mole at the corner of her mouth. She has a straight, beautiful figure and a haughty, resolute, cold and satirical bearing, head lifted, shoulders square, one hand resting at her throat. Background: a dim lamplit drawing room with heavy drapes. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 15,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c029",
+   "name": "Abbé Faria",
+   "kind": "person",
+   "prompt": "An elderly Italian priest, aged about sixty-five, slight of build with a thin face lined by care. His hair has turned white, thick gray eyebrows frame deep-set, penetrating eyes, and a long, still-dark beard reaches his chest. He wears a worn cassock and tattered vestments. His right arm hangs limp from paralysis; his left hand holds a slender pointed pen made from cartilage. His expression carries an air of melancholy dignity. Background: a dim stone prison cell with faint candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Disability wording 'paralyzed and useless' is demeaning; rewritten as a neutral description of the paralysis."
+  },
+  {
+   "id": "c070",
+   "name": "Beauchamp",
+   "kind": "person",
+   "prompt": "A man in his late twenties, clean-shaven with a high forehead, dark hair combed back, and sharp, observant brown eyes. He wears a dark tailored frock coat, a white cravat and a waistcoat, holding a folded newspaper in one hand. His expression carries a peculiar smile expressing every emotion, at once wry and probing, as he leans slightly forward in a relaxed, confident pose. Background: a softly lit Parisian salon with bookshelves. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c061",
+   "name": "Bertuccio",
+   "kind": "person",
+   "prompt": "A man of about forty-five to fifty years old with a copper complexion and a dark, intelligent face, standing in a head-and-shoulders portrait. He has short dark hair, deep-set dark eyes, and a grave, watchful expression. He wears a plain dark coat and a modest cravat suited to a steward's role, and holds a small leather ledger in one hand. His pose is upright and reserved, with a neutral, dignified bearing. Background: a dim study with shelves and a single candle. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c050",
+   "name": "Luigi Vampa",
+   "kind": "person",
+   "prompt": "A young man of about twenty-two, of middle height and lean build, with a weathered olive face, dark eyes and short black hair. He wears a rough shepherd's tunic of coarse brown cloth over a linen shirt, a broad leather belt at his waist holding a dagger with a carved wooden handle. His expression is watchful and proud, one hand resting near the dagger, head turned slightly as if listening. Background: sunlit Roman hills and scrubland. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c068",
+   "name": "Lucien Debray",
+   "kind": "person",
+   "prompt": "A tall young man in his late twenties, with light hair neatly combed and clear gray eyes, fair complexion and an easy, self-assured expression. He wears a blue coat with gold buttons and a crisp white neckcloth. A tortoiseshell eye-glass is held up to one eye by a thin cord, and his other hand rests casually at his side. He is shown head and shoulders, turned slightly toward the viewer with a faint, knowing smile. Background: a softly blurred Parisian salon with gilded mirrors. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c010",
+   "name": "Haydée",
+   "kind": "person",
+   "prompt": "A nineteen-year-old woman of purely Grecian countenance, delicately fair, with large dark melting eyes, a finely formed nose, coral lips and pearly teeth. Her intensely black hair, tinged with blue, is dressed with a purple rose beneath a small gold-colored silk cap embroidered with pearls. She wears a blue and white striped vest with silver loops and pearl buttons, a bodice fastened with three diamond clasps showing an ivory throat, and white satin trousers embroidered with pink roses. Her exquisitely moulded arms and slender fingers rest calmly; she gazes forward with quiet dignity. Background: softly blurred Greek chamber with pale marble. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 17,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c069",
+   "name": "Château-Renaud",
+   "kind": "person",
+   "prompt": "A handsome young man of about thirty, clean-shaven with a smooth, well-formed face and short dark hair neatly combed. He has clear, confident eyes and an easy, upright bearing. He wears a well-cut dark frock coat of the 1830s with a high-collared white shirt and a simple knotted cravat, one gloved hand resting lightly at his lapel. His expression is warm and composed, a slight smile, head turned a little to one side. Background: a softly lit Parisian salon with gilded mirrors. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c060",
+   "name": "Andrea Rondolo",
+   "kind": "person",
+   "prompt": "A short, fat man in his thirties, with a broad face marked by brutal cruelty: heavy brow, hard flat mouth, small dark eyes glaring sideways. Coarse black hair cut close, stubbled jaw, thick neck. He wears a rough, stained linen shirt and a dark sleeveless jerkin, wrists bound with rope. His shoulders are hunched and tense, hands clenched, as if straining against restraint. Background: a sunlit Roman prison courtyard. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c035",
+   "name": "Ali",
+   "kind": "person",
+   "prompt": "A dignified adult Nubian man with deep black skin, a calm intelligent countenance and sparkling dark eyes, shown head and shoulders. He wears a plain white tunic of simple cut. His head is bare, hair close-cropped, and his expression is composed and alert, lips gently closed as a mute man's. He stands upright with a quiet, watchful pose, one hand resting near his chest in a respectful gesture. Background: softly blurred stone terrace of a grand Mediterranean house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "book": "war-and-peace",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c021",
+   "name": "Pierre Bezúkhov",
+   "kind": "person",
+   "prompt": "A stout, heavily built man of average height and broad frame, with close-cropped hair and round spectacles over shortsighted eyes. His plain face has a grave, rather gloomy look softened by a kindly, simple and modest expression and a gentle childlike smile. He wears a dark early-nineteenth-century coat and cravat, his huge red hands held awkwardly, one big arm slightly raised in a shy, eager pose. Background: a softly blurred Russian drawing room with candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c015",
+   "name": "Prince Andrew Bolkónski",
+   "kind": "person",
+   "prompt": "A handsome young man of medium height with firm, clearcut features, a pale forehead marked by a fresh horizontal wrinkle between his brows, and fine, bright eyes. His expression is tranquil and impenetrable, with a stern, proud set to his face. He has a delicate mustache and a slender, apparently delicate build. He wears a dark green military coat with a high collar and gold epaulettes, one small white hand resting on the hilt of a sword. His hair is short and dark, and his pose is upright and composed. Background: a softly blurred military tent at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c037",
+   "name": "Natásha Rostóva",
+   "kind": "person",
+   "prompt": "A slender thirteen-year-old girl with a broad neck and large mouth, black eyes shining from under black curls tossed backward, not pretty but full of life. She wears a simple pale muslin dress with a lace-frilled hem, her thin bare arms and slender little fingers hanging at her sides, a small red burn scar on one long delicate arm. Her expression is wildly bright and a little frightened, lips parted as if about to speak. Background: a softly blurred ballroom with warm candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c038",
+   "name": "Nicholas Rostóv",
+   "kind": "person",
+   "prompt": "A young man of about twenty, short in build, with curly dark hair and an open, eager, good-natured face, pale and rosy-cheeked, a smooth handsome forehead, dark hairs showing on his upper lip and a newly grown dark little mustache. He wears a hussar jacket laced with silver and the Cross of St. George, stylish riding breeches and boots with pointed toes and small silver spurs, and a ring with a cameo of Laocoön's head. Kind, honest eyes, a warm smile, one vigorous fist resting at his side. Background: a softly blurred army camp at dawn. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 12,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c014",
+   "name": "Princess Mary Bolkónskaya",
+   "kind": "person",
+   "prompt": "A young woman of about twenty-five, slender and plainly dressed in a high-necked dark gown with a modest lace collar, her brown hair parted simply and gathered at the back. Her face is thin and pale with sunken, faded outlines, yet her large, deep, luminous eyes, slightly shortsighted, give it a calm radiance. She holds a small prayer book in one slender, delicate hand, her expression gentle and thoughtful, her head slightly tilted in a timid, graceful pose. Background: a quiet Russian country house drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Napoleon Bonaparte",
+   "kind": "person",
+   "prompt": "A short, stout, undersized man of middle age with a full, young-looking face, a prominent chin, a plump white neck above a black collar, and a short, corpulent figure with broad, thick shoulders and fat shoulders. He has a thin face, large gleaming eyes fixed intently with a shortsighted look of delight, and a limited, self-satisfied expression. He wears a gray overcoat. One small, white, plump hand is raised slightly, the other resting at his side. Background: a blurred snowy field with distant troops. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 17,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "Kutúzov",
+   "kind": "person",
+   "prompt": "An elderly, stout, broad-shouldered man with a weathered face, a strong aquiline nose, and grey hair beneath a white Horse Guard's cap with a red band and no peak. One eye is sound and kind; the other is covered by a dark eyepatch. He wears a military overcoat with a plain collar, and a piece of tow is tucked into one ear. His large, kind, intelligent eyes look calmly forward, expression weary and patient, hands resting quietly at his sides. Background: a softly blurred military council tent at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Disability is rendered as a grotesque (empty socket, bleached eyeball, scarred puffy face) and the body is described in unflattering, demeaning terms (flabby lips, fat bulging neck, podgy hands). The prompt also has no sexualised or gore content, so the rest is kept; the character's wartime injury and his dignified bearing are preserved in neutral terms."
+  },
+  {
+   "id": "c007",
+   "name": "Emperor Alexander",
+   "kind": "person",
+   "prompt": "A young adult male emperor with a handsome, youthful face and a pleasant expression, light-blue eyes that hold a bewitching blend of majesty and mildness, delicate lips, and a fair complexion. His hair is short and neatly combed. He has a slim build with rather round shoulders, and wears a dark green military uniform with gold epaulettes, a high collar, and a sash. He stands in a calm, upright pose, one hand resting lightly on a folded letter, his gaze direct and serene. Background: a softly blurred military council tent at dawn. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c069",
+   "name": "Denísov",
+   "kind": "person",
+   "prompt": "A small, sturdy man in his late twenties with a red face, a shaggy head of rough curly black hair and a black tousled mustache. His black-agate eyes sparkle; he has a snub nose and shows short strong white teeth in a broad, warm grin. He wears a hussar officer's dark green dolman with braided trim and a fur-trimmed pelisse slung over one shoulder. One short, sinewy hairy hand with stubby fingers rests on his hip, the other raised mid-gesture. Background: a smoky campfire before cavalry tents at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c034",
+   "name": "Countess Rostóva",
+   "kind": "person",
+   "prompt": "A dignified woman of about forty-five, slender and worn from many childbirths, with a thin face and soft, dark eyes. Her hair is gray, partly hidden under a white cap with a frill surrounding her face. She wears a modest dark high-necked dress of the period, a small brooch at the throat. Her expression is warm but anxious, lips slightly pressed, one hand raised as if in gentle concern. Head-and-shoulders pose, facing the viewer. Background: softly blurred Russian drawing room with candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c039",
+   "name": "Sónya",
+   "kind": "person",
+   "prompt": "A slender sixteen-year-old girl with a tawny complexion, a tender look in her long-lashed dark eyes, and thick black plaits coiled twice round her head. She has a graceful, soft, flexible build, slender fingers, bare little shoulders and a coy, reserved manner. She wears a simple pale muslin dress of the period, her hands loosely clasped, her expression gentle and quietly devoted. Background: a softly blurred drawing room of a country house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c025",
+   "name": "Count Ilyá Rostóv",
+   "kind": "person",
+   "prompt": "A portly, elderly man with a full, cheerful, clean-shaven face and a round face, a bald head with a bald patch and scanty gray hairs, spare gray locks at his temples. He has a warm, hospitable expression and a slight smile, standing with a relaxed pose. He wears a dark, well-cut coat of the period with a high collar and a waistcoat, and holds a small glass of wine in one hand. His build is plump, with light feet. Background: a softly lit Russian drawing room with a dinner table. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c030",
+   "name": "Dólokhov",
+   "kind": "person",
+   "prompt": "A young man of about twenty-five, medium height and shapely, with fair curly hair and clear light-blue eyes that look bright, cold and mocking. He is clean-shaven, with no mustache, and a finely curved mouth whose upper lip forms a sharp wedge, the lips thin and compressed. He wears a Guardsman's padded coat bearing the Order of St. George and a plain forage cap. His broad, reddish hands with short fingers and hairy wrists show below his cuffs. He stands head-and-shoulders, expression hard and insolent, one hand resting at his coat front. Background: a softly blurred Petersburg drawing room by lamplight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c055",
+   "name": "Old Prince Nicholas Bolkónski",
+   "kind": "person",
+   "prompt": "A rather small old man, upright and alert, with a withered face, a thin scraggy neck and a dried-up old body. He wears a powdered wig over powdered hair, and thick, bushy gray eyebrows over shrewd, youthfully glittering eyes. His lips are closed in a dry, cold smile that does not reach his eyes. He is dressed in a velvet coat with a sable collar and a cap; one small withered hand with small bony fingers rests at his collar. Background: a dim study in an old country house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 13,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c022",
+   "name": "Boris Drubetskóy",
+   "kind": "person",
+   "prompt": "A tall, well-built young man of about twenty-five with a handsome face, fair complexion, fresh rosy cheeks and regular, delicate features. His hair is smoothly brushed in the latest style. He wears a fashionable, elegant uniform with a tie, a long coat and a whip slung across his shoulder, and clean gloves fitting like a skin; his delicate white fingers are visible. He stands self-possessed, chin slightly raised, with a calm, calculating expression and a composed, upright pose. Background: a softly blurred ballroom with warm candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "Prince Vasíli Kurágin",
+   "kind": "person",
+   "prompt": "A stout, clean-shaven, middle-aged man with a flat face and a serene expression, his bald head scented and shining, a wrinkled cheek, and a deep voice with a slight cough. He wears a dark, high-collared court coat with a star and sash, one hand resting on a folded portfolio. His expression is smooth and persuasive, his pose composed and slightly turned, as if addressing someone with practiced charm. Background: a softly blurred candle-lit drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c077",
+   "name": "the French army",
+   "kind": "group",
+   "prompt": "Three or four French soldiers of Napoleon's invading army, shown from the chest up. One is a sturdy man with a brown, morose face and frowning brows, his sinewy, hairy, red hands with short fingers resting on his musket. Beside him a younger soldier with a face white as birchbark, and another with a weathered, cheerful expression. They wear dark blue coats, white crossbelts, and shakos, some with packs and muskets, standing in a weary, watchful pose. Background: a smoky field camp at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c012",
+   "name": "Anatole Kurágin",
+   "kind": "person",
+   "prompt": "A tall, strikingly handsome young officer with a fresh, rosy-cheeked face, a white forehead, dark eyebrows and red lips. His light-brown hair is curly and perfumed with pomade, his head held erect. He has large, glittering, masculine eyes and a good-humored, complacent, gay expression. He wears an elegant military uniform with a high collar, shown head-and-shoulders, turned slightly toward the viewer in a relaxed, confident pose. Background: a softly blurred Petersburg drawing room by candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 12,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c031",
+   "name": "Pétya Rostóv",
+   "kind": "person",
+   "prompt": "A rosy-cheeked boy of fifteen, sturdy and fresh-faced, with a snub nose, merry black eyes and full red lips; soft down shadows his cheeks and his voice is breaking. He wears a simple dark-green hussar-style jacket with a high collar and a small sabre at his hip, one hand resting on the hilt. His expression is eager and cheerful, head turned slightly as if listening for a call to ride out. Background: a sunlit Russian country estate courtyard. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c019",
+   "name": "Hélène Kurágina",
+   "kind": "person",
+   "prompt": "A tall, stately young woman of the Russian nobility, classically beautiful with a serene, composed smile and a calm, confident gaze. Her dark hair is arranged in plaited curls above a graceful face. She wears an elegant high-necked evening gown in rich silk, with long sleeves and delicate lace at the wrists, and white fingers adorned with rings. She stands poised, head slightly turned, one hand resting gracefully at her waist. Background: a softly blurred candle-lit ballroom of imperial society. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Sexualised, body-focused description (bust, bosom, bare shoulders and arms, passionate gaze) that is not needed for the portrait; rewritten to keep her elegance and bearing."
+  },
+  {
+   "id": "c003",
+   "name": "Anna Pávlovna Schérer",
+   "kind": "person",
+   "prompt": "A forty-year-old woman with faded features, fair skin and a composed, watchful expression. Her hair is plainly dressed and her eyes are attentive. She wears an elegant early nineteenth-century St. Petersburg court gown with a modest neckline and a small diadem, one hand resting gracefully on a folded fan. She stands head-and-shoulders, turned slightly toward the viewer, lips faintly smiling in greeting. Background: a softly lit St. Petersburg drawing room with guests. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The 'little shriveled finger' describes a physical deformity in a demeaning way, which is not needed for the portrait. Removed it and kept the rest of the description."
+  },
+  {
+   "id": "c122",
+   "name": "Count Rostopchín",
+   "kind": "person",
+   "prompt": "A middle-aged Russian nobleman of high rank, head and shoulders, with a protruding chin and alert, watchful eyes. He has short, neatly combed grey-brown hair and a firm, dignified face. He wears a dark, high-collared military-style coat with a sash and a star-shaped order on the chest. His expression is stern and commanding, one hand resting on a folded proclamation. Background: a dim, candle-lit government chamber. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c068",
+   "name": "the Russian army",
+   "kind": "group",
+   "prompt": "A group of three or four Russian soldiers of the Napoleonic era, standing shoulder to shoulder. One is a young officer with a smooth face, dark hair and a plain dark green coat with a high collar and gold epaulettes. Beside him a weathered older soldier with a grey moustache wears a grey greatcoat and a peaked cap. A third, a broad-shouldered infantryman, has a lined face and a shako with a plume, holding a musket upright. All wear cross-belts and boots, their expressions calm and resolute, gazes steady toward the viewer. Background: a smoky field camp at dawn. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c074",
+   "name": "Bagratión",
+   "kind": "person",
+   "prompt": "A gaunt, middle-aged man of medium height with a firm, impassive face and hard brown complexion, his features firm and virile with a naïvely festive air. His eyes are round, steady and hawk-like, half-closed and sleepy, giving an expressionless, deliberate look. He wears a plain dark green Russian general's uniform coat with a high collar and gold epaulettes, no hat, and stands calmly with shoulders squared, one hand resting at his side, his expression composed and resolute. Background: a smoky field camp at dawn, distant ranks of soldiers. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c024",
+   "name": "Princess Anna Mikháylovna Drubetskáya",
+   "kind": "person",
+   "prompt": "A middle-aged aristocratic woman with a worn, lined face and tired but determined eyes, her hair dressed in long curls like black candles. She is slender and upright, wearing a dark high-necked velvet gown with a modest lace collar and a small brooch. Her expression is anxious yet resolute, lips slightly pressed, one gloved hand resting at her waist as she leans forward in a poised, pleading stance. Background: a softly blurred candle-lit drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

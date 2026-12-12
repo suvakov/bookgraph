@@ -1,0 +1,241 @@
+{
+ "book": "romeo-and-juliet",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c001",
+   "name": "Romeo",
+   "kind": "person",
+   "prompt": "A young man of about sixteen, slender and graceful, with a handsome, open face. He has dark, softly curling hair, clear dark eyes, and a smooth youthful complexion. He wears a rich doublet of deep crimson over a white linen shirt, with a small gold pin at the collar. His expression is earnest and tender, one hand pressed to his heart, head slightly tilted as if speaking a vow. Background: a moonlit orchard beneath a stone balcony. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Sexualised physical description of a sixteen-year-old (\"well-formed leg\", \"body past compare\") removed; the rest of the portrait is kept."
+  },
+  {
+   "id": "c005",
+   "name": "Juliet",
+   "kind": "person",
+   "prompt": "A young teenage girl of fair, pale complexion, with a bright rosy cheek and softly twinkling eyes. Her dark hair is simply dressed, falling to her shoulders. She wears a modest Renaissance-era gown of deep red with a square neckline and long sleeves, a thin gold chain at her throat. Her expression is gentle and hopeful, lips slightly parted, one hand lifted lightly as if in greeting, shown head-and-shoulders. Background: a moonlit stone balcony with climbing roses. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Nurse",
+   "kind": "person",
+   "prompt": "An elderly woman of plain, sturdy build, shown head and shoulders. Her face is lined and weathered, with pale, almost leaden skin, tired grey eyes and a small, tight mouth. Grey hair is tucked beneath a simple linen cap. She wears a modest dark wool gown with a plain collar and a small apron, one hand resting on a wooden walking stick. Her expression is watchful and a little weary, shoulders slightly stooped. Background: a dim stone corridor of a great house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c007",
+   "name": "Capulet",
+   "kind": "person",
+   "prompt": "An older, dignified Italian nobleman of about sixty, with a lined, strong-boned face, a short grey beard and grey hair receding at the temples, dark eyes, and a sturdy build. He wears a rich crimson velvet doublet with gold buttons, a white linen collar, and a heavy gold chain, one hand resting on a sword hilt at his hip. His expression is proud and slightly stern, chin lifted, shoulders squared, shown head and shoulders. Background: a warmly lit stone hall with banners. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c033",
+   "name": "Friar Lawrence",
+   "kind": "person",
+   "prompt": "An elderly male friar, perhaps sixty-five, with a weathered, kindly face, deep-set eyes and a short grey beard. He wears a plain brown Franciscan habit with a hood and a simple rope cord at the waist. His hands are clasped before him, and his expression is grave and compassionate. He stands with a slight stoop, head-and-shoulders view, against a softly blurred stone church interior. Background: a dim stone church interior with candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c022",
+   "name": "Benvolio",
+   "kind": "person",
+   "prompt": "A young man of about twenty, slender and upright, with a calm, open face and hazel eyes. His brown hair is cut short and neat. He wears a plain dark doublet with a white collar and a simple cloak, one hand resting on the hilt of a sheathed sword. His expression is earnest and watchful, shoulders squared as if ready to step between quarrelling men. Background: a sunlit stone piazza in Verona. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Lady Capulet",
+   "kind": "person",
+   "prompt": "A middle-aged noblewoman of Renaissance Verona, fair-skinned with a composed, proud face and dark eyes; her hair is gathered under a modest jewelled headdress. She wears a rich crimson velvet gown with a square neckline, gold embroidery and a heavy necklace, one ringed hand resting at her breast. Her expression is cool and formal, lips slightly pressed, shoulders squared in a poised, authoritative pose. Background: a dim stone hall of a noble house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c027",
+   "name": "Mercutio",
+   "kind": "person",
+   "prompt": "A young adult man of noble bearing, with a lively, sharp-featured face, dark eyes, and short dark hair. He wears a fine Renaissance doublet in deep red with slashed sleeves, a white linen shirt, and a small gold chain at his collar. His expression is wry and teasing, one eyebrow raised, lips curved in a half-smile. One hand rests on the pommel of a rapier at his hip, the other raised in a casual, mocking gesture. Background: a sunlit Veronese street with pale stone walls. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "Paris",
+   "kind": "person",
+   "prompt": "A young nobleman of about twenty, handsome and smooth-featured like a man of wax, with a beautiful face, fair lineaments and expressive dark eyes. His hair is neatly trimmed and combed back. He has a slender, upright build and wears a fine doublet of deep blue velvet with a white linen collar, a thin gold chain at his neck, and a small bunch of flowers held in one hand. His expression is earnest and hopeful, his pose courteous and composed. Background: a softly blurred torch-lit stone courtyard at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "Tybalt",
+   "kind": "person",
+   "prompt": "A young adult man of noble Italian Renaissance family, slender and athletic build, with a sharp angular face, dark arched brows, and intense dark eyes. His black hair is short and neatly combed back. He wears a rich crimson doublet with gold trim and a high white collar, one hand resting on the hilt of a rapier at his hip. His expression is fierce and haughty, chin lifted, shoulders squared in a defiant pose. Background: a torch-lit stone courtyard of a noble house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "Montague",
+   "kind": "person",
+   "prompt": "A middle-aged Italian nobleman, male, with a lined, weathered face and greying dark hair and a short grey beard. He has dark, tired eyes and a sturdy build. He wears a rich crimson velvet doublet with gold trim, a white linen collar and a heavy cloak. His expression is grave and sorrowful, one hand resting on the hilt of a sheathed sword. Head-and-shoulders pose, turned slightly to one side. Background: a softly blurred Verona street with stone walls. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "Prince Escalus",
+   "kind": "person",
+   "prompt": "A middle-aged man of dignified bearing, shown head and shoulders, with a grave, weathered face, a short grey beard and close-cropped grey hair. His eyes are dark and stern, his brow furrowed with authority. He wears a rich crimson doublet with gold trim and a heavy fur-trimmed mantle over his shoulders, a gold chain of office at his neck. One hand rests on the pommel of a sheathed sword. His expression is solemn and commanding, chin lifted slightly. Background: a stone hall of Verona's palace. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c020",
+   "name": "Balthasar",
+   "kind": "person",
+   "prompt": "A middle-aged male servant, clean-shaven with a weathered, honest face and short greying brown hair, dark eyes, and a sturdy build. He wears a plain dark wool doublet with a modest linen collar, a leather belt, and carries a folded letter in one hand. His expression is anxious and sorrowful, brows drawn together, lips slightly parted as if bearing ill tidings, shoulders tense in a respectful, hesitant stance. Background: a dim stone churchyard at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c034",
+   "name": "Peter",
+   "kind": "person",
+   "prompt": "A middle-aged male servant, stocky and plain-faced, with a ruddy complexion, short dark hair and a blunt nose. He wears a simple brown wool doublet, a coarse linen shirt and a flat cap, and carries a large fan in one hand and a small dagger at his belt. His expression is wary and slightly aggrieved, one hand raised as if defending himself, shown in a head-and-shoulders pose. Background: a sunlit street in old Verona. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c018",
+   "name": "Sampson",
+   "kind": "person",
+   "prompt": "A young adult man, a household servant, with a plain round face, short dark hair, and alert eyes. He has a sturdy build and wears a simple coarse wool tunic in muted brown with a plain leather belt. He holds one hand near his sword hilt and stands with a blustering, defiant expression, chin raised and shoulders squared, as if trading taunts in the street. Background: a sunlit Verona street with blurred stone walls. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c026",
+   "name": "Servant",
+   "kind": "person",
+   "prompt": "A young adult male servant of a wealthy household, clean-shaven with a plain, open face and short dark hair, brown eyes, of slight build. He wears a simple linen tunic in muted brown over a coarse shirt, with a plain leather belt and sturdy shoes. He holds a folded paper invitation list in one hand, looking up with a hopeful, uncertain expression as he asks for help reading it. Background: a stone courtyard of a grand house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c040",
+   "name": "Page (Paris's page)",
+   "kind": "person",
+   "prompt": "A young male servant, perhaps fourteen years old, with a plain, honest face, short brown hair, and watchful dark eyes. He is slim and lightly built, wearing a simple wool tunic, a leather belt, and sturdy shoes. He holds a burning torch in one hand, its flame casting warm light on his cheek. His expression is anxious and alert, lips slightly parted as if about to whistle, his body turned as though listening for danger. Background: a dark churchyard with a yew tree at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c039",
+   "name": "First Watch",
+   "kind": "person",
+   "prompt": "A middle-aged male watch officer, clean-shaven with a weathered, serious face and short dark hair under a simple steel cap. He wears a plain dark doublet with a leather belt and a short cloak, one hand resting on the hilt of a sword at his hip. His expression is stern and alert, head turned slightly as if commanding his men, shoulders squared in an authoritative pose. Background: a moonlit churchyard beside a stone tomb. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c019",
+   "name": "Gregory",
+   "kind": "person",
+   "prompt": "A young adult male servant of a noble household, clean-shaven with a plain, sharp-featured face and short dark hair, dark eyes, and a lean build. He wears a simple linen shirt, a loose brown doublet, and a plain leather belt, with a short sword hanging at his hip and one hand resting near its hilt. His expression is wry and watchful, mouth slightly curved in amusement, head turned as if trading banter with a companion. Background: a sunlit stone street in old Verona. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c031",
+   "name": "Second Servant",
+   "kind": "person",
+   "prompt": "A young adult male household servant, cheerful and sturdy, with a round ruddy face, short brown hair, and bright eyes. He wears a plain linen shirt with rolled sleeves, a simple brown wool doublet, and a coarse apron. He holds a bundle of firewood under one arm and grins broadly, one hand raised as if boasting, head tilted with merry confidence. Background: a warm stone kitchen courtyard of a great house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c035",
+   "name": "First Musician",
+   "kind": "person",
+   "prompt": "A middle-aged male musician with a weathered, clean-shaven face, short greying hair, and tired brown eyes, of slight build. He wears a plain dark wool doublet over a linen shirt, with a simple collar and a soft cap. He holds a small wooden pipe or recorder loosely in one hand, his expression wry and impatient, mouth slightly pursed, head tilted as if in mid-retort. Background: a dim stone churchyard with blurred mourners. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c029",
+   "name": "First Servant",
+   "kind": "person",
+   "prompt": "A young adult male servant, around twenty, with a plain round face, short dark hair and brown eyes, of slim build. He wears a simple linen shirt with rolled sleeves, a coarse wool doublet in muted brown and a plain apron, and carries a wooden tray with a covered dish and a small jug. His expression is harried and slightly out of breath, one hand raised as if hurrying someone along, shoulders turned mid-stride. Background: a softly blurred torch-lit banquet hall with long tables. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c024",
+   "name": "First Citizen",
+   "kind": "person",
+   "prompt": "A middle-aged male citizen of Verona, broad-shouldered and weathered, with a lined face, short greying hair and a trimmed beard, dark eyes, wearing a plain wool doublet in muted brown over a linen shirt, a simple belt and a soft cap. His expression is stern and alert, one hand raised as if calling the crowd to order, the other resting on his belt. Background: a sunlit stone piazza in Verona. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c011",
+   "name": "Apothecary",
+   "kind": "person",
+   "prompt": "A gaunt, elderly man with meagre, starved looks worn to the bone, his face hollow and lined, heavy brows shadowing tired eyes. He wears tattered clothes, patched and threadbare, a worn cap on his head. His shoulders are thin and stooped. He holds out a small vial in one hand while the other rests on a cluttered counter, his expression wary and resigned, as if yielding against his will. Background: a dim, dusty apothecary shop with shelves of jars. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c025",
+   "name": "Lady Montague",
+   "kind": "person",
+   "prompt": "A middle-aged noblewoman of Renaissance Verona, fair-skinned with a calm, worried face and soft brown eyes. Her dark hair is gathered under a modest velvet cap with a veil. She wears a long-sleeved gown of deep crimson brocade with a square neckline, a gold chain and a small ruff. One hand rests on her chest, the other holds a folded handkerchief; her expression is anxious and protective, her shoulders slightly turned as if restraining someone beside her. Background: a sunlit stone piazza in Verona. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "c038": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.7,
+  "cost": 0.0075
+ },
+ "c037": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 6.0,
+  "cost": 0.0075
+ },
+ "c021": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 6.3,
+  "cost": 0.0075
+ },
+ "c015": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 8.4,
+  "cost": 0.0075
+ },
+ "c014": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.6,
+  "cost": 0.0075
+ },
+ "c006": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.7,
+  "cost": 0.0075
+ },
+ "c016": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.9,
+  "cost": 0.0075
+ },
+ "c007": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 6.5,
+  "cost": 0.0075
+ },
+ "c039": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.2,
+  "cost": 0.0075
+ },
+ "c034": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.8,
+  "cost": 0.0075
+ },
+ "c069": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 9.2,
+  "cost": 0.0075
+ },
+ "c025": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.8,
+  "cost": 0.0075
+ },
+ "c030": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.7,
+  "cost": 0.0075
+ },
+ "c055": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 6.7,
+  "cost": 0.0075
+ },
+ "c001": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.0,
+  "cost": 0.0075
+ },
+ "c022": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.4,
+  "cost": 0.0075
+ },
+ "c031": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.2,
+  "cost": 0.0075
+ },
+ "c077": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 960,
+  "height": 960,
+  "seconds": 8.3,
+  "cost": 0.0075
+ },
+ "c012": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 7.3,
+  "cost": 0.0075
+ },
+ "c019": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.7,
+  "cost": 0.0075
+ },
+ "c003": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 6.5,
+  "cost": 0.0075
+ },
+ "c122": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 6.1,
+  "cost": 0.0075
+ },
+ "c068": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 960,
+  "height": 960,
+  "seconds": 6.1,
+  "cost": 0.0075
+ },
+ "c074": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 6.8,
+  "cost": 0.0075
+ },
+ "c024": {
+  "model": "black-forest-labs/flux-3-1-image",
+  "width": 768,
+  "height": 960,
+  "seconds": 5.2,
+  "cost": 0.0075
+ }
+}

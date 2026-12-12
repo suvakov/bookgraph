@@ -1,0 +1,122 @@
+# Gold set: Peter Pan (J. M. Barrie, Gutenberg #16).
+# Drafted by Claude from knowledge of the novel, NOT from pipeline output; please correct by hand.
+#
+# characters: core cast (scored). `optional`: real but marginal names (mentioned once, killed in a list,
+#   personified things) that count neither as hits nor as false positives.
+# group: true marks collective characters (scored separately: chargraph-style output has none).
+# relations: a/b may be a list of alternatives (any of them matches). types use the S5 vocabulary:
+#   parent_child siblings spouses engaged romantic family_other friends allies rivals enemies
+#   master_servant leader_follower mentor_student owner_pet acquaintances other
+#   tier 1 = central to the story, tier 2 = real but secondary.
+
+book: peter-pan
+
+characters:
+  - {name: Peter Pan, aliases: [Peter]}
+  - {name: Wendy Moira Angela Darling, aliases: [Wendy]}
+  - {name: John Darling, aliases: [John, John Napoleon Darling]}
+  - {name: Michael Darling, aliases: [Michael, Michael Nicholas Darling]}
+  - {name: Mr. Darling, aliases: [George Darling, George]}
+  - {name: Mrs. Darling, aliases: [Mary Darling, Mary]}
+  - {name: Nana}
+  - {name: Liza}
+  - {name: Tinker Bell, aliases: [Tink]}
+  - {name: Captain Hook, aliases: [Hook, James Hook, Jas. Hook]}
+  - {name: Smee}
+  - {name: Starkey, aliases: [Gentleman Starkey]}
+  - {name: Cecco}
+  - {name: Bill Jukes}
+  - {name: Cookson}
+  - {name: Noodler}
+  - {name: Skylights}
+  - {name: Black Murphy}
+  - {name: Alf Mason}
+  - {name: Robert Mullins, aliases: [Robt. Mullins, Mullins]}
+  - {name: Ed Teynte}
+  - {name: Tootles}
+  - {name: Nibs}
+  - {name: Slightly}
+  - {name: Curly}
+  - {name: the twins, aliases: [The Twins, twins, First Twin, Second Twin]}
+  - {name: Tiger Lily}
+  - {name: Great Big Little Panther, aliases: [Panther]}
+  - {name: Lean Wolf}
+  - {name: the crocodile, aliases: [crocodile]}
+  - {name: the Never bird, aliases: [Never bird]}
+  - {name: Jane}
+  - {name: Margaret}
+  - {name: the lost boys, group: true, aliases: [lost boys, the boys]}
+  - {name: the pirates, group: true, aliases: [pirates]}
+  - {name: the redskins, group: true, aliases: [redskins, Piccaninny tribe, Piccaninnies, the Piccaninny tribe]}
+  - {name: the mermaids, group: true, aliases: [mermaids]}
+  - {name: the fairies, group: true, aliases: [fairies]}
+
+optional:
+  [Miss Fulsom, Flint, Barbecue, Napoleon, George Scourie, Geo. Scourie, Charles Turley, Chas. Turley, Foggerty,
+   the Alsatian Foggerty, the wolves, the beasts, the stars, the smallest star, the sun, Jane's nurse,
+   Mrs. Darling's mother, Peter's mother, the Kensington Gardens fairies, the Darling children]
+
+relations:
+  # the Darling family
+  - {a: Mr. Darling, b: Mrs. Darling, types: [spouses], tier: 1}
+  - {a: Mrs. Darling, b: Wendy, types: [parent_child], tier: 1}
+  - {a: Mrs. Darling, b: John, types: [parent_child], tier: 1}
+  - {a: Mrs. Darling, b: Michael, types: [parent_child], tier: 1}
+  - {a: Mr. Darling, b: Wendy, types: [parent_child], tier: 1}
+  - {a: Mr. Darling, b: John, types: [parent_child], tier: 1}
+  - {a: Mr. Darling, b: Michael, types: [parent_child], tier: 1}
+  - {a: Wendy, b: John, types: [siblings], tier: 1}
+  - {a: Wendy, b: Michael, types: [siblings], tier: 1}
+  - {a: John, b: Michael, types: [siblings], tier: 1}
+  - {a: Nana, b: [Wendy, the Darling children], types: [master_servant, family_other, other], tier: 2}
+  - {a: Nana, b: Michael, types: [master_servant, family_other, other], tier: 2}
+  - {a: Nana, b: Mr. Darling, types: [master_servant, owner_pet, rivals, other], tier: 1}
+  - {a: Nana, b: Mrs. Darling, types: [master_servant, owner_pet, other], tier: 2}
+  - {a: Liza, b: [Mrs. Darling, Mr. Darling], types: [master_servant], tier: 2}
+  - {a: Nana, b: Peter, types: [enemies, rivals], tier: 2}
+  # Peter's circle
+  - {a: Peter, b: Wendy, types: [friends, romantic, family_other], tier: 1}
+  - {a: Peter, b: Tinker Bell, types: [friends, allies, romantic], tier: 1}
+  - {a: Tinker Bell, b: Wendy, types: [rivals, enemies], tier: 1}
+  - {a: Peter, b: the lost boys, types: [leader_follower], tier: 1}
+  # Wendy only plays mother (make-believe); after the Darlings adopt the boys they are adoptive siblings.
+  - {a: Wendy, b: the lost boys, types: [friends, family_other], tier: 1}
+  - {a: Peter, b: John, types: [leader_follower, friends], tier: 1}
+  - {a: Peter, b: Michael, types: [leader_follower, friends], tier: 1}
+  - {a: Peter, b: Mrs. Darling, types: [acquaintances, rivals, other], tier: 2}
+  - {a: Tootles, b: Wendy, types: [other, friends, parent_child, enemies], tier: 1}
+  - {a: Tinker Bell, b: Tootles, types: [other, enemies], tier: 2}
+  - {a: [the lost boys, Slightly, Tootles, Nibs, Curly, the twins], b: Peter, types: [leader_follower, friends], tier: 2}
+  - {a: Peter, b: the Never bird, types: [allies, acquaintances], tier: 2}
+  - {a: Peter, b: the mermaids, types: [acquaintances, other], tier: 2}
+  - {a: Peter, b: Tiger Lily, types: [allies, friends, romantic], tier: 1}
+  - {a: Peter, b: Jane, types: [friends, family_other, other], tier: 2}
+  - {a: Peter, b: Margaret, types: [friends, family_other, other], tier: 2}
+  - {a: Mr. Darling, b: the lost boys, types: [parent_child, family_other], tier: 2}
+  - {a: Mrs. Darling, b: the lost boys, types: [parent_child, family_other], tier: 2}
+  - {a: Wendy, b: Jane, types: [parent_child], tier: 1}
+  - {a: Jane, b: Margaret, types: [parent_child], tier: 2}
+  - {a: Wendy, b: Margaret, types: [family_other], tier: 2}
+  # Hook and the pirates
+  - {a: Peter, b: Captain Hook, types: [enemies, rivals], tier: 1}
+  - {a: Captain Hook, b: Smee, types: [master_servant, leader_follower], tier: 1}
+  - {a: Captain Hook, b: the pirates, types: [leader_follower, master_servant], tier: 1}
+  - {a: Captain Hook, b: the crocodile, types: [enemies], tier: 1}
+  - {a: Captain Hook, b: Starkey, types: [leader_follower, master_servant, enemies], tier: 2}
+  - {a: Captain Hook, b: Cecco, types: [leader_follower, master_servant], tier: 2}
+  - {a: Captain Hook, b: Skylights, types: [leader_follower, master_servant, enemies], tier: 2}
+  - {a: Captain Hook, b: Wendy, types: [enemies, other], tier: 1}
+  - {a: Captain Hook, b: John, types: [enemies, other], tier: 2}
+  - {a: Captain Hook, b: Michael, types: [enemies, other], tier: 2}
+  - {a: Captain Hook, b: Tinker Bell, types: [enemies], tier: 2}
+  - {a: Captain Hook, b: Tiger Lily, types: [enemies], tier: 2}
+  - {a: Captain Hook, b: the redskins, types: [enemies], tier: 2}
+  - {a: Captain Hook, b: [the lost boys, Slightly, Tootles], types: [enemies], tier: 1}
+  - {a: Smee, b: the pirates, types: [leader_follower, allies, other], tier: 2}
+  - {a: Peter, b: the pirates, types: [enemies], tier: 1}
+  - {a: the lost boys, b: the pirates, types: [enemies], tier: 1}
+  # the redskins
+  - {a: Tiger Lily, b: the redskins, types: [leader_follower, family_other, other], tier: 2}
+  - {a: Great Big Little Panther, b: the redskins, types: [leader_follower, allies, other], tier: 2}
+  - {a: the redskins, b: the pirates, types: [enemies], tier: 1}
+  - {a: the redskins, b: [the lost boys, Peter], types: [enemies, allies], tier: 1}

@@ -1,0 +1,244 @@
+{
+ "book": "don-quixote",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c001",
+   "name": "Don Quixote de la Mancha",
+   "kind": "person",
+   "prompt": "A tall, gaunt man of about fifty with a lean, weathered face, hollow cheeks and a strong, straight-bridged nose. His hair is long and turning grey, and large black drooping moustaches hang over his mouth. He has a spare, hardy build and a sorry, earnest expression. He wears a worn shirt with a long hanging tail beneath ragged, battered armour, and holds a lance. Background: a dusty plain of La Mancha at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 12,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Yellow complexion, lank jaws and a hooked nose lean toward a stereotyped caricature; replaced with neutral, dignified features while keeping the character's gauntness and bearing."
+  },
+  {
+   "id": "c028",
+   "name": "Sancho Panza",
+   "kind": "person",
+   "prompt": "A middle-aged peasant man with a short, squat body, a big round belly and long shanks, his flesh soft and tender like cotton. He has a thick, rough, unkempt beard and a weathered, sun-browned face with small dark eyes and a plain, honest expression. He wears a coarse wool tunic, a broad leather belt and a simple cloak, one hand resting on a wooden staff. He stands squarely, shoulders relaxed, looking out with a loyal, slightly wary gaze. Background: a dusty Spanish country road at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "The curate",
+   "kind": "person",
+   "prompt": "A middle-aged man of medium build with a weathered, kindly face, short dark hair receding at the temples, and a neatly trimmed beard. He wears a plain black cassock with a modest white collar and a small silver cross on a cord. His expression is thoughtful and slightly worried, brows drawn together, one hand raised as if in gentle argument. He stands with shoulders squared, facing the viewer in a calm, steady pose. Background: a dim village church interior with soft candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Dulcinea del Toboso",
+   "kind": "person",
+   "prompt": "A tall, sturdy young farm woman of about twenty, very good-looking, with fair skin and rosy cheeks. Her golden hair is gathered back simply; her bright eyes look straight ahead, and a small mole with a few long red hairs sits on her right lip. She wears a plain linen smock and a laced bodice, her chin lifted in a bearing of disdain, one hand resting on a wooden pail. Background: a sunlit village farmyard with stacked hay. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Sexualised description: 'high-bosomed' bodice and 'coral lips parted slightly' emphasise the body rather than the character. Rewritten to keep her build, colouring, clothing, pose and bearing."
+  },
+  {
+   "id": "c047",
+   "name": "The Duke",
+   "kind": "person",
+   "prompt": "A middle-aged nobleman with a trimmed dark beard and moustache, his hair combed back, sharp amused eyes and a faint knowing smile. He wears a rich doublet of dark velvet with gold buttons, a lace collar and a fine cloak over one shoulder. One hand rests on a jewelled sword hilt; his pose is relaxed and gracious, head slightly tilted as though enjoying a private joke. Background: a softly blurred castle hall with tapestries. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c090",
+   "name": "The Duchess",
+   "kind": "person",
+   "prompt": "An adult noblewoman with a graceful mien, richly and splendidly dressed in a green gown with fine trim, her smooth complexion like a burnished polished sword and cheeks of milk and carmine. Dark hair is simply dressed, eyes bright and amused, a slight playful smile. She stands with a gay lively step, one hand lifting her skirt, head turned as if addressing a guest. Head-and-shoulders portrait, poised and dignified. Background: a softly lit castle hall with tapestries. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "The captive",
+   "kind": "person",
+   "prompt": "A Spanish infantry captain in his mid-thirties, weathered olive skin, short dark hair and a trimmed beard, dark eyes, sturdy build. He wears a worn doublet and a plain collar, a sword belt at his shoulder, and holds a folded letter in one hand. His expression is grave and resolute, head turned slightly as if listening, shoulders squared in a steady pose. Background: a sunlit stone courtyard in Algiers. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c057",
+   "name": "Don Fernando",
+   "kind": "person",
+   "prompt": "A young adult nobleman of high-bred bearing and grace, with a handsome, well-proportioned face, dark eyes, and short dark hair neatly combed. He has a slender, elegant build and wears a rich doublet of dark velvet with a white lace collar and a fine cloak over one shoulder. His expression is proud yet troubled, one hand resting on the hilt of a sword at his side, head turned slightly as if caught between resolve and regret. Background: a softly blurred Spanish inn courtyard at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c061",
+   "name": "Dorothea",
+   "kind": "person",
+   "prompt": "A young noblewoman of graceful air and beauty, with a fair oval face, dark arched eyebrows, and large dark eyes. Her long dark hair is partly covered by a simple travelling hood. She wears a modest rich gown of deep blue wool with a plain collar, and holds a small folded letter in one hand. Her expression is composed and quietly resolute, her head slightly turned, shoulders square. Background: a sunlit Spanish country road with distant hills. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "Rocinante",
+   "kind": "animal",
+   "prompt": "A full-body portrait of an old, lean male horse, a blemished hack with a long, thin, lank frame and a prominent backbone, as if in consumption. His coat is dull and patchy, ribs faintly visible, neck thin and head long with tired, gentle dark eyes. He stands calmly in a simple halter and worn saddle, head slightly lowered, expression patient and weary but dignified. Background: a dusty Spanish plain under a pale sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "The barber",
+   "kind": "person",
+   "prompt": "A middle-aged Spanish man, clean-shaven with a round, friendly face, dark eyes and short dark hair receding at the temples, of sturdy build. He wears a plain linen shirt, a brown wool doublet and a simple collar, a leather apron over it, and holds a brass basin in one hand and a folded razor in the other. His expression is wry and good-humoured, one eyebrow raised, head slightly tilted, shoulders relaxed. Background: a sunlit village square with whitewashed houses. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c058",
+   "name": "Cardenio",
+   "kind": "person",
+   "prompt": "A young gentleman of comely figure, aged about twenty-five, with a handsome but gaunt face, dark unkempt hair, and sorrowful dark eyes. He wears worn and ragged attire: a torn doublet and hose, patched and soiled, with bare arms and bare feet showing. His expression is downcast and haunted by grief, yet dignified. He stands half-turned, one hand clutching a torn cloak, the other raised as if begging to be heard. Background: a rocky, shadowed mountain pass in the Sierra Morena. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The phrase 'like a madman's' describes Cardenio's grief-stricken madness in a demeaning way; replaced it with grief, keeping the dignified expression and all other details."
+  },
+  {
+   "id": "c046",
+   "name": "Samson Carrasco",
+   "kind": "person",
+   "prompt": "A young man of about twenty-four, not of great bodily size, sturdily built but not very tall, shown head and shoulders. He has a round face, a ruddy complexion, a straight nose and a well-proportioned mouth, with short dark hair and dark eyes. He wears a plain dark scholar's doublet with a white collar and a small flat cap, one hand resting on a closed book. His expression is cheerful and knowing, his head slightly tilted as if about to speak. Background: a sunlit study with shelves of leather-bound books. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Flat nose, large mouth and sallow complexion form a stock caricature of facial features; replaced with neutral, ordinary features while keeping age, build, clothing, pose and expression."
+  },
+  {
+   "id": "c091",
+   "name": "Doña Rodriguez",
+   "kind": "person",
+   "prompt": "An elderly woman of dignified bearing, head and shoulders, wearing a dark hood over her head and large round spectacles perched on her nose. Her face is lined and weathered, with most of her teeth still present in a firm mouth. She wears a plain dark gown with a modest collar. Her expression is grave and watchful, one hand raised slightly as if about to speak in a rough, hoarse voice. Background: a dim stone corridor of a ducal palace. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c009",
+   "name": "The innkeeper",
+   "kind": "person",
+   "prompt": "A middle-aged Spanish man, very fat, with a broad round face, a short dark beard and moustache, and warm dark eyes. He wears a plain linen shirt, a brown wool doublet and a leather apron, with a cloth cap on his head. He holds a pewter jug in one hand and a ring of keys at his belt. His expression is good-humored and slightly amused, his head tilted as he looks at the viewer. Background: a rustic Spanish inn courtyard at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c055",
+   "name": "Dapple",
+   "kind": "animal",
+   "prompt": "A full-body portrait of a small, sturdy grey-brown female donkey with a gentle, patient face, soft dark eyes, and long upright ears. She has a slightly shaggy coat, a short mane, and a thin tail. She wears a simple rope halter and carries a plain woven saddlebag across her back. Her expression is calm and affectionate, head turned slightly toward the viewer, standing relaxed with one front hoof resting. Background: a dusty Spanish country road at golden hour. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c029",
+   "name": "Teresa Panza",
+   "kind": "person",
+   "prompt": "A sturdy, sun-dried peasant woman plainly past forty, strong and healthy, with a weathered face, dark hair pulled back under a simple kerchief, and warm brown eyes. She wears a short grey petticoat, a grey bodice and a plain smock, and holds a coral necklace in one hand, her expression pleased and proud. She stands with a relaxed, upright pose, head-and-shoulders view. Background: a sunlit village cottage doorway. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c070",
+   "name": "Zoraida",
+   "kind": "person",
+   "prompt": "A young Moorish woman of exceptional beauty, with a lovely oval face, dark eyes and a fair neck adorned with many pearls. Her hair is dressed in long curls like black candles. She wears gold bracelets on her wrists and a richly splendid gown of silk and brocade. She stands with a calm, dignified expression, one very white hand resting at her breast, the other at her side. Background: a sunlit garden window with blossoms. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c022",
+   "name": "The goatherd",
+   "kind": "person",
+   "prompt": "An elderly man, weathered and sun-browned, with a lined face, a short grizzled beard and tired but kindly eyes. He wears a coarse brown wool tunic, a rough cloak over one shoulder and a broad-brimmed felt hat. A wooden staff rests in one hand and a small bunch of rosemary is tucked at his belt. He stands with a calm, open expression, shoulders slightly stooped. Background: a sunlit Spanish hillside with grazing goats. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c066",
+   "name": "Anselmo",
+   "kind": "person",
+   "prompt": "A Spanish gentleman in his early thirties, clean-shaven with a modest moustache, dark hair combed back, and grave dark eyes. He wears a sober doublet of dark wool over a white linen shirt with a plain collar, and a heavy gold ring on one hand. His expression is anxious and suspicious, brows drawn together, one hand half-raised as if about to speak or accuse. He is shown head and shoulders, turned slightly to one side. Background: a dim Spanish study with a shuttered window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c067",
+   "name": "Camilla",
+   "kind": "person",
+   "prompt": "A delicate young woman with a fair complexion, shown head and shoulders. Her face is gentle and oval, with soft cheeks, a small straight nose and calm dark eyes. Her hair is long and dark, dressed in smooth curls falling past her shoulders. She wears a modest high-necked gown of deep red fabric with a plain white collar, one hand resting lightly at her breast. Her expression is composed and guarded, lips slightly parted, head turned a little to one side. Background: a softly blurred candle-lit chamber with dark hangings. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c064",
+   "name": "Lothario",
+   "kind": "person",
+   "prompt": "A young adult man of noble bearing, with a clean-shaven face, dark eyes, and short dark hair swept back. He wears a fine linen shirt, a dark doublet with modest silver buttons, and a short cloak over one shoulder. His expression is troubled and grave, lips pressed thin, one hand resting on the hilt of a sheathed sword at his side. He stands turned slightly, head-and-shoulders framing. Background: a dim stone chamber with a tall window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c053",
+   "name": "Gines de Pasamonte",
+   "kind": "person",
+   "prompt": "A personable man of about thirty, head and shoulders, with a broad friendly face and eyes that turn slightly inward. He wears a green taffety patch covering his left eye and nearly half his cheek, and is dressed entirely in chamois leather, hose, breeches and doublet, a soft leather cap on his head. His expression is sly and watchful, one hand raised as if haggling over a price. Background: a dusty village square with puppet stall. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c059",
+   "name": "Luscinda",
+   "kind": "person",
+   "prompt": "A young Spanish noblewoman of about twenty, beautiful, with a fair complexion and lovely auburn hair worn long and loose over her shoulders. Her face is delicate, with soft dark eyes and a gentle, sorrowful expression. She wears a modest high-necked gown of deep green wool with a lace collar and long sleeves, her fair white hands clasped before her. She stands turned slightly aside, head bowed, as if listening unwillingly. Background: a dim stone chapel with a candle. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c056",
+   "name": "The page",
+   "kind": "person",
+   "prompt": "A young man of about eighteen or nineteen, clean-shaven with a merry countenance, bright eyes and a warm smile. He has short dark hair and a slim, upright build. He wears a short velvet jacket with a satin-like gloss, his shirt showing at the neck, silk stockings and square-toed shoes. He kneels slightly, holding a coral necklace in both hands, his pose open and courteous. Background: a sunlit village road with distant whitewashed houses. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

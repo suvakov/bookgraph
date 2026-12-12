@@ -1,0 +1,225 @@
+{
+ "book": "frankenstein",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c007",
+   "name": "Victor Frankenstein",
+   "kind": "person",
+   "prompt": "A tall, broad-shouldered young man of European appearance, aged about twenty-five, with a pale, drawn face and a high forehead. His hair is dark and somewhat disordered, and his eyes are lustrous and melancholy, with an expression of feverish, exhausted intensity. He is dressed in a plain dark coat and a white cravat of the period. One thin hand rests on a closed book. His expression is haunted and sorrowful, his pose turned slightly aside. Background: a dim study with shelves of old books. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Describing the character's expression as 'madness' portrays mental illness in a demeaning way; replaced with feverish, exhausted intensity, which keeps his obsessive character."
+  },
+  {
+   "id": "c013",
+   "name": "The Creature",
+   "kind": "creature",
+   "prompt": "A gigantic male creature of unnatural stature, head and shoulders looming larger than any man, with yellow skin scarcely covering the muscles and arteries beneath, a shrivelled complexion, and straight black lips. His lustrous black flowing hair frames a face of unearthly ugliness, with watery eyes set in dun-white sockets and a dull yellow eye. Pearly white teeth show as his countenance expresses bitter anguish and malignity. He wears a rough dark coat, his supple joints and proportioned limbs held in a tense, sorrowful pose. Background: a bleak Arctic ice field under grey sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Elizabeth Lavenza",
+   "kind": "person",
+   "prompt": "A young woman of slender, light and graceful build, thin and very fair, with a clear and ample brow. Her hair is the brightest living gold, softly framing her face. She has cloudless blue eyes fringed by deep lashes, expressive lips, and a face of sensibility and sweetness. She wears a simple high-waisted pale muslin gown with a modest neckline and a thin ribbon at the throat. Her expression is calm and gentle, lips slightly parted as if speaking softly, one hand resting at her breast in a quiet, graceful pose. Background: a softly lit drawing room with pale curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Henry Clerval",
+   "kind": "person",
+   "prompt": "A young man of about twenty, clean-shaven with a warm, open face and a slender build. His dark eyes are framed by long black lashes, and his dark hair is neatly cut and slightly wavy. He wears a plain early-nineteenth-century coat with a high collar and a knotted cravat, and holds a small open book in one hand. His expression is kindly and animated, his head turned slightly as if speaking to a friend. Background: a softly blurred study with bookshelves. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c015",
+   "name": "Justine Moritz",
+   "kind": "person",
+   "prompt": "A young woman of about twenty, gentle and extremely pretty, with a frank-hearted, happy look. Her face is an engaging, exquisitely beautiful countenance, framed by soft brown hair gathered plainly beneath a modest white cap. Her mild eyes are calm and kind. She wears a simple dark servant's dress with a white collar and apron, hands folded quietly before her, her expression serene and composed. Background: a quiet stone courtyard of a country house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c019",
+   "name": "Felix De Lacey",
+   "kind": "person",
+   "prompt": "A young adult man of slight and graceful figure with finely symmetrical features, his face marked by a sorrowful countenance and eyes and attitude expressing sadness and despondency. He has dark, simply tied-back hair, a pale complexion, and wears a plain, worn dark coat over a linen shirt, appropriate to a poor rural scholar. He holds a small open book in one hand, the other resting at his side, head slightly bowed in a quiet, melancholy pose. Background: a dim rustic cottage interior with rough wooden walls. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "Robert Walton",
+   "kind": "person",
+   "prompt": "A twenty-eight-year-old Englishman with a weathered, wind-burned face, short dark hair, and steady grey eyes, wearing a heavy navy-blue greatcoat with a high collar and a wool scarf. He stands on a ship's deck, one gloved hand resting on a coiled rope, his expression thoughtful and resolute, head-and-shoulders view. Background: a wooden ship's deck in pale Arctic light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c018",
+   "name": "Alphonse Frankenstein",
+   "kind": "person",
+   "prompt": "A venerable old man with grey hairs, a Genevese magistrate of dignified bearing, shown head and shoulders. His face is lined and kindly, with a calm, thoughtful expression and gentle eyes. He wears a sober dark coat with a plain white cravat, in the restrained style of an eighteenth-century gentleman. His grey hair is neatly kept, and his posture is upright but softened by age, one hand resting quietly at his breast. Background: a quiet Genevese study with bookshelves. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c012",
+   "name": "Safie",
+   "kind": "person",
+   "prompt": "A young Turkish-Arab woman of angelic beauty and expression, with regular features and a wondrously fair complexion and pink cheeks. Her shining raven-black hair is curiously braided. She has dark, gentle, animated eyes and a musical, sweet expression. She wears a modest travelling dress of the period with a light veil pushed back from her face, and holds a small bundle. She is shown head-and-shoulders, turned slightly toward the viewer in a calm, hopeful pose. Background: a softly blurred cottage garden in daylight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "William Frankenstein",
+   "kind": "person",
+   "prompt": "A young boy of about seven, tall for his age, shown head and shoulders. He has a round, sweet face with laughing blue eyes and long dark eyelashes, and curling brown hair falling to his collar. He wears a simple high-collared white shirt and a dark green jacket with small buttons, in the style of the period. His expression is bright and cheerful, lips parted in a smile, one hand raised slightly as if in play. Background: a sunlit garden with soft green hedges. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "Old De Lacey",
+   "kind": "person",
+   "prompt": "An elderly French man, head and shoulders, with a gentle benevolent countenance and silver hair falling to his collar. His eyes are pale and unfocused, for he is blind. He has a lined, kindly face, a soft mouth and a calm expression. He wears a plain, worn dark coat of the late eighteenth century with a white neckcloth, and his hands rest quietly before him. His pose is open and welcoming, head slightly turned as if listening. Background: a humble cottage interior with a warm hearth. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c020",
+   "name": "Agatha De Lacey",
+   "kind": "person",
+   "prompt": "A young woman of gentle demeanour, fair hair plaited and hanging down her back, a delicate complexion, graceful and beautiful, with a patient yet sad look in her eyes. She wears a meanly made coarse blue petticoat and a plain linen jacket. Head and shoulders, turned slightly toward the viewer, hands loosely clasped, expression soft and sorrowful, respectful and quiet in pose. Background: a simple cottage interior, softly blurred. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "Mr. Kirwin",
+   "kind": "person",
+   "prompt": "An elderly man, around seventy, with a lined, kindly face and a calm, mild expression. His hair is white and thinning, combed back from a high forehead. He has pale blue eyes, a straight nose, and a clean-shaven, softly wrinkled face. He is of medium build, wearing a dark, plain late-eighteenth-century coat with a high collar and a white cravat. He holds a folded letter in one hand, his pose composed and attentive, head slightly inclined as if listening. Background: a dim Irish magistrate's office with papers. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "Caroline Beaufort",
+   "kind": "person",
+   "prompt": "A woman in her early thirties, pale cheek, fair hair gathered plainly under a modest cap, gentle grey eyes, slender build, wearing rustic garb of a simple dark woolen dress with a white collar and a small shawl. She holds a folded letter lightly in one hand, her expression tender and quietly devoted, head slightly tilted, shoulders relaxed in a calm, self-sacrificing pose. Background: a softly blurred cottage window with winter light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "Margaret Saville",
+   "kind": "person",
+   "prompt": "A woman of about thirty, gentle-faced with soft brown eyes and a calm, affectionate expression. Her light brown hair is dressed in long curls falling to her shoulders. She wears a modest high-necked dark green gown with a white lace collar and cuffs, a small brooch at her throat. She sits turned slightly toward the viewer, holding a folded letter in both hands, her head tilted as if listening with patient attention. Background: a quiet English drawing room with a window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c010",
+   "name": "M. Krempe",
+   "kind": "person",
+   "prompt": "A middle-aged male professor, short and squat in build, with a broad heavy face and a gruff, severe expression. His hair is short and receding, his eyes small and sharp beneath thick brows. He wears a plain dark academic coat with a high collar and a simple cravat, and holds a folded list of books in one hand. His mouth is set in a scornful line, shoulders squared as he faces the viewer. Background: a dim university study with shelves of old books. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c022",
+   "name": "The Turk",
+   "kind": "person",
+   "prompt": "A middle-aged Turkish man with a weathered, lined face, dark eyes and a short greying beard, his head covered by a plain dark turban. He wears a heavy, worn travelling coat over a simple tunic, a sash at his waist. He stands with shoulders squared, one hand resting on a small leather satchel, his expression calm and steady, gaze directed forward with quiet dignity. Background: a dim stone prison cell with a narrow barred window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The expression 'guarded and calculating', 'lips pressed thin' and 'gaze turned slightly aside' pairs a national group with a sly, untrustworthy manner, a stereotype. Neutralised to a calm, steady expression while keeping the age, build, turban, coat, satchel and sash."
+  },
+  {
+   "id": "c011",
+   "name": "M. Waldman",
+   "kind": "person",
+   "prompt": "A benevolent man of about fifty, clean-shaven with a gentle, kindly face and warm eyes. His hair is nearly black at the back with grey hairs at the temples, combed back neatly. He is short in stature but remarkably erect in bearing. He wears a plain dark academic coat with a white cravat, one hand resting on a closed book. His expression is mild and welcoming, head slightly inclined as if listening kindly. Background: a softly lit old university study with bookshelves. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c014",
+   "name": "Ernest Frankenstein",
+   "kind": "person",
+   "prompt": "A young man of about eighteen, fair-haired and slender, with a gentle open face and light blue eyes, dressed in a plain dark coat and white cravat of the late eighteenth century. He stands with shoulders slightly turned, one hand resting on a folded letter, his expression sorrowful and earnest, as though he has just been weeping and is about to speak. Background: a quiet, dimly lit family parlour. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c026",
+   "name": "The Master",
+   "kind": "person",
+   "prompt": "A middle-aged Russian ship's master, weathered and broad-shouldered, with a lined, honest face, short greying hair and calm steady eyes. He wears a plain dark naval coat over a rough shirt, a simple cravat at his throat. His expression is quiet and kindly, mouth set in a gentle, reserved line, one hand resting on a coil of rope. He stands with a modest, upright posture, silent and uneducated in manner. Background: the deck of a wooden ship at sea. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "The Sailors",
+   "kind": "group",
+   "prompt": "Three or four sailors of a polar expedition, men and women of mixed ages in their twenties to forties, weathered faces reddened by cold wind, some with beards and some clean-shaven, eyes anxious and tired. They wear heavy woolen coats, thick scarves, knitted caps and mittens, with a coil of rope and a lantern among them. One grips a ship's rail; another looks back over a shoulder with a worried, uncertain expression. Plain, sturdy build and a tense, huddled pose. Background: a frozen sea and the deck of a wooden ship. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c017",
+   "name": "Louis Manoir",
+   "kind": "person",
+   "prompt": "A young Genevese man of about twenty-five, clean-shaven with a pleasant open face, light brown hair neatly tied back, and warm hazel eyes. He has a slim, upright build and wears a plain dark green coat with a white cravat and a modest waistcoat, one hand resting on a folded letter. His expression is hopeful and slightly anxious, head turned a little to one side as if listening to good news. Background: a sunlit Genevese parlor with lace curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c025",
+   "name": "Woman at the inn",
+   "kind": "person",
+   "prompt": "A middle-aged Irish woman, wife of a prison turnkey, shown head-and-shoulders. She has ordinary, dignified features, a firm set mouth and a steady, unemotional gaze. She wears a plain dark woolen dress with a modest white linen cap over gathered hair, and a coarse apron. Her expression is blunt and no-nonsense, chin slightly lifted, arms folded, turned a little toward the viewer as if just speaking a curt word. Background: dim stone prison corridor with a barred window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The face is described with 'hard, rude lines' and 'cold, unsoftened eyes' expressing brutality, which ties a national identity to a caricatured, menacing face. The character's sternness is kept through expression and posture, and the facial caricature is removed."
+  }
+ ]
+}

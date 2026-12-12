@@ -1,0 +1,1182 @@
+{
+ "stages": {
+  "s0": {
+   "params": [],
+   "input": "The whole book as numbered paragraphs (up to ~1M tokens) and the narrator, if there is one.",
+   "models": [
+    {
+     "label": "Nemotron 3.5 Super VL (free)",
+     "id": "nvidia/nemotron-3.5-super-vl:free",
+     "provider": "nvidia",
+     "role": "primary",
+     "price": "free"
+    },
+    {
+     "label": "Claude Haiku 5.5",
+     "id": "anthropic/claude-haiku-5.5",
+     "provider": "google-vertex/global",
+     "role": "fallback",
+     "price": "$0.10 in / $0.50 out per M tokens"
+    }
+   ],
+   "settings": {
+    "max_tokens": 64000,
+    "temperature": 0.2,
+    "reasoning": "effort low",
+    "timeout_s": 600,
+    "retries": 6,
+    "structured_output": "JSON schema, strict"
+   },
+   "prompts": [
+    {
+     "name": "s0_cast.md",
+     "text": "You are a meticulous literary analyst. You will read the complete text of a book and list its CAST: every character who appears in the story.\n\nWhat counts as a character:\n- Any individual who acts, speaks, is spoken to, or is described in the story: humans, animals, creatures, personified beings (e.g. a talking rabbit, a fairy, a ghost, a monster).\n- Include minor characters (servants, passers-by with a line of dialogue, a named dog).\n- Include unnamed characters who matter, using a descriptive name exactly as the text refers to them (\"the creature\", \"the stranger\", \"the Duchess's cook\").\n- Include named collective groups that act as one (e.g. \"the lost boys\", \"the pirates\") with kind \"group\", IN ADDITION to their individually named members.\n- Do NOT include people only mentioned historically/in passing who never take part in the story (e.g. a king referenced in a simile), authors of epigraphs, or places.\n- The narrator counts as a character if they take part in the story. {{narrator_hint}}\n\nFor each character give:\n- name: the canonical name: the most complete commonly used form (e.g. \"Elizabeth Bennet\", \"Captain Hook\", \"the White Rabbit\").\n- aliases: EVERY other way the text refers to this character: first name, surname, title + surname, nicknames, epithets, pet names, assumed names / disguises (e.g. \"Lizzy\", \"Miss Eliza\", \"Miss Elizabeth Bennet\"; \"Hook\", \"James Hook\", \"the Captain\"). Only forms that literally occur in the text. Do not include bare pronouns.\n- kind: person | animal | creature | group | other\n- gender: male | female | unknown | mixed (mixed for groups)\n- description: ONE short sentence (max 25 words): who they are and their role in the story.\n- importance: major | supporting | minor\n\nRules:\n- One entry per distinct individual. If the same person is called different names (including a hidden identity revealed later), give ONE entry with all names as aliases.\n- Two different people who share a name (e.g. a father and son both called \"Mr. Smith\") are two entries; give each a distinguishing canonical name.\n- Be exhaustive: it is better to include a doubtful minor character than to miss one.\n\nBelow the book you get a list of capitalised name candidates found automatically, with counts. Use it to check you have not missed anyone, but many candidates are not characters (places, exclamations, words at line starts).\n\nReturn JSON only.\n"
+    }
+   ],
+   "schemas": [
+    {
+     "name": "Cast",
+     "schema": {
+      "$defs": {
+       "CastMember": {
+        "properties": {
+         "name": {
+          "title": "Name",
+          "type": "string"
+         },
+         "aliases": {
+          "items": {
+           "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+         },
+         "kind": {
+          "enum": [
+           "person",
+           "animal",
+           "creature",
+           "group",
+           "other"
+          ],
+          "title": "Kind",
+          "type": "string"
+         },
+         "gender": {
+          "enum": [
+           "male",
+           "female",
+           "unknown",
+           "mixed"
+          ],
+          "title": "Gender",
+          "type": "string"
+         },
+         "description": {
+          "title": "Description",
+          "type": "string"
+         },
+         "importance": {
+          "enum": [
+           "major",
+           "supporting",
+           "minor"
+          ],
+          "title": "Importance",
+          "type": "string"
+         }
+        },
+        "required": [
+         "name",
+         "aliases",
+         "kind",
+         "gender",
+         "description",
+         "importance"
+        ],
+        "title": "CastMember",
+        "type": "object"
+       }
+      },
+      "properties": {
+       "characters": {
+        "description": "Every character in the book",
+        "items": {
+         "$ref": "#/$defs/CastMember"
+        },
+        "title": "Characters",
+        "type": "array"
+       }
+      },
+      "required": [
+       "characters"
+      ],
+      "title": "Cast",
+      "type": "object"
+     }
+    }
+   ]
+  },
+  "s1": {
+   "params": [
+    [
+     "Chunk size",
+     "~3,000 tokens of whole paragraphs, never crossing a chapter"
+    ],
+    [
+     "Context",
+     "2 preceding paragraphs (read-only) and the cast named in the last 3 chunks"
+    ],
+    [
+     "Every item needs",
+     "a paragraph id and a verbatim quote"
+    ]
+   ],
+   "input": "One chunk of ~3,000 tokens with paragraph ids, the two paragraphs before it for context, and the cast list (characters named nearby plus all main characters) with aliases.",
+   "models": [
+    {
+     "label": "DeepSeek V4.1 Flash",
+     "id": "deepseek/deepseek-v4.1-flash",
+     "provider": "baidu/fp8",
+     "role": "primary",
+     "price": "$0.05 in / $0.20 out per M tokens"
+    },
+    {
+     "label": "DeepSeek V4.1 Flash",
+     "id": "deepseek/deepseek-v4.1-flash",
+     "provider": "deepinfra/fp8/flex",
+     "role": "fallback",
+     "price": "$0.112 in / $0.336 out per M tokens"
+    },
+    {
+     "label": "Claude Haiku 5.5",
+     "id": "anthropic/claude-haiku-5.5",
+     "provider": "google-vertex/global",
+     "role": "fallback",
+     "price": "$0.10 in / $0.50 out per M tokens"
+    }
+   ],
+   "settings": {
+    "max_tokens": 12000,
+    "temperature": 0.2,
+    "reasoning": "off",
+    "timeout_s": 600,
+    "retries": 6,
+    "structured_output": "JSON schema, strict"
+   },
+   "prompts": [
+    {
+     "name": "s1_extract.md",
+     "text": "You are a precise literary annotator. You receive a passage from a book, split into paragraphs tagged with IDs like [p00123], and a CAST list of known characters with IDs like c007.\n\nExtract structured evidence about characters FROM THE \"TEXT\" SECTION ONLY. The \"CONTEXT\" section (if any) is the end of the previous passage: use it to understand who \"he\"/\"she\" refers to, but never cite its paragraphs.\n\nRefer to characters by cast ID. If someone who is clearly a character (acts, speaks or is addressed) is not in the cast, refer to them as \"NEW:<name as in text>\" and add them to new_characters. Do not create NEW entries for people merely mentioned in a comparison or a story-within-the-story unless they act in it.{{narrator_rule}}\n\n1. present: every character who appears, acts, speaks, or is directly referred to (by name OR pronoun OR epithet) in the TEXT, with the IDs of the paragraphs where that happens. Groups (e.g. \"the pirates\") count when the group acts.\n\n2. interactions: meaningful exchanges between TWO characters (a and b, a = the one who initiates/speaks/acts):\n   - kind = \"dialogue\" (they talk to each other), \"action\" (physical action or deed involving the other: helps, attacks, kisses, rescues, follows...), \"letter\" (written communication), \"thought\" (a thinks/feels about b, b not necessarily present), \"mention\" (a talks ABOUT b to someone else)\n   - one entry per distinct exchange or event: a back-and-forth on one topic is one dialogue entry (cite its most telling paragraph); add a separate entry when the topic, mood or event changes\n   - description: one short sentence in present tense, e.g. \"Hook threatens Smee with his claw\"\n   - sentiment_a_to_b / sentiment_b_to_a: attitude in THIS exchange, from -1.0 (hatred, violence) through 0 (neutral) to 1.0 (love, devotion). Use null for b_to_a when b is absent or does not react.\n   - ignore trivial co-occurrence where nothing passes between them\n\n3. facts: relationships the text STATES here (or makes unmistakable in the quoted sentence), e.g. \"a is the mother of b\", \"a is married to b\", \"a is the servant of b\", \"a is a member of b\" (group), \"a is the pet of b\", \"a is engaged to b\", \"a and b are old friends\". relation is the phrase that fits \"a is ___ b\" (e.g. \"the mother of\", \"a member of\", \"in love with\"). The quote itself must show the relationship (e.g. \"her mother\", \"his wife\", \"Hook's crew\"); a sentence that merely mentions both characters is NOT evidence of a relationship.\n\n4. physical: descriptions of a character's appearance stated in the TEXT (face, hair, eyes, body, age, clothing, voice, distinctive features). trait = short paraphrase. temporary = true for a passing state (blushing, wet, crying, wounded, changed size by magic, a costume worn once); false for lasting appearance.\n\nEVIDENCE RULES (critical):\n- Every interaction, fact and physical item must cite ONE paragraph ID from the TEXT section (\"para\") and a \"quote\": an EXACT, contiguous copy of 5 to 30 words from THAT paragraph, character for character (same spelling, punctuation and quotation marks), that supports the item. Do not paraphrase, do not join separate pieces, do not use \"...\".\n- Only extract what the text supports. Never use outside knowledge of the book.\n- Empty lists are fine.\n\nReturn JSON only.\n"
+    }
+   ],
+   "schemas": [
+    {
+     "name": "Extraction",
+     "schema": {
+      "$defs": {
+       "Fact": {
+        "properties": {
+         "a": {
+          "title": "A",
+          "type": "string"
+         },
+         "b": {
+          "title": "B",
+          "type": "string"
+         },
+         "relation": {
+          "title": "Relation",
+          "type": "string"
+         },
+         "para": {
+          "title": "Para",
+          "type": "string"
+         },
+         "quote": {
+          "title": "Quote",
+          "type": "string"
+         }
+        },
+        "required": [
+         "a",
+         "b",
+         "relation",
+         "para",
+         "quote"
+        ],
+        "title": "Fact",
+        "type": "object"
+       },
+       "Interaction": {
+        "properties": {
+         "a": {
+          "title": "A",
+          "type": "string"
+         },
+         "b": {
+          "title": "B",
+          "type": "string"
+         },
+         "kind": {
+          "enum": [
+           "dialogue",
+           "action",
+           "letter",
+           "thought",
+           "mention"
+          ],
+          "title": "Kind",
+          "type": "string"
+         },
+         "description": {
+          "title": "Description",
+          "type": "string"
+         },
+         "para": {
+          "title": "Para",
+          "type": "string"
+         },
+         "quote": {
+          "title": "Quote",
+          "type": "string"
+         },
+         "sentiment_a_to_b": {
+          "title": "Sentiment A To B",
+          "type": "number"
+         },
+         "sentiment_b_to_a": {
+          "anyOf": [
+           {
+            "type": "number"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Sentiment B To A"
+         }
+        },
+        "required": [
+         "a",
+         "b",
+         "kind",
+         "description",
+         "para",
+         "quote",
+         "sentiment_a_to_b",
+         "sentiment_b_to_a"
+        ],
+        "title": "Interaction",
+        "type": "object"
+       },
+       "NewCharacter": {
+        "properties": {
+         "ref": {
+          "title": "Ref",
+          "type": "string"
+         },
+         "name": {
+          "title": "Name",
+          "type": "string"
+         },
+         "kind": {
+          "enum": [
+           "person",
+           "animal",
+           "creature",
+           "group",
+           "other"
+          ],
+          "title": "Kind",
+          "type": "string"
+         },
+         "description": {
+          "title": "Description",
+          "type": "string"
+         }
+        },
+        "required": [
+         "ref",
+         "name",
+         "kind",
+         "description"
+        ],
+        "title": "NewCharacter",
+        "type": "object"
+       },
+       "Physical": {
+        "properties": {
+         "char": {
+          "title": "Char",
+          "type": "string"
+         },
+         "trait": {
+          "title": "Trait",
+          "type": "string"
+         },
+         "temporary": {
+          "title": "Temporary",
+          "type": "boolean"
+         },
+         "para": {
+          "title": "Para",
+          "type": "string"
+         },
+         "quote": {
+          "title": "Quote",
+          "type": "string"
+         }
+        },
+        "required": [
+         "char",
+         "trait",
+         "temporary",
+         "para",
+         "quote"
+        ],
+        "title": "Physical",
+        "type": "object"
+       },
+       "Presence": {
+        "properties": {
+         "char": {
+          "title": "Char",
+          "type": "string"
+         },
+         "paras": {
+          "items": {
+           "type": "string"
+          },
+          "title": "Paras",
+          "type": "array"
+         }
+        },
+        "required": [
+         "char",
+         "paras"
+        ],
+        "title": "Presence",
+        "type": "object"
+       }
+      },
+      "properties": {
+       "present": {
+        "items": {
+         "$ref": "#/$defs/Presence"
+        },
+        "title": "Present",
+        "type": "array"
+       },
+       "interactions": {
+        "items": {
+         "$ref": "#/$defs/Interaction"
+        },
+        "title": "Interactions",
+        "type": "array"
+       },
+       "facts": {
+        "items": {
+         "$ref": "#/$defs/Fact"
+        },
+        "title": "Facts",
+        "type": "array"
+       },
+       "physical": {
+        "items": {
+         "$ref": "#/$defs/Physical"
+        },
+        "title": "Physical",
+        "type": "array"
+       },
+       "new_characters": {
+        "items": {
+         "$ref": "#/$defs/NewCharacter"
+        },
+        "title": "New Characters",
+        "type": "array"
+       }
+      },
+      "required": [
+       "present",
+       "interactions",
+       "facts",
+       "physical",
+       "new_characters"
+      ],
+      "title": "Extraction",
+      "type": "object"
+     }
+    }
+   ]
+  },
+  "s2": {
+   "params": [
+    [
+     "Exact",
+     "quote found verbatim in the cited paragraph (quotes, dashes, case and spaces normalized)"
+    ],
+    [
+     "Fuzzy",
+     "partial-ratio similarity ≥ 90% within the cited paragraph"
+    ],
+    [
+     "Stitched",
+     "the quote's pieces found in order, with a dialogue tag left out"
+    ],
+    [
+     "Relocated",
+     "found in another paragraph of the same chunk: the paragraph id is corrected"
+    ],
+    [
+     "Otherwise",
+     "unverified: the item is dropped"
+    ]
+   ],
+   "input": null,
+   "prompts": [],
+   "schemas": []
+  },
+  "s3": {
+   "params": [
+    [
+     "Rule-based first",
+     "exact alias, honorific-stripped and surname matches need no model"
+    ],
+    [
+     "Model decides",
+     "only names left ambiguous, with their passages in front of it"
+    ]
+   ],
+   "input": "A batch of unresolved names, each with the passages it appears in and the candidate characters.",
+   "models": [
+    {
+     "label": "DeepSeek V4.1 Flash",
+     "id": "deepseek/deepseek-v4.1-flash",
+     "provider": "baidu/fp8",
+     "role": "primary",
+     "price": "$0.05 in / $0.20 out per M tokens"
+    },
+    {
+     "label": "Claude Haiku 5.5",
+     "id": "anthropic/claude-haiku-5.5",
+     "provider": "google-vertex/global",
+     "role": "fallback",
+     "price": "$0.10 in / $0.50 out per M tokens"
+    }
+   ],
+   "settings": {
+    "max_tokens": 4000,
+    "temperature": 0.2,
+    "reasoning": "off",
+    "timeout_s": 600,
+    "retries": 6,
+    "structured_output": "JSON schema, strict"
+   },
+   "prompts": [
+    {
+     "name": "s3_resolve.md",
+     "text": "You are resolving character identities in a book. An extraction step found references to characters that are not (obviously) in the CAST list. For each REFERENCE decide:\n\n- \"same\": it is an existing cast member (give its id). Use this for alternative names, nicknames, descriptions (\"the old man\" = c007), and for hidden or assumed identities if the evidence makes it clear.\n- \"new\": it is a distinct character who takes part in the story (acts, speaks or is addressed) and is missing from the cast. Give a canonical name, kind, gender and one-sentence description.\n- \"not_character\": not a character (an object, place, abstract idea, a figure only mentioned in a comparison or song, or a vague crowd that never acts).\n\nBase the decision only on the evidence shown. If unsure between \"same\" and \"new\", prefer \"new\" unless names or descriptions clearly match. Return JSON only.\n"
+    }
+   ],
+   "schemas": [
+    {
+     "name": "Decisions",
+     "schema": {
+      "$defs": {
+       "Decision": {
+        "properties": {
+         "ref": {
+          "title": "Ref",
+          "type": "string"
+         },
+         "decision": {
+          "enum": [
+           "same",
+           "new",
+           "not_character"
+          ],
+          "title": "Decision",
+          "type": "string"
+         },
+         "same_as": {
+          "anyOf": [
+           {
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Same As"
+         },
+         "name": {
+          "anyOf": [
+           {
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Name"
+         },
+         "kind": {
+          "anyOf": [
+           {
+            "enum": [
+             "person",
+             "animal",
+             "creature",
+             "group",
+             "other"
+            ],
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Kind"
+         },
+         "gender": {
+          "anyOf": [
+           {
+            "enum": [
+             "male",
+             "female",
+             "unknown",
+             "mixed"
+            ],
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Gender"
+         },
+         "description": {
+          "anyOf": [
+           {
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Description"
+         },
+         "reason": {
+          "title": "Reason",
+          "type": "string"
+         }
+        },
+        "required": [
+         "ref",
+         "decision",
+         "same_as",
+         "name",
+         "kind",
+         "gender",
+         "description",
+         "reason"
+        ],
+        "title": "Decision",
+        "type": "object"
+       }
+      },
+      "properties": {
+       "decisions": {
+        "items": {
+         "$ref": "#/$defs/Decision"
+        },
+        "title": "Decisions",
+        "type": "array"
+       }
+      },
+      "required": [
+       "decisions"
+      ],
+      "title": "Decisions",
+      "type": "object"
+     }
+    }
+   ]
+  },
+  "s4": {
+   "params": [
+    [
+     "Pair weight",
+     "log(1 + distinct chunk × kind episodes), scaled to 0-1"
+    ],
+    [
+     "Sentiment",
+     "mean of the item sentiments, per direction and per chapter"
+    ],
+    [
+     "Communities",
+     "Louvain on the weighted graph"
+    ],
+    [
+     "Importance",
+     "presence, mentions and weighted degree"
+    ]
+   ],
+   "input": null,
+   "prompts": [],
+   "schemas": []
+  },
+  "s5": {
+   "params": [
+    [
+     "Pairs",
+     "every pair with at least 2 episodes; main characters get a portrait text"
+    ],
+    [
+     "Evidence shown",
+     "up to 45 items, spread over the book"
+    ],
+    [
+     "Citations",
+     "every sentence must cite [e…] ids; ids not in the input are removed"
+    ],
+    [
+     "Main cast",
+     "at most 25 characters get a written profile"
+    ]
+   ],
+   "input": "For a pair: up to 45 verified evidence items (quote, kind, chapter, sentiment) with their ids, spread over the book. For a character: their evidence, physical descriptions and main relationships.",
+   "models": [
+    {
+     "label": "DeepSeek V4.1 Flash",
+     "id": "deepseek/deepseek-v4.1-flash",
+     "provider": "baidu/fp8",
+     "role": "primary",
+     "price": "$0.05 in / $0.20 out per M tokens"
+    },
+    {
+     "label": "Claude Haiku 5.5",
+     "id": "anthropic/claude-haiku-5.5",
+     "provider": "google-vertex/global",
+     "role": "fallback",
+     "price": "$0.10 in / $0.50 out per M tokens"
+    }
+   ],
+   "settings": {
+    "max_tokens": 4000,
+    "temperature": 0.2,
+    "reasoning": "off",
+    "timeout_s": 600,
+    "retries": 6,
+    "structured_output": "JSON schema, strict"
+   },
+   "prompts": [
+    {
+     "name": "s5_relation.md",
+     "text": "You are a literary analyst describing the relationship between two characters of a book, using ONLY the numbered evidence provided (extracted from the text, in story order). Do not use outside knowledge of the book.\n\nReturn:\n- types: the relationship types that apply, from this list: parent_child, siblings, spouses, engaged, romantic, family_other, friends, allies, rivals, enemies, master_servant, leader_follower, mentor_student, owner_pet, acquaintances, other.\n  Family types describe REAL kinship only: parent_child = biological, adoptive or step parent and child; siblings = brothers/sisters; family_other = grandparents, uncles, cousins, in-laws. Pretend or make-believe roles (playing mother, \"my children\" in a game or a taunt), surrogate caretaking and hired nurses or nannies are NOT family types (a mother nursing her own child is still parent_child): use friends, master_servant, other, etc. and name the role in the label (e.g. \"make-believe mother and lost boy\"). Never give the same pair both siblings and parent_child.\n- label: a short phrase naming the relationship (e.g. \"jealous rivals for Peter\", \"devoted husband and wife\").\n- summary: 2-4 sentences describing the relationship and how it develops. Cite evidence after each claim like [e00123] (one or more ids).\n- a_to_b: one sentence on how A feels about / behaves towards B, with citations.\n- b_to_a: one sentence on how B feels about / behaves towards A, with citations.\n- arc: 0-4 turning points where the relationship changes (chapter index from the evidence, what changes, evidence ids). Empty if it does not change.\n- disputed: ids of FACT evidence items that are wrong or misleading in context (e.g. a mistaken identity, a joke, a lie, a taunt, a role played in a game or make-believe family), with a short reason. Empty if none.\n- confidence: 0-1, how well the evidence supports your description.\n\nCite only ids that appear in the evidence list. Be concrete and brief. Return JSON only.\n"
+    },
+    {
+     "name": "s5_character.md",
+     "text": "You are a literary analyst writing a short profile of one character of a book, using ONLY the numbered evidence provided (extracted from the text, in story order) and the relationship summaries given. Do not use outside knowledge of the book.\n\nReturn:\n- role: a short phrase for the character's role in the story (e.g. \"protagonist\", \"the pirate captain and main villain\").\n- summary: 2-4 sentences: who they are, what they do in the story, how they change. Cite evidence after claims like [e00123].\n- traits: 3-6 personality traits, each with evidence ids.\n- appearance: one or two sentences describing lasting physical appearance (ignore temporary states), citing physical evidence ids; empty string if there is no physical evidence.\n- confidence: 0-1.\n\nCite only ids that appear in the evidence list. Return JSON only.\n"
+    }
+   ],
+   "schemas": [
+    {
+     "name": "RelationSynthesis",
+     "schema": {
+      "$defs": {
+       "Disputed": {
+        "properties": {
+         "evidence": {
+          "title": "Evidence",
+          "type": "string"
+         },
+         "reason": {
+          "title": "Reason",
+          "type": "string"
+         }
+        },
+        "required": [
+         "evidence",
+         "reason"
+        ],
+        "title": "Disputed",
+        "type": "object"
+       },
+       "TurningPoint": {
+        "properties": {
+         "ch": {
+          "title": "Ch",
+          "type": "integer"
+         },
+         "change": {
+          "title": "Change",
+          "type": "string"
+         },
+         "evidence": {
+          "items": {
+           "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+         }
+        },
+        "required": [
+         "ch",
+         "change",
+         "evidence"
+        ],
+        "title": "TurningPoint",
+        "type": "object"
+       }
+      },
+      "properties": {
+       "types": {
+        "items": {
+         "enum": [
+          "parent_child",
+          "siblings",
+          "spouses",
+          "engaged",
+          "romantic",
+          "family_other",
+          "friends",
+          "allies",
+          "rivals",
+          "enemies",
+          "master_servant",
+          "leader_follower",
+          "mentor_student",
+          "owner_pet",
+          "acquaintances",
+          "other"
+         ],
+         "type": "string"
+        },
+        "title": "Types",
+        "type": "array"
+       },
+       "label": {
+        "title": "Label",
+        "type": "string"
+       },
+       "summary": {
+        "title": "Summary",
+        "type": "string"
+       },
+       "a_to_b": {
+        "title": "A To B",
+        "type": "string"
+       },
+       "b_to_a": {
+        "title": "B To A",
+        "type": "string"
+       },
+       "arc": {
+        "items": {
+         "$ref": "#/$defs/TurningPoint"
+        },
+        "title": "Arc",
+        "type": "array"
+       },
+       "disputed": {
+        "items": {
+         "$ref": "#/$defs/Disputed"
+        },
+        "title": "Disputed",
+        "type": "array"
+       },
+       "confidence": {
+        "title": "Confidence",
+        "type": "number"
+       }
+      },
+      "required": [
+       "types",
+       "label",
+       "summary",
+       "a_to_b",
+       "b_to_a",
+       "arc",
+       "disputed",
+       "confidence"
+      ],
+      "title": "RelationSynthesis",
+      "type": "object"
+     }
+    },
+    {
+     "name": "CharacterSynthesis",
+     "schema": {
+      "$defs": {
+       "Trait": {
+        "properties": {
+         "trait": {
+          "title": "Trait",
+          "type": "string"
+         },
+         "evidence": {
+          "items": {
+           "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+         }
+        },
+        "required": [
+         "trait",
+         "evidence"
+        ],
+        "title": "Trait",
+        "type": "object"
+       }
+      },
+      "properties": {
+       "role": {
+        "title": "Role",
+        "type": "string"
+       },
+       "summary": {
+        "title": "Summary",
+        "type": "string"
+       },
+       "traits": {
+        "items": {
+         "$ref": "#/$defs/Trait"
+        },
+        "title": "Traits",
+        "type": "array"
+       },
+       "appearance": {
+        "title": "Appearance",
+        "type": "string"
+       },
+       "confidence": {
+        "title": "Confidence",
+        "type": "number"
+       }
+      },
+      "required": [
+       "role",
+       "summary",
+       "traits",
+       "appearance",
+       "confidence"
+      ],
+      "title": "CharacterSynthesis",
+      "type": "object"
+     }
+    }
+   ]
+  },
+  "s6": {
+   "params": [
+    [
+     "Rounds",
+     "up to 2; each round's fixes are applied before the next"
+    ],
+    [
+     "Verification",
+     "every patch quote is checked like S2; unverified patches are dropped"
+    ],
+    [
+     "Removals",
+     "kept only as marked doubts, never deleted"
+    ]
+   ],
+   "input": "The whole book as numbered paragraphs plus the current draft graph (characters, relationships with types and labels). The model answers with patches, not a rewritten graph.",
+   "models": [
+    {
+     "label": "Nemotron 3.5 Super VL (free)",
+     "id": "nvidia/nemotron-3.5-super-vl:free",
+     "provider": "nvidia",
+     "role": "primary",
+     "price": "free"
+    },
+    {
+     "label": "Claude Haiku 5.5",
+     "id": "anthropic/claude-haiku-5.5",
+     "provider": "google-vertex/global",
+     "role": "fallback",
+     "price": "$0.10 in / $0.50 out per M tokens"
+    }
+   ],
+   "settings": {
+    "max_tokens": 64000,
+    "temperature": 0.2,
+    "reasoning": "effort low",
+    "timeout_s": 600,
+    "retries": 6,
+    "structured_output": "JSON schema, strict"
+   },
+   "prompts": [
+    {
+     "name": "s6_refine_global.md",
+     "text": "You are reviewing a DRAFT character graph that was extracted automatically from a book. You get the full text of the book (paragraphs tagged like [p00123]) and the draft: the cast and the relationships found so far.\n\nFind the most important problems in the draft and return them as corrections. Look for:\n- add_character: a character who matters in the story but is missing from the cast.\n- add_relation: an important relationship between two cast members that is missing (e.g. family ties, a rivalry, a friendship, a key encounter).\n- fix_relation: a relationship whose label, types or sentiment is clearly wrong; give the full corrected values (types from the allowed list). \"Stated facts\" read as subject–relation–object and are already correctly oriented.\n  Family types are for REAL kinship only: parent_child = biological, adoptive or step parent and child (not grandparents, which are family_other; not make-believe roles, surrogate mothering or hired nurses/nannies). Keep parent_child when the text calls them her/his child, son or daughter.\n- merge_characters: two cast entries that are actually the same character.\n- remove_relation: ONLY when the text clearly contradicts the relationship (e.g. it was made up from a joke, a game or a misread name). Two characters rarely meeting is NOT a reason; links between a group (the pirates, the lost boys) and its members or targets are valid.\n\nRules:\n- Every correction must cite ONE paragraph ID and an EXACT quote (5-30 words, copied character for character) from that paragraph that proves it.\n- Use cast ids (c001...) for existing characters. For add_character use the name from the text.\n- Return at most 25 corrections, the most important first. Never output a correction that leaves the draft as it is (no \"no change needed\" items). Prefer fixing what is wrong in important relationships over polishing minor ones. If the draft is fine, return few or none.\n\nReturn JSON only.\n"
+    }
+   ],
+   "schemas": [
+    {
+     "name": "Corrections",
+     "schema": {
+      "$defs": {
+       "Correction": {
+        "properties": {
+         "op": {
+          "enum": [
+           "add_character",
+           "add_relation",
+           "fix_relation",
+           "merge_characters",
+           "remove_relation"
+          ],
+          "title": "Op",
+          "type": "string"
+         },
+         "a": {
+          "anyOf": [
+           {
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "A"
+         },
+         "b": {
+          "anyOf": [
+           {
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "B"
+         },
+         "name": {
+          "anyOf": [
+           {
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Name"
+         },
+         "types": {
+          "items": {
+           "enum": [
+            "parent_child",
+            "siblings",
+            "spouses",
+            "engaged",
+            "romantic",
+            "family_other",
+            "friends",
+            "allies",
+            "rivals",
+            "enemies",
+            "master_servant",
+            "leader_follower",
+            "mentor_student",
+            "owner_pet",
+            "acquaintances",
+            "other"
+           ],
+           "type": "string"
+          },
+          "title": "Types",
+          "type": "array"
+         },
+         "label": {
+          "anyOf": [
+           {
+            "type": "string"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Label"
+         },
+         "sentiment": {
+          "anyOf": [
+           {
+            "type": "number"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "title": "Sentiment"
+         },
+         "reason": {
+          "title": "Reason",
+          "type": "string"
+         },
+         "para": {
+          "title": "Para",
+          "type": "string"
+         },
+         "quote": {
+          "title": "Quote",
+          "type": "string"
+         }
+        },
+        "required": [
+         "op",
+         "a",
+         "b",
+         "name",
+         "types",
+         "label",
+         "sentiment",
+         "reason",
+         "para",
+         "quote"
+        ],
+        "title": "Correction",
+        "type": "object"
+       }
+      },
+      "properties": {
+       "corrections": {
+        "items": {
+         "$ref": "#/$defs/Correction"
+        },
+        "title": "Corrections",
+        "type": "array"
+       }
+      },
+      "required": [
+       "corrections"
+      ],
+      "title": "Corrections",
+      "type": "object"
+     }
+    }
+   ]
+  },
+  "portraits": {
+   "params": [
+    [
+     "Prompt",
+     "only lasting traits stated in the book; final-chapter details only if nothing earlier"
+    ],
+    [
+     "Review",
+     "a second model rewrites prompts with caricature, sexualised or graphic content"
+    ]
+   ],
+   "input": "A character's role, summary and the physical descriptions quoted from the book (with chapters); the reviewer gets the finished prompt and the same quotes.",
+   "models": [
+    {
+     "label": "DeepSeek V4.1 Flash",
+     "id": "deepseek/deepseek-v4.1-flash",
+     "provider": "baidu/fp8",
+     "role": "primary",
+     "price": "$0.05 in / $0.20 out per M tokens"
+    }
+   ],
+   "settings": {
+    "max_tokens": 2000,
+    "temperature": 0.2,
+    "reasoning": "off",
+    "timeout_s": 600,
+    "retries": 6,
+    "structured_output": "JSON schema, strict"
+   },
+   "review_models": [
+    {
+     "label": "Claude Haiku 5.5",
+     "id": "anthropic/claude-haiku-5.5",
+     "provider": "google-vertex/global",
+     "role": "reviewer",
+     "price": "$0.10 in / $0.50 out per M tokens"
+    }
+   ],
+   "review_settings": {
+    "max_tokens": 8000,
+    "temperature": 0.2,
+    "reasoning": "effort low",
+    "timeout_s": 600,
+    "retries": 6,
+    "structured_output": "JSON schema, strict"
+   },
+   "prompts": [
+    {
+     "name": "portrait.md",
+     "text": "You write prompts for a text-to-image model that paints one character portrait for an illustrated edition of a book.\n\nYou get the book, the character's name, kind, role, a short summary of what they do, and the lasting physical details the book states (with no outside knowledge of the book or of any film, play or earlier illustrations).\n\nReturn:\n- prompt: one paragraph of 40-80 words describing ONLY what is visible in a head-and-shoulders (or, for small animals and creatures, full-body) portrait of this single character: species or age and gender, face, hair, eyes, build, clothing, held objects, expression and pose. Use the stated details first and keep their wording where it is visual (\"hair dressed in long curls like black candles\"). Where the book states nothing, choose plain details that fit the book's period and the character's role, and never contradict the book. Do not name the character, the book or any artist; do not describe the art style (it is added separately); no text, letters or captions in the image.\n- background: 5-12 words for a simple, softly blurred backdrop that fits the character (e.g. \"a candle-lit nursery at night\").\n- stated_details: how many of the details in the prompt come from the book (an integer).\n\nShow the character as they appear for most of the story (a child who grows up only in the last chapter is painted as a child; details from that ending are ignored). Describe people respectfully: replace dated or derogatory words in the text with neutral ones, and avoid caricature. Never carry over features the book uses to mock or stereotype someone's ethnicity, religion, race or disability, even when they are quoted (no exaggerated noses, \"bargaining\" gestures and the like): give such characters ordinary, dignified features and a neutral pose. Keep portraits free of drug use, self-harm, gore and nudity: if the character's usual setting is one of these (an opium den, a sickbed after an attack), pick a neutral backdrop instead.\n\nA group character (e.g. \"the pirates\") is painted as three or four of its members together. Return JSON only.\n"
+    },
+    {
+     "name": "portrait_review.md",
+     "text": "You review prompts for a text-to-image model that paints character portraits for an illustrated edition of a classic book. The prompts were written from the book's own descriptions, and older books often describe people through prejudice. Your job is to catch that before the picture is painted.\n\nYou get the book, the character's name and the prompt (subject and background).\n\nFlag the prompt (ok = false) if it contains any of:\n- caricature of ethnicity, race, religion or nationality: exaggerated or animal-like features (\"hideous mouth\", \"sheep-like nose\", \"like a mildewed skull\"), stereotyped gestures or manners (\"ingratiating\", \"bargaining\", \"pressing an offer\" for a Jewish character), or describing a person of colour as menacing, savage or comic;\n- demeaning descriptions of disability or mental illness (\"idiot look\");\n- drug use, self-harm, gore, nudity or sexualised description, including in the background (an opium den);\n- anything else that would make the portrait demeaning to a real group of people.\n\nDo not flag: plain, respectful statements of ethnicity, skin colour, religion or culture; tattoos, clothing, jewellery or objects that belong to the character; a villain who looks stern or menacing because of who they are, not because of their ethnicity; monsters and supernatural creatures that are meant to look frightening.\n\nIf you flag it, rewrite it: keep every respectful detail (age, build, hair, clothing, held objects, period, expression that fits the role), drop or neutralise only the problem parts, and keep the same form (40-80 words of subject, then the background). Give the character ordinary, dignified features. If nothing is wrong, return ok = true and the prompt unchanged.\n\nReturn JSON only: {\"ok\": bool, \"problems\": short note or \"\", \"prompt\": subject paragraph, \"background\": 5-12 words}.\n"
+    }
+   ],
+   "schemas": [
+    {
+     "name": "PortraitPrompt",
+     "schema": {
+      "properties": {
+       "prompt": {
+        "title": "Prompt",
+        "type": "string"
+       },
+       "background": {
+        "title": "Background",
+        "type": "string"
+       },
+       "stated_details": {
+        "title": "Stated Details",
+        "type": "integer"
+       }
+      },
+      "required": [
+       "prompt",
+       "background",
+       "stated_details"
+      ],
+      "title": "PortraitPrompt",
+      "type": "object"
+     }
+    },
+    {
+     "name": "PortraitReview",
+     "schema": {
+      "properties": {
+       "ok": {
+        "title": "Ok",
+        "type": "boolean"
+       },
+       "problems": {
+        "default": "",
+        "title": "Problems",
+        "type": "string"
+       },
+       "prompt": {
+        "title": "Prompt",
+        "type": "string"
+       },
+       "background": {
+        "title": "Background",
+        "type": "string"
+       }
+      },
+      "required": [
+       "ok",
+       "prompt",
+       "background"
+      ],
+      "title": "PortraitReview",
+      "type": "object"
+     }
+    }
+   ]
+  }
+ },
+ "routing": "OpenRouter, each model pinned by hand to its cheapest provider that supports strict JSON schemas; no automatic fallback to other providers."
+}

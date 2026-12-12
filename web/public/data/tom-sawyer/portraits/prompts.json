@@ -1,0 +1,242 @@
+{
+ "book": "tom-sawyer",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c001",
+   "name": "Tom Sawyer",
+   "kind": "person",
+   "prompt": "A young boy of about twelve with a small, wiry body and swarthy, sun-tanned skin. His face is freckled and mischievous, with a gap in his teeth where a tooth is missing, and dark curls escaping from under a battered cap. He wears a shabby roundabout jacket with needles stuck in the lapels, a patched shirt and a loose neckerchief. He grins sideways, one hand raised as if about to spring a prank, shoulders turned toward the viewer. Background: a dusty fence and sunlit village lane. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c039",
+   "name": "Huckleberry Finn",
+   "kind": "person",
+   "prompt": "A ragged, barefoot boy of about twelve with a freckled, sun-burnt face, unkempt black hair, and bright wary eyes. He wears a ruined hat with a wide crescent cut from its brim, a coat hanging nearly to his heels with rearward buttons far down the back, and trousers held by one suspender, bagging at the seat with fringed legs dragging in the dirt. His clothes are cast-off clothes of full-grown men, ragged and fluttering. He stands with a cautious, half-smiling expression, shoulders slightly hunched. Background: a dusty riverbank at the edge of a small town. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "Aunt Polly",
+   "kind": "person",
+   "prompt": "An elderly woman with gray hair pulled back neatly, wearing round spectacles on her nose. Her face is lined and kind, with faded lips and tired, gentle eyes. She is dressed in a plain dark dress with a high collar and a small brooch, a thimble on one finger. Her expression is fond but weary, lips pressed in a half-smile, one hand raised as if to scold or beckon. Background: a simple parlor with a sewing basket. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c017",
+   "name": "Becky Thatcher",
+   "kind": "person",
+   "prompt": "A young girl of about eleven, with a small, delicate build and frail limbs, blue eyes and big eyes, red lips, and yellow hair plaited into two long tails hanging down her back. She wears a white summer frock, embroidered pantalettes, and a little white apron. She stands with her small hands clasped in front of her, a gentle, shy expression on her face, head slightly tilted. Background: a sunlit garden with soft green hedges. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 10,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c044",
+   "name": "Injun Joe",
+   "kind": "person",
+   "prompt": "An adult man of mixed ancestry with a weathered face and a hard, watchful expression. A worn dark patch covers one eye; the other eye is dark and steady. His long black hair falls to his shoulders. He has a strong, lean build and wears rough frontier clothing: a dark, frayed coat over a plain shirt, with a coarse neckerchief. His mouth is set in a grim line, and he stands with shoulders squared, one hand resting on a knife at his belt. Background: a dim, shadowy cave mouth at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Words like 'broad, stolid face' and 'iron' expression lean on a stoic-savage stereotype of a mixed-ancestry character; menace is now tied to the grim expression, knife and role, not ethnicity."
+  },
+  {
+   "id": "c012",
+   "name": "Joe Harper",
+   "kind": "person",
+   "prompt": "A boy of about twelve, American, with a round freckled face, short sandy-brown hair, and bright blue eyes, sturdy and slightly stocky. He wears a coarse linen shirt, a worn waistcoat, patched knee breeches and a knotted neckerchief, and holds a short clay pipe in one hand. His expression is eager and a little defiant, chin lifted, shoulders squared as if posing proudly. Background: a sunlit riverbank with willows and a distant island. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c043",
+   "name": "Muff Potter",
+   "kind": "person",
+   "prompt": "A middle-aged man with a weathered, unshaven face, tired bloodshot eyes, and thinning gray-brown hair. He has a heavy, stooped build and wears a worn, patched wool coat over a rough shirt. His expression is haggard and sorrowful, with a faint, grateful look. He is shown head-and-shoulders, hands resting loosely, as if in quiet relief. Background: a dim, dusty jail cell with soft light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "Sid Sawyer",
+   "kind": "person",
+   "prompt": "A young boy of about nine, fair-skinned with a round, clean-scrubbed face and short, neatly combed brown hair. His eyes are pale blue and watchful, glancing sideways with suspicion. He is slim and small for his age, dressed in a plain dark waistcoat over a white shirt with a stiff collar, typical of a well-behaved village boy. His lips are pressed in a prim, self-righteous line, one hand raised as if about to point out a misdeed. Background: a sunlit parlor with a wooden table. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c063",
+   "name": "Mr. Jones",
+   "kind": "person",
+   "prompt": "A middle-aged Welsh man, broad-faced and sturdy, with a weathered complexion, short greying brown hair and honest eyes. He wears a plain dark wool coat over a white shirt with a simple collar, a waistcoat and a knotted neckerchief, clothing of a rural householder of the 1840s. His expression is calm and reassuring, one hand raised in a welcoming, protective gesture, shoulders squared as if standing in a doorway at night. Background: a lamplit farmhouse doorway at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c062",
+   "name": "Widow Douglas",
+   "kind": "person",
+   "prompt": "A fair-skinned woman of forty, upright and composed, with a smooth oval face, calm grey eyes and a warm, intelligent expression. Her light brown hair is gathered neatly beneath a plain lace cap. She wears a modest dark gown with a white collar and a small brooch at the throat, sleeves to the wrist. She stands with shoulders squared, one hand resting lightly on a folded shawl, looking kindly and steadily forward. Background: a quiet village parlor with soft daylight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "Mary",
+   "kind": "person",
+   "prompt": "A girl of about fifteen, fair-skinned with a round, kind face and soft brown eyes. Her light brown hair is parted in the middle and gathered into a neat bun at the nape of her neck, with a few loose strands. She wears a modest, high-necked calico dress in muted blue with a white collar and a small brooch at her throat. Her expression is patient and encouraging, lips slightly curved in a gentle smile, one hand resting on a closed Bible held against her chest. Background: a sunlit parlor in a small American town. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c054",
+   "name": "Mr. Dobbins",
+   "kind": "person",
+   "prompt": "A middle-aged man with a broad, strongly built frame, shown head and shoulders. His face is firm and stern, with a heavy jaw and a slight frown, and his eyes are dark and watchful. He wears a dark, old-fashioned wig over a bald, shiny head, and a sober dark coat with a high collar and a plain cravat. His posture is upright and rigid, one hand resting on a small book, his expression severe and commanding. Background: a plain, dim one-room schoolhouse interior. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "Judge Thatcher",
+   "kind": "person",
+   "prompt": "A dignified middle-aged man with a clean-shaven, kindly face, grey hair neatly combed back, and calm, observant eyes. He has a solid, upright build and wears a formal dark frock coat with a high-collared white shirt and dark cravat, befitting a county judge. His expression is composed and slightly paternal, one hand resting gently as if on a child's head, head-and-shoulders pose. Background: a softly blurred small-town courtroom interior. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c011",
+   "name": "Mrs. Harper",
+   "kind": "person",
+   "prompt": "A middle-aged woman with a plain, careworn face and tired eyes, her brown hair pulled back under a modest dark bonnet. She wears a sober black dress with a high collar and a small dark shawl, her hands clasped together. Her expression is sorrowful and subdued, shoulders slightly bowed, as though in quiet mourning. Background: a softly blurred village churchyard in daylight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Ben Rogers",
+   "kind": "person",
+   "prompt": "A boy of about twelve, round-faced with a snub nose and freckles, short sandy hair, bright eager eyes and a sturdy build. He wears a loose collarless shirt, a short jacket and knee-length trousers of a plain nineteenth-century schoolboy cut. He holds a half-eaten apple in one hand and a whitewash brush in the other, grinning with pleased excitement, shoulders turned as if about to trade. Background: a sunlit whitewashed fence and dusty village lane. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c060",
+   "name": "The Spaniard",
+   "kind": "person",
+   "prompt": "A large, heavy-built adult man with a weathered, lined face, bushy white whiskers and long white hair flowing from under a wide-brimmed sombrero. He wears green goggles over his eyes and a ragged serape wrapped around his shoulders, with a dark patch visible over one eye. His expression is calm and attentive, posture upright, one hand resting on the edge of his serape. Background: a dim, dusty abandoned house interior. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The words 'unpleasant' and 'cowed' tie a negative character trait and a stereotyped demeanour to the man's ethnicity, which makes the portrait demeaning. The rest of the costume and build is respectful and was kept."
+  },
+  {
+   "id": "c061",
+   "name": "Mrs. Thatcher",
+   "kind": "person",
+   "prompt": "A dignified middle-aged married woman with a composed, pleasant face, fair skin and neatly arranged brown hair drawn back from her forehead. She wears a modest high-necked dark dress with a white lace collar and a small brooch, typical of a respectable village lady of the 1840s. Her expression is calm and kindly, her hands folded in front of her in a quiet, upright pose. Background: a sunlit village churchyard with soft green trees. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c013",
+   "name": "Lawyer Thatcher",
+   "kind": "person",
+   "prompt": "A middle-aged man of comfortable build, clean-shaven with a broad, kindly face and short side-whiskers, his hair neatly combed and greying at the temples. He wears a dark, well-cut mid-nineteenth-century frock coat over a white shirt with a high collar and a simple dark cravat. His expression is attentive and trustworthy, one hand resting on a folded document, posed calmly as a respected village professional. Background: a quiet lamplit study with law books. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "Jim",
+   "kind": "person",
+   "prompt": "A young Black male servant, perhaps twelve years old, with a round face, short close-cropped hair, and dark watchful eyes. He wears a plain coarse linen shirt, a worn waistcoat, and patched trousers, with a simple cloth cap. He holds a wooden water pail in one hand and a small white marble in the other, bent slightly forward with an expression of curious interest, his shoulders turned as if ready to hurry away. Background: a sunlit wooden fence and yard. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "The new boy",
+   "kind": "person",
+   "prompt": "A boy of about twelve, a shade larger than an average boy his age, with a citified air. He wears a dainty cap, a new blue cloth roundabout jacket, pantaloons, shoes and a bright ribbon necktie, all neat and well dressed on a week-day. His face is clean and slightly smug, eyes narrowed with a mocking, resentful expression, chin lifted in defiance. He stands with shoulders squared, one hand at his side, posed as if trading boasts with a rival. Background: a dusty small-town street on a sunny weekday. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c020",
+   "name": "Mr. Walters",
+   "kind": "person",
+   "prompt": "A slim man of thirty-five, sandy short hair and a sandy goatee, pale earnest face, light eyes, upright posture. He wears a stiff standing-collar with points curving forward and a broad fringed cravat, dark modest coat. One hand rests on a small stack of books, the other raised slightly in mild moralizing gesture. His expression is pleasant and gently urging, head-and-shoulders view. Background: a plain Sunday-school room, softly blurred. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c045",
+   "name": "Doctor Robinson",
+   "kind": "person",
+   "prompt": "A young adult man, clean-shaven with a smooth, youthful face, dark hair neatly combed back, and steady dark eyes. He has a slim, upright build and wears a dark formal coat over a white shirt with a high collar, a plain waistcoat, and dark trousers. His expression is tense and indignant, one hand raised in protest, the other holding a small leather physician's bag. Background: a moonlit graveyard with old headstones and trees. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c015",
+   "name": "Jeff Thatcher",
+   "kind": "person",
+   "prompt": "A boy of about twelve, fair-skinned with a round, clean-scrubbed face, short sandy hair neatly combed, pale blue eyes, and a slight, tidy build. He wears a stiff white collar, a dark Sunday-school jacket buttoned to the throat, and neat trousers. His expression is smug and self-important, chin lifted, one hand extended as if eager to shake hands, the other at his side. Background: a whitewashed Sunday-school room with wooden benches. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c053",
+   "name": "Alfred Temple",
+   "kind": "person",
+   "prompt": "A boy of about twelve, neatly dressed in a dark jacket, a stiff white collar and a small cravat, his hair combed smooth and parted, his face clean and well-kept. He holds a small picture-book open in both hands, eyes lowered toward its pages, mouth set in a slight, self-satisfied smile. Shoulders squared, chin slightly raised, he stands as though showing off his fine clothes and good manners. Background: a sunlit schoolyard fence and green trees. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c014",
+   "name": "Amy Lawrence",
+   "kind": "person",
+   "prompt": "A young schoolgirl of about eleven, with a round face, fair skin and light brown hair parted in the middle and tied back with a plain ribbon. She has bright hazel eyes and a slight, self-satisfied smile. She wears a simple mid-nineteenth-century cotton dress with a high neckline and a small white collar, and holds a slate and a piece of chalk. She stands with her chin lifted proudly, shoulders turned slightly, glancing sideways. Background: a sunlit schoolyard with a wooden fence. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

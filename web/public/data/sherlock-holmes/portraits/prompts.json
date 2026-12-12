@@ -1,0 +1,245 @@
+{
+ "book": "sherlock-holmes",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c001",
+   "name": "Sherlock Holmes",
+   "kind": "person",
+   "prompt": "A tall, spare man in his late thirties, with a thin, eager face, sallow cheeks and strong-set aquiline features dominated by a hawk-like nose. Dark hair is neatly combed back. His grey eyes are keen and observant. He is dressed in a sober dark Victorian frock coat with a high collar and dark cravat. One long, nervous hand with long, thin fingers rests thoughtfully near his chin; his expression is cool, analytical and quietly alert. Background: a softly blurred Baker Street sitting room with bookshelves. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "Dr. Watson",
+   "kind": "person",
+   "prompt": "A middle-aged English gentleman, clean-shaven with a strong jaw and a calm, observant expression, his hair short and neatly combed. He wears a dark Victorian frock coat over a high-collared shirt and dark cravat, a physician's bearing in his upright shoulders. One hand rests near his coat pocket, as if ready to draw a service revolver, and his steady eyes look slightly to one side, thoughtful and loyal. Background: a softly blurred Baker Street sitting room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c070",
+   "name": "Violet Hunter",
+   "kind": "person",
+   "prompt": "A young woman in her mid-twenties, plainly but neatly dressed in a high-collared dark bodice with a simple brooch, her luxuriant chestnut hair of an artistic tint gathered in a loose knot. Her bright, quick, freckled face is alert and self-possessed, with keen observant eyes and a slight, brisk smile. She stands head-and-shoulders, shoulders squared, one hand lightly holding a small leather satchel, her manner brisk and composed. Background: a quiet, dimly lit country-house corridor. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c025",
+   "name": "Victor Hatherley",
+   "kind": "person",
+   "prompt": "A young man of about twenty-five with a strong masculine face, quietly dressed in a heather tweed suit and a soft cloth cap. He has short dark hair, steady grey eyes and a clean-shaven jaw, and a broad-shouldered build. His right hand is held slightly raised, wrapped in a clean white bandage. His expression is grave and anxious, his posture tense but composed. Background: a dim consulting room with blurred bookshelves. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Graphic gore: the missing thumb and red spongy wound surface. Rewritten to keep the bandaged hand and the character's grave, anxious bearing without the wound detail."
+  },
+  {
+   "id": "c062",
+   "name": "Lord St. Simon",
+   "kind": "person",
+   "prompt": "A forty-one-year-old aristocratic man with a pleasant, cultured, high-nosed and pale face and a petulant mouth, his steady, well-opened commanding eye looking forward. His grizzled, thinning hair is neatly combed. He wears foppish dress: a high collar, black frock-coat, white waistcoat and yellow gloves, with golden eyeglasses hanging on a cord around his neck. He stands with a slight forward stoop, head-and-shoulders, one gloved hand at his collar, expression proud and faintly aggrieved. Background: a softly blurred Mayfair drawing-room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c066",
+   "name": "Alexander Holder",
+   "kind": "person",
+   "prompt": "A tall, portly man of about fifty with a massive, strongly marked face, a broad brow and heavy jaw, his expression frantic and grief-stricken. He wears a black frock-coat over pearl-grey trousers, a shining hat, and brown gaiters. His shoulders are broad and imposing, his hands raised slightly in distress, his eyes wide with worry and anger. Background: a dim, gas-lit bank office with dark wood. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c072",
+   "name": "Jephro Rucastle",
+   "kind": "person",
+   "prompt": "A middle-aged, round-faced man, prodigiously stout and burly, with a very smiling face and small eyes behind glasses perched on his nose. A great heavy chin rolls in folds over his throat. He has fat hands, one raised in a genial gesture. He wears a dark country gentleman's coat and waistcoat with a high collar. His expression is jovial and welcoming, head slightly tilted, shoulders broad and heavy. Background: a softly blurred country house library. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c010",
+   "name": "Jabez Wilson",
+   "kind": "person",
+   "prompt": "A head-and-shoulders portrait of an elderly, very stout man with a florid face and a blazing red head of full, rich, fiery red hair. His small, fat-encircled eyes look out with a pompous, slow, self-satisfied expression. He wears a plain dark Victorian coat with a high collar and a modest waistcoat. One thick red finger rests against his chin in a thoughtful pose. His build is obese and heavy, shoulders broad and rounded. Background: a dim pawnbroker's shop with shelves of goods. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c054",
+   "name": "Helen Stoner",
+   "kind": "person",
+   "prompt": "A woman of thirty with a pale, anxious face and a slender figure, her dark hair shot with premature grey and drawn back under a heavy black veil that partly shadows her features. She wears a plain black mourning dress with a high collar and long sleeves, her hands clasped nervously before her. Her eyes are wide and troubled, her expression frightened but composed, shoulders slightly hunched as she leans forward in a pleading pose. Background: a dim gas-lit sitting room with drawn curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c035",
+   "name": "John Openshaw",
+   "kind": "person",
+   "prompt": "A young man of about twenty-two, clean-shaven with a composed, worried face, short neatly combed dark hair, and a golden pince-nez resting on his nose. He is well-groomed and trimly clad in a dark Victorian suit with a high collar and cravat. His thin, white hands hold a folded threatening paper. He stands head-and-shoulders, expression anxious and pleading, one hand slightly raised. Background: a dim gas-lit sitting room with frosted windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c031",
+   "name": "Dr. Grimesby Roylott",
+   "kind": "person",
+   "prompt": "A very tall, broad, immensely strong middle-aged man, head and shoulders, with a large weathered face lined by years under a hot sun, tanned a ruddy brown, deep-set dark eyes, and a high, thin, sharp nose. His hair is short and dark, his jaw heavy. He wears a dark Victorian frock coat and a high collar, and one huge hand grips a bent iron poker. His expression is furious and threatening, leaning slightly forward. Background: a dim, dusty Victorian study with a fireplace. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Grotesque, skull-like nose and sickly yellow skin tone read as a caricature; replaced with ordinary weathered features while keeping the menacing expression and build."
+  },
+  {
+   "id": "c044",
+   "name": "Neville St. Clair",
+   "kind": "person",
+   "prompt": "A middle-aged man with a powerful, well-nurtured build, shown head and shoulders. His pale face is disfigured by a horrible scar that turns up the outer edge of his upper lip, and he has a bulldog chin. A shock of orange hair contrasts with very penetrating dark eyes. He wears a respectable dark suit of the period, with a clean white collar. His expression is sad and refined-looking, and he stands slightly turned, one hand resting at his side as if favouring a limp. Background: a quiet, gas-lit London street at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "King of Bohemia",
+   "kind": "person",
+   "prompt": "A very tall, powerfully built man of about forty, over six feet six inches tall with the broad-shouldered, athletic bearing of a Hercules, imposing and dignified. His face has a high white forehead, a firm mouth and a long straight chin, with deep-set eyes and a grave, commanding expression. He wears a richly ornamented royal dress with astrakhan trim and a blue cloak lined with flame-coloured silk, one hand raised in a proud, impatient gesture. Background: a dim, richly furnished London sitting room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Exaggerated 'thick hanging lip' and 'barbaric' dress stereotype a foreign nationality; neutralised, rest kept."
+  },
+  {
+   "id": "c058",
+   "name": "Colonel Lysander Stark",
+   "kind": "person",
+   "prompt": "A man nearer forty than thirty, rather over middle size and exceedingly thin, with a lean figure and tense skin drawn over the bones of a cadaverous face. He has a long, sharp nose, a sharp chin, and bright grey eyes that look suspicious and questioning. His hair is short and dark, receding slightly. He is plainly but neatly dressed in a dark high-collared coat and cravat. He stands with an assured bearing, head slightly forward, one hand at his lapel, expression inexorable and watchful. Background: a dim lamplit study with dark wood panels. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c068",
+   "name": "Arthur Holder",
+   "kind": "person",
+   "prompt": "A young adult man of about twenty-five, clean-shaven with a pale, handsome face and dark, slightly dishevelled hair, his eyes weary and guarded. He wears a rumpled dark Victorian suit with a high collar and loose cravat, shoulders squared but posture tense. His expression is a defiant half-sneer, chin lifted, one hand clenched at his side as though hiding something. Head-and-shoulders portrait, turned slightly toward the viewer. Background: a dim gas-lit drawing room with heavy curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c028",
+   "name": "Lestrade",
+   "kind": "person",
+   "prompt": "A lean middle-aged man with a narrow, ferret-like face and furtive, sly-looking eyes, clean-shaven with sharp cheekbones and a thin mouth. His hair is short and dark, receding slightly. He wears a plain dark Victorian suit with a high collar and a bowler hat held in one hand. His expression is wary and calculating, shoulders slightly hunched, head turned as if glancing sideways. Background: a foggy London street outside Scotland Yard. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c011",
+   "name": "Mary Sutherland",
+   "kind": "person",
+   "prompt": "A large, good-humoured woman of about thirty with a broad, somewhat vacant face, short-sighted eyes and the small dint of a pince-nez at either side of her nose. She wears a slate-coloured broad-brimmed straw hat with a large curling brickish-red feather, small round hanging gold earrings, a black jacket trimmed with black beads and jet fringe, and a brown dress with purple plush at neck and sleeves. A heavy fur boa wraps her shoulders; greyish gloves are worn through at the right forefinger. She stands anxious and earnest, hands clasped. Background: a dim sitting-room with a curtained window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "James McCarthy",
+   "kind": "person",
+   "prompt": "A young man of about twenty, clean-shaven with a comely, pleasant face, short dark hair, and steady brown eyes. He has a sturdy, ordinary build and wears a plain dark country suit with a white shirt and dark cravat. His expression is grave and earnest but honest, and he stands with his hands loosely clasped in front of him, shoulders slightly bowed. Background: a misty country pool among dark trees. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "\"Dull-witted\" is a demeaning description of intellectual ability, so it was replaced with a neutral, earnest expression."
+  },
+  {
+   "id": "c063",
+   "name": "Hatty Doran",
+   "kind": "person",
+   "prompt": "A graceful young American woman in her early twenties, with a striking, lovely face, lustrous black hair swept up and back, large dark eyes and an exquisite mouth. She wears a fashionable late-Victorian wedding-visit gown of pale silk with a high lace collar and a small hat, and holds a folded fan. Her expression is composed and candid, her head slightly turned, shoulders relaxed in a poised half-length pose. Background: a softly blurred sunlit church doorway. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c049",
+   "name": "James Ryder",
+   "kind": "person",
+   "prompt": "A small, slight adult man of pale complexion with a narrow, sharp-featured face and a pointed nose, giving a rat-like impression. His eyes are wide and anxious, half-frightened and half-hopeful. He has thin dark hair and a small moustache. He wears a modest dark Victorian hotel attendant's coat with a high collar and a plain waistcoat. His shoulders are hunched, hands clasped nervously before him, expression pleading and wary. Background: a dim gas-lit London street at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "Irene Adler",
+   "kind": "person",
+   "prompt": "A woman in her early thirties with a striking, intelligent face, dark hair neatly styled, and bright, alert eyes. She stands with poised confidence, head-and-shoulders view. She wears a dark tailored travelling dress with a high collar and a small hat, one gloved hand holding a folded letter. Her expression is calm, quick and resolute, with a faint knowing smile. Background: a softly blurred gas-lit London street at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "\"Superb figure\" sexualises the character's body and was removed; the rest of the description is kept."
+  },
+  {
+   "id": "c045",
+   "name": "Mrs. St. Clair",
+   "kind": "person",
+   "prompt": "A young adult woman, small in stature, with a fair complexion and a gentle face. Her hair is blonde, softly waved and gathered back. She has light eyes and a slender build. She wears a modest late-Victorian dress with a high collar and a small hat, and holds a folded letter in one gloved hand. Her expression is anxious and pleading, her posture leaning slightly forward as though pressing for an answer. Background: a gas-lit sitting room with drawn curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "Mary Holder",
+   "kind": "person",
+   "prompt": "A woman of four-and-twenty years, rather above middle height and slim, with dark hair and dark eyes and very pale skin. Her face is sweet and beautiful, tender and quiet and gentle in expression. She wears a plain high-necked dark dress with a modest brooch at the throat, her dark hair gathered softly back. She stands with hands lightly clasped, eyes lowered, a calm, pleading pose. Background: a dim, softly blurred drawing room of a wealthy household. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "John Turner",
+   "kind": "person",
+   "prompt": "An elderly man, heavy and broad-shouldered, with enormous limbs and bowed shoulders, shown head and shoulders. His face is craggy and deep-lined, with hard features, tangled grizzled beard and hair, and outstanding drooping eyebrows. He wears a plain dark country coat and leans slightly on a walking stick, his slow, limping posture suggested by a stooped stance. His expression is weary and guarded, eyes downcast, one hand resting on the stick. Background: a dim English country estate study. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "Henry Baker",
+   "kind": "person",
+   "prompt": "A middle-aged man, large and broad-shouldered with rounded shoulders and a massive head, his grizzled hair recently cut and his pointed grizzled brown beard neatly shaped. His broad intelligent face shows a red nose and red cheeks, and his eyes are thoughtful and a little shamefaced. He wears a rusty black frock-coat buttoned up with the collar turned up, and his lank wrists protrude without cuff or shirt. He stands head-and-shoulders, one hand raised slightly as if explaining, his expression relieved and earnest. Background: a modest sitting room with a small fire. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+# 100 books ranked by Project Gutenberg downloads (last 30 days, via gutendex.com, fetched 2026-12-11).
+#
+# Commented-out lines (# done) are the 15 books already in books.yaml and on the web.
+# The other 85 use the same fields as books.yaml (group: top100); move them there to run them.
+# Chapter structure is not checked yet: run `bookgraph fetch` + `bookgraph segment` on each and add
+# `structure:` overrides where needed, as for the first 15. Kinds are a first guess.
+#
+# Left out of the ranking: omnibus volumes (Complete Shakespeare, Poe's Works), duplicate editions,
+# anthologies of unrelated stories (Grimms' Fairy Tales, Dubliners, Weird Tales), single-scene stories
+# with too few characters (The Yellow Wallpaper, The Cask of Amontillado), non-fiction, erotica, and
+# obscure December 2026 releases whose counts are release-day spikes (~24.4k each).
+
+books:
+  # - {id: 1342, slug: pride-and-prejudice}  #   1. 208,430 downloads, done
+  # - {id: 84, slug: frankenstein}  #   2. 182,729 downloads, done
+  # - {id: 2701, slug: moby-dick}  #   3. 172,569 downloads, done
+  # - {id: 11, slug: alice-in-wonderland}  #   4. 121,623 downloads, done
+  # - {id: 1661, slug: sherlock-holmes}  #   5. 96,353 downloads, done
+  # - {id: 1513, slug: romeo-and-juliet}  #   6. 81,893 downloads, done
+  # - {id: 345, slug: dracula}  #   7. 78,131 downloads, done
+  - {id: 43, slug: jekyll-and-hyde, title: The Strange Case of Dr. Jekyll and Mr. Hyde, author: Robert Louis Stevenson, kind: novel, group: top100}  #   8. 71,859
+  # - {id: 145, slug: middlemarch}  #   9. 70,535 downloads, done
+  - {id: 67979, slug: blue-castle, title: The Blue Castle, author: L. M. Montgomery, kind: novel, group: top100}  #  10. 62,659
+  # - {id: 2554, slug: crime-and-punishment}  #  11. 62,172 downloads, moved to books.yaml
+  - {id: 1260, slug: jane-eyre, title: Jane Eyre, author: Charlotte Brontë, kind: novel, group: top100}  #  12. 57,519
+  - {id: 5200, slug: metamorphosis, title: Metamorphosis, author: Franz Kafka, kind: novel, group: top100}  #  13. 53,906
+  # - {id: 1184, slug: count-of-monte-cristo}  #  14. 53,145 downloads, moved to books.yaml
+  - {id: 2641, slug: room-with-a-view, title: A Room with a View, author: E. M. Forster, kind: novel, group: top100}  #  15. 52,959
+  # - {id: 174, slug: dorian-gray}  #  16. 52,851 downloads, done
+  - {id: 37106, slug: little-women, title: Little Women, author: Louisa May Alcott, kind: novel, group: top100}  #  17. 51,164
+  # - {id: 98, slug: tale-of-two-cities}  #  18. 50,704 downloads, done
+  - {id: 64317, slug: great-gatsby, title: The Great Gatsby, author: F. Scott Fitzgerald, kind: novel, group: top100}  #  19. 50,662
+  - {id: 65238, slug: secret-of-chimneys, title: The Secret of Chimneys, author: Agatha Christie, kind: novel, group: top100}  #  20. 50,307
+  # - {id: 2600, slug: war-and-peace}  #  21. 48,773 downloads, moved to books.yaml
+  - {id: 1259, slug: twenty-years-after, title: Twenty Years After, author: Alexandre Dumas, kind: novel, group: top100}  #  22. 46,606
+  # - {id: 1727, slug: odyssey}  #  23. 46,518 downloads, moved to books.yaml
+  - {id: 394, slug: cranford, title: Cranford, author: Elizabeth Gaskell, kind: novel, group: top100}  #  24. 44,534
+  - {id: 2160, slug: humphry-clinker, title: The Expedition of Humphry Clinker, author: Tobias Smollett, kind: epistolary, group: top100}  #  25. 43,773
+  - {id: 16389, slug: enchanted-april, title: The Enchanted April, author: Elizabeth von Arnim, kind: novel, group: top100}  #  26. 42,814
+  # - {id: 74, slug: tom-sawyer}  #  27. 42,779 downloads, done
+  - {id: 59828, slug: string-of-pearls, title: The String of Pearls, author: Thomas Peckett Prest, kind: novel, group: top100}  #  28. 40,572
+  - {id: 25344, slug: scarlet-letter, title: The Scarlet Letter, author: Nathaniel Hawthorne, kind: novel, group: top100}  #  29. 40,057
+  - {id: 6593, slug: tom-jones, title: 'The History of Tom Jones, a Foundling', author: Henry Fielding, kind: novel, group: top100}  #  30. 39,679
+  - {id: 6761, slug: ferdinand-count-fathom, title: The Adventures of Ferdinand Count Fathom, author: Tobias Smollett, kind: novel, group: top100}  #  31. 38,602
+  - {id: 55, slug: wonderful-wizard-of-oz, title: The Wonderful Wizard of Oz, author: L. Frank Baum, kind: novel, group: top100}  #  32. 38,574
+  - {id: 1400, slug: great-expectations, title: Great Expectations, author: Charles Dickens, kind: novel, group: top100}  #  33. 38,268
+  - {id: 4085, slug: roderick-random, title: The Adventures of Roderick Random, author: Tobias Smollett, kind: novel, group: top100}  #  34. 37,646
+  - {id: 4300, slug: ulysses, title: Ulysses, author: James Joyce, kind: novel, group: top100}  #  35. 37,607
+  - {id: 161, slug: sense-and-sensibility, title: Sense and Sensibility, author: Jane Austen, kind: novel, group: top100}  #  36. 37,222
+  - {id: 16328, slug: beowulf, title: Beowulf, author: Anonymous, kind: novel, group: top100}  #  37. 37,188
+  - {id: 244, slug: study-in-scarlet, title: A Study in Scarlet, author: Arthur Conan Doyle, kind: novel, group: top100}  #  38. 37,075
+  - {id: 76, slug: huckleberry-finn, title: Adventures of Huckleberry Finn, author: Mark Twain, kind: novel, group: top100}  #  39. 36,044
+  - {id: 768, slug: wuthering-heights, title: Wuthering Heights, author: Emily Brontë, kind: novel, group: top100}  #  40. 35,636
+  - {id: 28054, slug: brothers-karamazov, title: The Brothers Karamazov, author: Fyodor Dostoyevsky, kind: novel, group: top100}  #  41. 33,928
+  - {id: 2542, slug: dolls-house, title: A Doll's House, author: Henrik Ibsen, kind: play, group: top100}  #  42. 32,656
+  - {id: 41, slug: legend-of-sleepy-hollow, title: The Legend of Sleepy Hollow, author: Washington Irving, kind: novel, group: top100}  #  43. 31,979
+  - {id: 844, slug: importance-of-being-earnest, title: The Importance of Being Earnest, author: Oscar Wilde, kind: play, group: top100}  #  44. 31,888
+  - {id: 120, slug: treasure-island, title: Treasure Island, author: Robert Louis Stevenson, kind: novel, group: top100}  #  45. 31,688
+  - {id: 45, slug: anne-of-green-gables, title: Anne of Green Gables, author: L. M. Montgomery, kind: novel, group: top100}  #  46. 31,124
+  - {id: 69087, slug: murder-of-roger-ackroyd, title: The Murder of Roger Ackroyd, author: Agatha Christie, kind: novel, group: top100}  #  47. 30,771
+  - {id: 68283, slug: call-of-cthulhu, title: The Call of Cthulhu, author: H. P. Lovecraft, kind: novel, group: top100}  #  48. 29,992
+  - {id: 61262, slug: poirot-investigates, title: Poirot Investigates, author: Agatha Christie, kind: collection, group: top100}  #  49. 29,928
+  - {id: 58866, slug: murder-on-the-links, title: The Murder on the Links, author: Agatha Christie, kind: novel, group: top100}  #  50. 29,614
+  - {id: 209, slug: turn-of-the-screw, title: The Turn of the Screw, author: Henry James, kind: novel, group: top100}  #  51. 29,238
+  - {id: 61168, slug: man-in-the-brown-suit, title: The Man in the Brown Suit, author: Agatha Christie, kind: novel, group: top100}  #  52. 29,124
+  - {id: 46, slug: christmas-carol, title: A Christmas Carol, author: Charles Dickens, kind: novel, group: top100}  #  53. 28,618
+  - {id: 57669, slug: problem-of-cell-13, title: The Problem of Cell 13, author: Jacques Futrelle, kind: novel, group: top100}  #  54. 28,419
+  - {id: 35, slug: time-machine, title: The Time Machine, author: H. G. Wells, kind: novel, group: top100}  #  55. 27,738
+  - {id: 2465, slug: carmen, title: Carmen, author: Prosper Mérimée, kind: novel, group: top100}  #  56. 27,559
+  - {id: 58820, slug: whose-body, title: 'Whose Body?', author: Dorothy L. Sayers, kind: novel, group: top100}  #  57. 27,392
+  - {id: 1695, slug: man-who-was-thursday, title: The Man Who Was Thursday, author: G. K. Chesterton, kind: novel, group: top100}  #  58. 26,053
+  - {id: 78084, slug: mysterious-mr-quin, title: The Mysterious Mr. Quin, author: Agatha Christie, kind: collection, group: top100}  #  59. 25,718
+  # - {id: 16, slug: peter-pan}  #  60. 25,701 downloads, done
+  - {id: 2852, slug: hound-of-the-baskervilles, title: The Hound of the Baskervilles, author: Arthur Conan Doyle, kind: novel, group: top100}  #  61. 25,500
+  - {id: 204, slug: innocence-of-father-brown, title: The Innocence of Father Brown, author: G. K. Chesterton, kind: collection, group: top100}  #  62. 25,386
+  - {id: 78017, slug: swiss-family-robinson, title: The Swiss Family Robinson, author: Johann David Wyss, kind: novel, group: top100}  #  63. 25,237
+  - {id: 863, slug: mysterious-affair-at-styles, title: The Mysterious Affair at Styles, author: Agatha Christie, kind: novel, group: top100}  #  64. 24,963
+  - {id: 108, slug: return-of-sherlock-holmes, title: The Return of Sherlock Holmes, author: Arthur Conan Doyle, kind: collection, group: top100}  #  65. 24,396
+  - {id: 158, slug: emma, title: Emma, author: Jane Austen, kind: novel, group: top100}  #  66. 24,182
+  - {id: 175, slug: phantom-of-the-opera, title: The Phantom of the Opera, author: Gaston Leroux, kind: novel, group: top100}  #  67. 23,966
+  - {id: 70175, slug: secret-of-father-brown, title: The Secret of Father Brown, author: G. K. Chesterton, kind: collection, group: top100}  #  68. 23,842
+  - {id: 70652, slug: at-the-mountains-of-madness, title: At the Mountains of Madness, author: H. P. Lovecraft, kind: novel, group: top100}  #  69. 23,727
+  - {id: 10007, slug: carmilla, title: Carmilla, author: Joseph Sheridan Le Fanu, kind: novel, group: top100}  #  70. 23,320
+  - {id: 834, slug: memoirs-of-sherlock-holmes, title: The Memoirs of Sherlock Holmes, author: Arthur Conan Doyle, kind: collection, group: top100}  #  71. 23,182
+  - {id: 8800, slug: divine-comedy, title: The Divine Comedy, author: Dante Alighieri, kind: novel, group: top100}  #  72. 23,074
+  - {id: 219, slug: heart-of-darkness, title: Heart of Darkness, author: Joseph Conrad, kind: novel, group: top100}  #  73. 23,064
+  - {id: 69700, slug: case-book-of-sherlock-holmes, title: The Case-Book of Sherlock Holmes, author: Arthur Conan Doyle, kind: collection, group: top100}  #  74. 23,043
+  - {id: 564, slug: mystery-of-edwin-drood, title: The Mystery of Edwin Drood, author: Charles Dickens, kind: novel, group: top100}  #  75. 22,977
+  - {id: 601, slug: monk, title: The Monk, author: M. G. Lewis, kind: novel, group: top100}  #  76. 22,918
+  - {id: 223, slug: wisdom-of-father-brown, title: The Wisdom of Father Brown, author: G. K. Chesterton, kind: collection, group: top100}  #  77. 22,630
+  - {id: 70854, slug: arcadia, title: The Countess of Pembroke's Arcadia, author: Philip Sidney, kind: novel, group: top100}  #  78. 22,540
+  - {id: 70114, slug: big-four, title: The Big Four, author: Agatha Christie, kind: novel, group: top100}  #  79. 22,119
+  - {id: 831, slug: four-arthurian-romances, title: Four Arthurian Romances, author: Chrétien de Troyes, kind: collection, group: top100}  #  80. 22,103
+  - {id: 583, slug: woman-in-white, title: The Woman in White, author: Wilkie Collins, kind: novel, group: top100}  #  81. 21,915
+  - {id: 155, slug: moonstone, title: The Moonstone, author: Wilkie Collins, kind: novel, group: top100}  #  82. 21,740
+  - {id: 2097, slug: sign-of-the-four, title: The Sign of the Four, author: Arthur Conan Doyle, kind: novel, group: top100}  #  83. 21,668
+  - {id: 730, slug: oliver-twist, title: Oliver Twist, author: Charles Dickens, kind: novel, group: top100}  #  84. 21,249
+  - {id: 75201, slug: farewell-to-arms, title: A Farewell to Arms, author: Ernest Hemingway, kind: novel, group: top100}  #  85. 21,165
+  - {id: 393, slug: blue-lagoon, title: The Blue Lagoon, author: H. De Vere Stacpoole, kind: novel, group: top100}  #  86. 20,924
+  - {id: 70008, slug: unnatural-death, title: Unnatural Death, author: Dorothy L. Sayers, kind: novel, group: top100}  #  87. 20,705
+  - {id: 1155, slug: secret-adversary, title: The Secret Adversary, author: Agatha Christie, kind: novel, group: top100}  #  88. 20,657
+  # - {id: 996, slug: don-quixote}  #  89. 20,435 downloads, moved to books.yaml
+  - {id: 103, slug: around-the-world-in-80-days, title: Around the World in Eighty Days, author: Jules Verne, kind: novel, group: top100}  #  90. 20,292
+  - {id: 113, slug: secret-garden, title: The Secret Garden, author: Frances Hodgson Burnett, kind: novel, group: top100}  #  91. 20,257
+  - {id: 72824, slug: mystery-of-the-blue-train, title: The Mystery of the Blue Train, author: Agatha Christie, kind: novel, group: top100}  #  92. 19,853
+  - {id: 589, slug: catriona, title: Catriona, author: Robert Louis Stevenson, kind: novel, group: top100}  #  93. 19,765
+  - {id: 215, slug: call-of-the-wild, title: The Call of the Wild, author: Jack London, kind: novel, group: top100}  #  94. 19,679
+  - {id: 468, slug: manon-lescaut, title: Manon Lescaut, author: Abbé Prévost, kind: novel, group: top100}  #  95. 19,649
+  - {id: 558, slug: thirty-nine-steps, title: The Thirty-Nine Steps, author: John Buchan, kind: novel, group: top100}  #  96. 19,646
+  - {id: 60316, slug: bakhtyar-nama, title: The Bakhtyār Nāma, author: Anonymous, kind: novel, group: top100}  #  97. 19,644
+  # - {id: 135, slug: les-miserables}  #  98. 19,245 downloads, done
+  # - {id: 1399, slug: anna-karenina}  #  99. 18,887 downloads, done
+  # - {id: 2638, slug: the-idiot}  # 100. done; outside the top 256 (< 17,852 downloads)
+

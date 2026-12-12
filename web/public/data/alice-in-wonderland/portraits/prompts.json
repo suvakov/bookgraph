@@ -1,0 +1,240 @@
+{
+ "book": "alice-in-wonderland",
+ "style": "Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c001",
+   "name": "Alice",
+   "kind": "person",
+   "prompt": "A young Victorian girl of about ten, with a round, curious face and wide, alert eyes. Her straight, slightly overgrown hair falls loosely to her shoulders, plainly cut and not in ringlets. She wears a simple pinafore over a long-sleeved dress with a small collar, and holds her hands lightly clasped before her. Her expression is inquisitive and a little determined, head tilted as though listening. Background: a sunlit garden with tall hedges and flowers. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c020",
+   "name": "the Queen of Hearts",
+   "kind": "person",
+   "prompt": "A stern, middle-aged queen with a pale, rounded face, sharp dark eyes and a small tight mouth, her expression furious and imperious. She wears a high gold crown over dark hair pulled back severely, a red gown with a white ruffled collar and puffed sleeves, and a heavy necklace of red hearts. One hand is raised in a commanding gesture, the other holds a folded fan. She is shown head and shoulders, chin lifted, glaring. Background: a softly blurred red-and-gold royal court. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c031",
+   "name": "the King of Hearts",
+   "kind": "person",
+   "prompt": "A middle-aged man with a pale, anxious face, wide worried eyes, and a small pointed beard, wearing a large powdered wig with a golden crown perched over it. He is dressed in a red and white royal robe with a high collar and holds a rolled scroll of court papers. His expression is nervous and blustering, shoulders slightly hunched, one hand raised as if to call order. Background: a dim courtroom with blurred playing-card banners. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c025",
+   "name": "the Hatter",
+   "kind": "person",
+   "prompt": "A middle-aged man with a thin, angular face, pale skin and a nervous, wide-eyed expression, his hair dark and untidy beneath a tall, slightly battered top hat. He wears a shabby dark coat with a large bow at the neck and a rumpled cravat, one hand raised as if mid-riddle, the other holding a teacup. His posture is hunched and fidgety, shoulders drawn up, lips parted in a sly, quarrelsome half-smile. Background: a softly blurred woodland tea table. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c007",
+   "name": "the Duchess",
+   "kind": "person",
+   "prompt": "A middle-aged woman of severe, sharp-featured appearance, with a prominent pointed chin and a plain, tightly pinned bun of dark hair. Her face is harsh and unlovely, with narrowed eyes and a thin, downturned mouth. She wears a heavy, old-fashioned gown with a high collar and a small ruffled cap. One hand rests on her hip, the other raised slightly as if scolding. Her expression is cross and domineering, shoulders squared in a commanding pose. Background: a dim, cluttered kitchen with hanging copper pots. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c039",
+   "name": "the Gryphon",
+   "kind": "creature",
+   "prompt": "A mythical creature with the head and forelegs of a large eagle and the hindquarters and tail of a lion, shown in a head-and-shoulders portrait. Its eagle head has a hooked yellow beak, sharp golden eyes, and a crest of tawny feathers. Its lion body is muscular with a shaggy mane around the neck. It has a bossy, impatient expression, one feathered brow raised, beak slightly open as if scolding. Its eagle talons rest on a stone ledge. Background: a softly blurred stone courtyard in Wonderland. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "White Rabbit",
+   "kind": "animal",
+   "prompt": "A small white rabbit shown full-body, male, with soft white fur, long upright ears and round pink eyes. He wears a neat waistcoat with a visible pocket, one paw raised nervously near his chest as if about to bolt. His expression is flustered and wide-eyed, mouth slightly open in a shrill little voice, body turned mid-hurry with one hind foot lifted. Background: a sunlit riverbank with tall grass and daisies. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c038",
+   "name": "the Mock Turtle",
+   "kind": "creature",
+   "prompt": "A full-body portrait of a melancholy creature, a turtle-like being with a round shell and flippers (flappers) held stiffly at his sides. He has a sorrowful, tearful face with large wet eyes and a downturned mouth, and a deep, hollow expression. He is shown sighing, one flapper raised as if singing, his posture stiff and formal. Plain period-appropriate natural coloring, no clothing. Background: a pale shore by a calm sea. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c026",
+   "name": "the Dormouse",
+   "kind": "animal",
+   "prompt": "A small male dormouse with soft grey-brown fur, a rounded face, tiny pink paws and dark beady eyes, sitting upright in a slumped, drowsy posture with its head drooping. Its mouth is slightly open as if murmuring in a hoarse, feeble voice. It wears no clothing and holds nothing, its expression weary and put-upon, one paw raised faintly as though half asleep. Background: a softly blurred tea table in a garden. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "the Cheshire Cat",
+   "kind": "animal",
+   "prompt": "A full-body portrait of a large tabby cat with striped fur, sitting upright on a branch. Its face wears a wide, fixed grin stretching from ear to ear, showing a great many small white teeth. Its front paws display very long, sharp claws. Round bright eyes and pointed ears; a long tail curls behind it. It looks directly out with a curious, impertinent expression, one paw slightly raised. Background: a leafy tree branch in a sunlit wood. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c024",
+   "name": "the March Hare",
+   "kind": "animal",
+   "prompt": "A male hare shown full-body, with soft grey-brown fur, long upright ears, and a small twitching nose. He sits at a tea table, wearing a plain waistcoat over his fur, one paw raised as if offering an absent glass of wine. His expression is wide-eyed and slightly wild, with a tilted head and a faint, mischievous smile, posed mid-conversation. Background: a sunlit tea table in a garden. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c041",
+   "name": "the jury",
+   "kind": "group",
+   "prompt": "A group portrait of four small animal jurors seated close together in a jury-box: a lizard in a waistcoat, a mouse, a rabbit and a small dog, all with attentive, slightly bewildered expressions. Each holds a slate and a pencil, poised to write. The lizard wears a neat coat and cravat; the others wear plain period waistcoats and neckcloths. Their faces are turned toward the viewer, heads tilted as if listening to a trial. Background: a dim, wood-panelled courtroom with blurred spectators. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "the Mouse",
+   "kind": "animal",
+   "prompt": "A small brown mouse with soft fur, a long slender tail curling behind him, round dark eyes, and tiny whiskers. He sits upright on his hind legs, one forepaw raised as if declaiming, his expression proud and a little offended. He has a narrow muzzle and small rounded ears, and his posture shows an air of self-important authority. Background: a grassy riverbank beside still water. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c018",
+   "name": "the Caterpillar",
+   "kind": "animal",
+   "prompt": "A large blue caterpillar, exactly three inches high, shown full-body, with a segmented cylindrical body and several small pairs of legs. His arms are folded across his chest, and a long hookah pipe curls from his mouth to a small water jar beside him. His face is stern and slightly contemptuous, with narrowed eyes and a downturned mouth. He sits upright on a broad mushroom cap, calm and self-possessed. Background: a dim mushroom grove with soft green light. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c030",
+   "name": "the three gardeners",
+   "kind": "group",
+   "prompt": "Three playing-card gardeners, two men and one woman, shown head-and-shoulders together. Their flat rectangular bodies are white cards with red and black suit pips, and each has a simple painted face with wide, frightened eyes and a small worried mouth. One wears a flat cap, another a kerchief, the third a straw hat; their hands clutch dripping paintbrushes and a red paint pot. They lean together in a huddle, glancing sideways in fear. Background: a rose garden with white roses and a red-painted flower-pot. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "Bill the Lizard",
+   "kind": "animal",
+   "prompt": "A small green lizard shown full-body, standing upright on his hind legs with a slightly hunched, timid posture. He has a narrow reptilian face, round dark eyes, and a worried, put-upon expression. His scaled body is slender with a long tail curling behind him. He wears a plain dark waistcoat over his chest and clutches a small pencil in one clawed hand. His head is turned slightly as if flinching from a blow. Background: a dim courtroom with blurred wooden benches. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "the baby",
+   "kind": "creature",
+   "prompt": "A small, odd-shaped baby creature shown full-body, its arms and legs splayed out in all directions. Its face has a very turn-up nose, more like a snout than a real nose, and extremely small eyes. It wears a plain white infant's gown and is held up in the air, limbs flailing, with a bewildered expression. Background: a softly blurred woodland path at dusk. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c032",
+   "name": "the Knave of Hearts",
+   "kind": "person",
+   "prompt": "A flat, two-dimensional young man made entirely of cardboard, with a stiff painted face and simple painted eyes, his hair a painted dark shape on his head. He wears a plain court servant's tunic with a heart emblem, holds a cushion bearing a small crown, and stands with a sad, puzzled expression, head slightly tilted in a questioning pose. Background: a softly blurred playing-card court hall. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "the Frog-Footman",
+   "kind": "creature",
+   "prompt": "A grown male frog-footman with a round face and large, wide-set eyes very nearly at the top of his head, his hair powdered and curled all over his head. He wears a formal livery coat with a high collar and brass buttons, and holds a large letter in one hand. His expression is solemn and cheerfully immovable, and he stands in a stiff, formal pose with a slight bow, head-and-shoulders view. Background: a softly blurred grand doorway with stone steps. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c044",
+   "name": "the Duchess's cook",
+   "kind": "person",
+   "prompt": "A middle-aged woman with a sharp, angular face, flushed cheeks and a tight-lipped scowl, her hair pulled back under a plain white cap. She wears a stained apron over a dark, long-sleeved dress with rolled-up cuffs. In one hand she grips a heavy frying pan, the other raised as if about to throw something. Her eyes are narrowed and her posture tense and aggressive. Background: a steamy, cluttered kitchen with copper pots. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c027",
+   "name": "Two",
+   "kind": "person",
+   "prompt": "A grown man with a plain, slightly weathered face, short brown hair, and tired, worried eyes, shown head and shoulders. He wears a simple gardener's tunic of flat white card shape with a red heart symbol on the chest, and holds a small paintbrush and a pot of red paint. His expression is anxious and defensive, shoulders slightly hunched, as if expecting blame. Background: a softly blurred rose garden with red and white roses. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c019",
+   "name": "the Pigeon",
+   "kind": "animal",
+   "prompt": "A full-body portrait of an adult female pigeon with soft grey-blue plumage, a rounded head, small bright orange eyes, and a short dark beak. Her wings are slightly spread and raised as if mid-beat, and her tail feathers fan out. She stands alertly on a rough twig beside a woven nest of straw and twigs, her body angled forward with a suspicious, hostile expression, beak parted as if calling out. Background: a softly blurred woodland canopy with dappled light. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c033",
+   "name": "the soldiers",
+   "kind": "group",
+   "prompt": "Three flat, oblong playing-card soldiers standing together, each a stiff rectangular card body with small hands and feet at the four corners, painted in red and black court-card patterns. Simple rounded faces with calm, blank expressions, mixed ages and genders, wearing plain courtly caps. They stand upright in a neat row, one holding a small axe, another with hands folded, the third mid-march. Flat, papery build with no thickness, heads and shoulders visible. Background: a softly blurred red-and-white royal garden of heart-shaped hedges. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Dinah",
+   "kind": "animal",
+   "prompt": "A sleek adult female tabby cat shown full-body, seated upright with her tail curled neatly around her paws. She has soft grey-brown fur with darker stripes, a rounded face, bright green eyes, a small pink nose and long white whiskers. Her ears are alert and her expression is calm and affectionate. No collar or clothing; her build is lithe and well-groomed, one front paw lifted slightly as if ready to pounce. Background: a cozy sunlit English drawing-room corner. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c028",
+   "name": "Five",
+   "kind": "person",
+   "prompt": "A grown man with a flat, rectangular playing-card body, his face painted on the upper half with a worried expression and wide eyes. He wears a plain gardener's apron over his card form and holds a small paintbrush dripping red paint. His shoulders are hunched, and he glances nervously to the side, one hand raised as if to shield himself. Background: a softly blurred rose garden with white roses. Style: Victorian storybook illustration, watercolour over detailed pen-and-ink crosshatching, soft muted colours, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

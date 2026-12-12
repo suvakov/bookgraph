@@ -1,0 +1,245 @@
+{
+ "book": "the-idiot",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c001",
+   "name": "Prince Lef Nicolaievitch Muishkin",
+   "kind": "person",
+   "prompt": "A fair-skinned man of about twenty-six or twenty-seven, slightly above middle height, thin and awkward, with a young-looking face and features little changed since childhood. He has large, serious blue eyes with an intent, heavy expression and a thin, pointed, very light-coloured beard. He wears a neat, slightly worn morning costume with a waistcoat and pocket, a steel watch chain and silver Geneva watch, thick shoes and gaiters, a wide sleeveless mantle with a large cape, and a soft, round, oddly shaped hat. His expression shows naive candour; he stands with a gentle, nervous pose. Background: a softly blurred Russian drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "Nastasia Philipovna Barashkoff",
+   "kind": "person",
+   "prompt": "A strikingly beautiful woman in her mid-twenties, rather thin and a little pale, with a pale thin face and a dazzling appearance. Her dark hair is plainly arranged, and her large dark eyes shine like blazing coals with dark mysterious depths. She wears a black silk dress of simple design, quietly tasteful. Her expression shows immense pride, disdain and hatred mixed with confiding simplicity, passionate yet proud. Head-and-shoulders portrait, thoughtful gaze, poised and self-possessed. Background: a softly blurred dim drawing room at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c010",
+   "name": "Aglaya Ivanovna Epanchin",
+   "kind": "person",
+   "prompt": "A young woman of about twenty, tall and well-grown with a graceful, upright bearing, her face a proud and austere beauty. She has magnificent long dark hair, and black, flashing eyes beneath level brows. Her hands are strong and capable. She is dressed very simply in a plain dark gown with a modest neckline. Her expression is haughty and quick-witted, chin slightly raised, one hand resting at her collarbone, shoulders squared toward the viewer. Background: a softly blurred drawing room in muted evening light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 10,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Lingering bodily emphasis on shoulders and bust is sexualised for a portrait; 'almost masculine' hands is a demeaning comment. Rewritten with dignified, neutral features."
+  },
+  {
+   "id": "c015",
+   "name": "Gavrila Ardalionovitch Ivolgin",
+   "kind": "person",
+   "prompt": "A handsome young man of about twenty-eight, fair-complexioned, of middle height, with a small neat beard and an intelligent face. His thin, sweet smile shows even teeth, and his gaze is inquisitive. He wears a sober dark frock coat, high collar and plain cravat suited to a secretary of the 1860s, and holds a folded document or slim portfolio. His pose is upright and guarded, head slightly tilted, expression watchful and proud. Background: a dim Petersburg study with papers and a window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Lukian Timofeyovitch Lebedeff",
+   "kind": "person",
+   "prompt": "A man of about forty, male, with a blotchy face and a red nose, a grey head of thinning hair, and sharp little eyes. He is shabbily dressed in a worn dark coat with a frayed collar and a loose cravat. His expression is fawning and eager, one hand raised in a servile gesture, shoulders slightly hunched. Head-and-shoulders portrait. Background: a dim, cluttered St Petersburg apartment hallway. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "Parfen Rogojin",
+   "kind": "person",
+   "prompt": "A man of about twenty-seven, not tall, with black curling hair and a high, well-formed forehead. His face is pale and drawn, with a straight nose, well-defined cheekbones, and thin lips set in a wry, ironical smile. His dark eyes glitter and stare intently. He is short and carelessly dressed, wearing a large astrachan overcoat over a bright green tie. He stands silent and still, head-and-shoulders, with a dark, clouded expression. Background: a dim, shadowed St Petersburg street at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 12,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Broad flat nose and high cheekbones are racialised features for a Russian character, so they were replaced with ordinary features. Harsh wording such as 'death-like', 'emaciated' and 'abominably dressed' was softened."
+  },
+  {
+   "id": "c030",
+   "name": "Hippolyte Terentieff",
+   "kind": "person",
+   "prompt": "A slight, frail young man of eighteen, pale and wasted by consumption. He has a handsome face with bright, feverish eyes and red spots of colour on his cheeks, an intelligent but irritated, fretful expression. Dark, lank hair falls about his brow. He wears a poor, dark, threadbare coat and a crumpled cravat, one thin hand raised near his chest as if stifling a cough, shoulders slightly hunched. Background: a dim, shabby Petersburg drawing-room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 12,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The phrase 'almost deformed' and the skeleton and ghastly imagery are demeaning descriptions of a disabled person. The consumption itself is kept, described plainly."
+  },
+  {
+   "id": "c002",
+   "name": "Elizabetha Prokofievna Epanchin",
+   "kind": "person",
+   "prompt": "A fine woman of middle age, slightly hooked nose, high narrow forehead, thick hair turning a little grey, sallow complexion, grey eyes with a curious expression. She wears a rich dark gown with a lace collar and a small brooch, her hair dressed plainly back. She stands head-and-shoulders, turned slightly, one hand raised in a sharp, outspoken gesture, lips pressed with volatile feeling. Background: a softly blurred drawing room with heavy curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "General Ivan Fedorovitch Epanchin",
+   "kind": "person",
+   "prompt": "A robust man of about fifty-five, healthy complexion with good colour, sturdy figure, head-and-shoulders view. He has a ruddy, well-fed face, short greying dark hair, a thick moustache, and a firm jaw; his teeth are sound but discoloured. He wears a dark military-style general's coat with high collar, epaulettes and a sash. His expression is hot-tempered yet patronizing, brows slightly knit, one hand raised in a curt gesture. Background: a softly blurred St Petersburg drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c043",
+   "name": "Evgenie Pavlovitch Radomski",
+   "kind": "person",
+   "prompt": "A young man of about twenty-eight, tall and well built, shown head and shoulders. He has a handsome, clever face with bright black eyes full of fun and intelligence, dark hair neatly combed, and a light, skeptical smile. He wears a well-cut dark military officer's uniform with a high collar, epaulettes and a few buttons, upright and relaxed in pose, one gloved hand resting at his chest. Background: a softly blurred drawing room in a wealthy St Petersburg house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "Colia Ivolgin",
+   "kind": "person",
+   "prompt": "A nice-looking boy of about thirteen, with a simple and confiding expression, clear eyes and a smooth youthful face. His hair is neatly combed and short. He wears a plain dark schoolboy jacket over a white shirt with a modest collar, and holds a small folded note in one hand. He stands with an open, earnest pose, shoulders slightly forward, as if about to speak in a clear, high-pitched voice. Background: a softly blurred St Petersburg drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c019",
+   "name": "Ardalion Alexandrovitch Ivolgin",
+   "kind": "person",
+   "prompt": "A tall, red-faced man of about fifty-five, with greyish hair and thick grey whiskers, and large protruding eyes that look slightly glazed and unfocused. He has a heavy, sagging build and wears a worn dark military-style coat with a high collar and brass buttons. His expression is pompous yet uncertain, chin lifted in boastful dignity, one hand raised as if mid-story. He appears half drunk, swaying slightly, cheeks flushed. Background: a dim, shabby drawing room with faded wallpaper. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c018",
+   "name": "Varvara Ardalionovna Ivolgin / Ptitsin",
+   "kind": "person",
+   "prompt": "A woman of about twenty-three, middle height and thin, with a charming face. Her grey eyes carry a merry and gentle expression. Her dark hair is plainly dressed and pinned back. She wears a modest, well-kept dark dress with a high collar and a small brooch, suited to a household manager of her period. She stands head-and-shoulders, turned slightly toward the viewer, with a composed, watchful half-smile and one hand resting at her waist. Background: a softly blurred modest St Petersburg drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "Ivan Petrovitch Ptitsin",
+   "kind": "person",
+   "prompt": "A man under thirty, plainly but neatly dressed in a dark, sober coat and waistcoat, with a dark beard trimmed close along his jaw. His face is youthful and composed, eyes watchful and cautious, hair dark and neatly kept. He stands head-and-shoulders, shoulders slightly turned, one hand resting on a small leather ledger, his expression politely accommodating with a faint, guarded smile. Background: a dim, softly blurred St Petersburg drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c017",
+   "name": "Nina Alexandrovna Ivolgin",
+   "kind": "person",
+   "prompt": "A woman of about fifty years of age, thin-faced and pale, with black lines under her eyes and dark hair simply gathered back. She wears a modest, simple dark elderly dress with a plain high collar. Her expression is anxious and gentle, lips slightly pressed, eyes turned a little aside as if worrying over her family. She is shown head and shoulders, hands quietly clasped before her, posture subdued and modest. Background: a dim, softly blurred drawing room in muted lamplight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c020",
+   "name": "Ferdishenko",
+   "kind": "person",
+   "prompt": "A man of about thirty, tall and broad-shouldered, with a flushed face, a straight nose, and narrow, lively eyes that look tired from late nights. His red hair is plainly cut. He wears a shabby, worn dark coat over a creased shirt, a loose cravat at his neck. He leans forward with a familiar, mocking half-smile, one hand raised as if mid-chatter, shoulders loose and easy. Background: a dim, crowded drawing room lit by lamps. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Thick lips and a wide nose, with a red face and bloodshot eyes, form a caricature of features that echoes racist stereotypes. Rewritten with ordinary features; age, build, hair, clothing, pose and expression kept."
+  },
+  {
+   "id": "c007",
+   "name": "Afanasy Ivanovitch Totski",
+   "kind": "person",
+   "prompt": "A fifty-five-year-old gentleman, handsome and rather stout, with a dignified, polite expression and a composed pose. His face is clean-shaven with refined features, his hair neatly groomed and greying at the temples. He wears a well-cut dark frock coat, a high cravat and exquisite white linen at collar and cuffs. One plump white hand rests at his breast, showing a diamond ring on the finger. His eyes are calm and calculating. Background: a softly blurred drawing room of a wealthy St Petersburg house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c049",
+   "name": "Antip Burdovsky",
+   "kind": "person",
+   "prompt": "A young man, fair-skinned, thin and rather tall, shown head and shoulders. His face is covered with pimples, and his short-sighted, bloodshot eyes squint slightly behind plain wire-rimmed spectacles. His hair is light and unkempt. He wears a worn, dirty and greasy dark coat with a frayed collar, and his unwashed hands are visible, one clutching a crumpled paper. His expression is anxious and defensive, shoulders hunched. Background: a dim, crowded St Petersburg drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c046",
+   "name": "Keller",
+   "kind": "person",
+   "prompt": "A middle-aged man, a former military officer with a ruddy, weathered face and a thick, bristling moustache that he twists with one hand. His hair is short and receding, his eyes bright and self-important. He wears a dark, slightly worn frock coat with a high collar and a plain waistcoat. His expression is blustering and earnest, chest puffed out, shoulders squared in a self-styled champion's pose. Background: a dim St Petersburg drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c042",
+   "name": "Prince S.",
+   "kind": "person",
+   "prompt": "A polished society man of about thirty-five years of age, clean-shaven with a composed, faintly reserved face, dark hair neatly parted, and cool grey eyes. He has a slim, upright build and wears a well-cut dark frock coat, a high white cravat and a waistcoat. One gloved hand rests at his lapel; his expression is courteous but distant, head slightly turned. Background: a softly blurred drawing room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c011",
+   "name": "Adelaida Ivanovna Epanchin",
+   "kind": "person",
+   "prompt": "A young Russian woman in her early twenties, fine, healthy and well-built, shown head-and-shoulders. She has a very happy, sympathetic face, warm brown eyes and dark hair gathered simply. Her strong, almost masculine hands hold a small sketchbook and charcoal. She wears a plain high-collared dark dress with a modest brooch, smiling openly and turning slightly toward the viewer. Background: a softly blurred drawing room with easel and window light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The phrase 'good shoulders and bust' describes the young woman's body in a sexualised way that is not needed for the portrait. Removed it and kept the rest of the description."
+  },
+  {
+   "id": "c012",
+   "name": "Alexandra Ivanovna Epanchin",
+   "kind": "person",
+   "prompt": "A twenty-five-year-old woman of fine, healthy, well-grown build with good shoulders and bust, decidedly pretty if not absolutely handsome, her very lovely face carrying a shadow of secret sorrow. Her strong, almost masculine hands rest clasped before her. Dark brown hair is plainly dressed back from her brow. She wears a modest high-necked dark green day dress with a small brooch at the throat. Her expression is calm and sensible, eyes attentive, head slightly turned as if listening. Background: a softly lit drawing room of a Russian townhouse. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c045",
+   "name": "Vera Lebedeff",
+   "kind": "person",
+   "prompt": "A young woman of about twenty with a sweet face and an expression of absolute frankness, fair skin, soft brown hair simply pinned back, clear grey eyes, modest build. She wears a plain dark mourning dress with a small white collar and holds a swaddled infant against her shoulder. Her pose is open and direct, head slightly tilted, lips parted as if speaking kindly. Background: a dim, modest Russian drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c047",
+   "name": "Vladimir Doktorenko",
+   "kind": "person",
+   "prompt": "A handsome young man of about twenty-five, with black hair worn slightly long and untidy, black eyes, and a suspicion of beard and whiskers along his jaw and cheeks. He has a lean build and wears a plain dark nineteenth-century coat with a modest cravat. His expression is sardonic and guarded, one brow faintly raised, lips pressed in a skeptical line, shoulders turned slightly as if mid-argument. Background: a dim, cluttered St Petersburg lodging room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c022",
+   "name": "Princess Bielokonski",
+   "kind": "person",
+   "prompt": "An elderly aristocratic woman, perhaps seventy, with a narrow, sharp-featured face, fine-lined skin and bright, assessing dark eyes. Her grey hair is arranged in elaborate old-fashioned curls and rolls. She is slender and upright, dressed in a rich dark silk gown with a lace collar and a small brooch, a shawl over one shoulder. She holds a folded fan, her expression coolly patronizing, chin slightly raised, shoulders squared in a poised, formal pose. Background: a softly blurred drawing room of a grand Petersburg house. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

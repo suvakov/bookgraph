@@ -1,0 +1,246 @@
+{
+ "book": "dracula",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c020",
+   "name": "Abraham Van Helsing",
+   "kind": "person",
+   "prompt": "An elderly Dutch man, clean-shaven with a hard square chin, a resolute mobile mouth, and a straight nose with sensitive nostrils. His broad fine forehead shows two wide-set ridges, and his reddish hair falls back and to the sides. Big dark blue eyes sit widely apart, quick and tender or stern. He is medium weight, strongly built, with a broad deep chest and shoulders set back, a noble well-sized head broad behind the ears. Bushy eyebrows, rough old hands, a little gold crucifix on a cord inside his collar. Kindly, strong face, calm commanding pose. Background: a dimly lit study with old books. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "Jonathan Harker",
+   "kind": "person",
+   "prompt": "A young Englishman in his mid-twenties, clean-shaven with a clever-looking face and a grey head of neatly combed hair, pale from strain. He wears a dark Victorian suit with a high collar and a simple tie, a small notebook and pencil held in one hand. His expression is wary and determined, shoulders slightly tense, shown in a head-and-shoulders portrait. Background: a dim stone castle corridor with candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "Mina Harker",
+   "kind": "person",
+   "prompt": "A young woman in her mid-twenties, sweet-faced and dainty-looking, with appealing and pretty features and bright eyes. Her beautiful hair is gathered in a simple, modest style. She wears a high-collared dark Victorian dress with a small brooch at the throat. A red scar marks her forehead. Her expression is calm and resolute, not of a fainting disposition, and she holds a small notebook and pencil as if keeping records. Background: a softly blurred study with papers and lamplight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c013",
+   "name": "Dr. John Seward",
+   "kind": "person",
+   "prompt": "A man in his early thirties, clean-shaven with a strong jaw and good forehead, thin and upright in build. His hair is short and dark, neatly parted, and his eyes are steady and thoughtful. He wears a sober dark Victorian frock coat with a high collar and a plain cravat, a small notebook held in one hand. His expression is resolute and slightly weary, head turned a little to one side. Background: a dim asylum study with lamplight and bookshelves. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "Count Dracula",
+   "kind": "creature",
+   "prompt": "A tall, old male vampire nobleman shown head and shoulders, with extraordinary pallor and a strong aquiline face, high-bridged thin nose and arched nostrils, lofty domed forehead with scant hair at the temples, massive bushy eyebrows almost meeting over the nose, and pale ears with extremely pointed tops. He is clean shaven except for a long white moustache, with a fixed, cruel-looking mouth, sharp white canine teeth protruding over ruddy lips, a broad strong chin and firm thin cheeks. He is dressed all in black with no colour about him, and his expression is malignant and saturnine. Background: a dim Transylvanian castle doorway at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c010",
+   "name": "Lucy Westenra",
+   "kind": "person",
+   "prompt": "A young woman of about twenty, slightly plump in build, with a face of unequalled sweetness and purity showing faint traces of care and pain. Her cheeks are a lovely rose-pink, and her soft eyes, full of angelic beauty, change expression as she looks up. Her sunny hair ripples softly around her head. She wears a narrow black velvet band around her throat fastened with a diamond buckle, and a modest high-necked day dress. She is shown head and shoulders, waking prettily and gracefully, her expression gentle and devoted. Background: a softly blurred Victorian bedroom with morning light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c012",
+   "name": "Arthur Holmwood",
+   "kind": "person",
+   "prompt": "A tall, handsome young man of about twenty-five, with a strong, stalwart build and broad shoulders. His hair is thick and curly, and his eyes are bright and youthful, matching the lively expression on his open, earnest face. He is clean-shaven with a warm complexion. He wears a dark formal Victorian frock coat, a high-collared white shirt and a dark cravat, one hand resting at his chest. His expression is devoted and slightly anxious, his gaze direct and sincere. Background: a softly blurred drawing room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c014",
+   "name": "Quincey P. Morris",
+   "kind": "person",
+   "prompt": "A young, fresh-looking Texan man of about twenty-five, clean-shaven with a smooth, open face and brave, steady eyes. Light brown hair neatly combed. He wears a dark Western suit with a string tie and a wide-brimmed hat, a Winchester rifle held upright in one hand. His expression is warm and gallant, chin lifted, shoulders squared in a confident, friendly pose. Background: a dusty Texas plain at golden dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c015",
+   "name": "R. M. Renfield",
+   "kind": "person",
+   "prompt": "A 59-year-old man, broad-shouldered and sturdily built, with worn, lined features and white stubble along his jaw. His hair is thin and greying, his dark eyes alert and watchful, and he glances sharply to one side. He wears a plain, rumpled asylum shirt and jacket, one hand raised lightly toward his mouth in thought. His expression is wary and intense, his posture tense, shoulders slightly drawn in. Background: a dim asylum room with barred window. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The phrase 'shoulders hunched like a caged animal' dehumanises a mentally ill patient by comparing him to an animal. The finger-gnawing gesture could also read as self-harm, so it is softened to a thoughtful gesture."
+  },
+  {
+   "id": "c011",
+   "name": "Mrs. Westenra",
+   "kind": "person",
+   "prompt": "A middle-aged English gentlewoman of the late Victorian era, with a soft, lined face, pale complexion and anxious, kindly eyes; her greying brown hair is gathered in a neat low bun. She is dressed in a high-necked black mourning gown with a modest lace collar and a small brooch at her throat. Her shoulders are slightly stooped, one hand pressed to her chest, and her expression is worried and tender. Background: a dim, quiet Victorian bedroom with heavy curtains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c030",
+   "name": "Captain of the Demeter",
+   "kind": "person",
+   "prompt": "A weathered middle-aged man with a lined, sun-browned face, grey-streaked beard and short dark hair, deep-set tired eyes, sturdy build. He wears a heavy dark wool sea coat over a rough shirt, a wide-brimmed captain's hat, and a thick scarf. His hands are lashed to a ship's wheel, a small wooden crucifix bound beside them; his expression is grim and resolute, shoulders squared against the wind. Background: a storm-dark ship's deck at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c009",
+   "name": "Szgany gipsies",
+   "kind": "group",
+   "prompt": "A group of three or four adult men and women, mixed ages, with weathered faces and dark eyes, dressed in rough travelling clothes: wide-brimmed hats, long coats, sashes and high boots. One has a folded knife tucked in a sash, another grips a wooden cart shaft, a third carries a bundle of letters. They stand together in a relaxed, companionable pose, expressions calm and open, ordinary dignified features, no exaggerated traits. Background: a dusty mountain road at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true,
+   "review": "The prompt frames the Szgany as menacing and wary through a long knife and a guarded, watchful pose, which casts a Romani group as sinister because of their ethnicity. The knife is now a folded blade in a sash and the pose is relaxed and companionable."
+  },
+  {
+   "id": "c021",
+   "name": "Thomas Bilder",
+   "kind": "person",
+   "prompt": "An elderly man, around seventy, with a weathered, ruddy face, deep wrinkles, a short grey beard and bushy grey eyebrows over kind, twinkling eyes. He has a sturdy, slightly stooped build and wears a worn brown corduroy jacket over a waistcoat and a soft cloth cap. He holds a ring of iron cage keys in one hand, smiling with good-humoured amusement, head tilted as if teasing a listener. Background: a softly blurred zoo yard with iron cages. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c024",
+   "name": "Staff nurse Simmons",
+   "kind": "person",
+   "prompt": "A middle-aged male asylum attendant, clean-shaven with a plain, tired face and short dark hair, brown eyes, sturdy build. He wears a dark, sober Victorian attendant's coat with a high collar and a small watch chain, holding a folded notebook and pencil. His expression is watchful and patient, shoulders squared, head slightly turned as if listening at a door. Background: a dim asylum corridor with a closed door. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c007",
+   "name": "Peter Hawkins",
+   "kind": "person",
+   "prompt": "An elderly English gentleman, around seventy years old, clean-shaven with a kindly lined face, soft grey eyes and thinning white hair combed neatly back. He has a stout, comfortable build and wears a dark Victorian frock coat, a high-collared white shirt and a dark cravat. He holds a folded legal document in one hand. His expression is warm and paternal, his pose calm and upright. Background: a quiet Victorian law office with shelves of books. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Three vampire women",
+   "kind": "creature",
+   "prompt": "Three undead women shown together, head and shoulders. Two have dark hair, high aquiline noses and great dark piercing eyes; the third has great wavy masses of golden hair and pale sapphire eyes. All three have pale skin, sharp white teeth glimpsed as they smile, and ruby-red lips. They wear plain dark high-collared Victorian gowns, lean forward with predatory expressions, one reaching a pale hand toward the viewer. Background: a dim stone castle chamber lit by candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "1:1",
+   "reviewed": true,
+   "review": "Sexualised description: 'voluptuous' lips and emphasis on red tongues. Removed those while keeping the menacing predatory look, which is fine for supernatural creatures."
+  },
+  {
+   "id": "c016",
+   "name": "Mr. Swales",
+   "kind": "person",
+   "prompt": "An extremely old man, weathered and bent, with a face gnarled and twisted like tree bark, deep wrinkles crossing his cheeks and brow. His eyes are pale and sharp, his hair thin and white beneath a worn sailor's cap. He wears a rough dark wool coat and a knotted neckerchief, one wrinkled hand raised in a friendly gesture. His expression is wry and teasing, softened by a kindly half-smile, head tilted as if telling a story. Background: a windswept churchyard above the grey sea. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Coachman / Driver",
+   "kind": "person",
+   "prompt": "A tall adult man with a long brown beard and bright, alert eyes catching the lamplight. He has a weathered, ordinary face with a firm mouth. He wears a dark coat and wide linen drawers covering the front of the box-seat, and his long arms grip the reins with considerable strength. His expression is stern and commanding, head turned slightly as if speaking to a passenger. Background: a snowy mountain road at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Red eyes, very red lips and sharp white teeth on a human coachman, drawn from the book's Transylvanian driver, make him an animal-like caricature of the region's people. Rewritten with ordinary features; beard, coat, linen drawers, reins and stern expression kept."
+  },
+  {
+   "id": "c032",
+   "name": "The Crew of the Demeter",
+   "kind": "group",
+   "prompt": "Four weathered sailors stand shoulder to shoulder, men of middle age with sun-darkened skin, stubbled jaws and tired, wary eyes. One wears a heavy wool coat with a high collar, another a rough knitted jersey, a third a canvas jacket and a fourth a stained apron over his shirt. Their hair is short and wind-tossed, one with a grey beard. They clutch a coil of rope, a brass spyglass and a lantern, faces tense and watchful, bodies turned slightly toward the unseen deck. Background: a dim ship's deck under a foggy night sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "Elderly landlady",
+   "kind": "person",
+   "prompt": "An elderly woman with a cheery, kindly face and weathered features, her grey hair pulled back beneath a simple headscarf. She wears a peasant dress of dark fabric over a white undergarment, with a long double apron tied at her waist. Her eyes are warm but anxious, her expression pleading and protective. She stands with hands clasped at her breast, a string of rosary beads held in her fingers, shoulders slightly stooped. Background: a dim wooden inn hallway with candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "Slovaks",
+   "kind": "group",
+   "prompt": "A group of three or four adult Slovak carter men, broad-shouldered and weathered, with long black hair and heavy black moustaches. They wear big cowboy-style hats, baggy off-white trousers, white linen shirts, enormous brass-studded leather belts and high boots; one wears a wide hat, a great nail-studded belt, a worn sheepskin and high boots. One holds a long staff. They stand shoulder to shoulder, faces calm and watchful, hands resting on belts or staff. Background: a dusty mountain road at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "1:1",
+   "reviewed": true,
+   "review": "Repeated use of 'dirty' for the Slovak carters' clothing links an ethnic group to filth, a demeaning stereotype. Replaced with neutral wording and kept all other details."
+  },
+  {
+   "id": "c034",
+   "name": "The Child",
+   "kind": "person",
+   "prompt": "A small child of about five years old, gender ambiguous, with a round pale face, soft cheeks, and large innocent eyes. Short tousled light-brown hair. Wearing a simple white nightshirt with a small bandage at the throat. Standing in a shy, hesitant pose with hands clasped, looking up with a trusting, curious expression. Background: a dimly lit Victorian nursery at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c022",
+   "name": "Bersicker",
+   "kind": "animal",
+   "prompt": "A full-body portrait of a male grey wolf, gaunt and lean with a rough, shaggy grey coat. His head is broad with pointed ears, a long muzzle, and striking green eyes. A fresh cut marks his head, with small fragments of broken glass caught in the fur around it. He stands low and wary, tail slightly tucked, one forepaw lifted, ears half-back, looking toward the viewer with a guarded, hungry expression. Background: a dim zoo enclosure with iron bars. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c029",
+   "name": "Petrof Skinsky",
+   "kind": "person",
+   "prompt": "A middle-aged Slovak man with a weathered, ruddy face, a short grizzled beard and deep-set grey eyes, stocky and broad-shouldered. He wears a rough brown wool coat over a dark waistcoat and a loose linen shirt, a cloth cap pushed back on his head. One hand rests on a wooden crate edge; his expression is wary and guarded, shoulders slightly hunched. Background: a dim dockside warehouse with stacked crates. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c028",
+   "name": "Immanuel Hildesheim",
+   "kind": "person",
+   "prompt": "A middle-aged man with a plain, dignified face, short dark hair and a short beard, dark eyes, and an average build. He wears a dark, sober nineteenth-century business coat with a high collar and holds a dark felt hat in one hand. He stands with his other hand folded calmly in front of him, his expression reserved and watchful, head slightly turned as if listening to a question. Background: a dim shipping office with ledgers and crates. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The red fez is an invented exotic costume cue, not documented in the book, and reads as an Ottoman or Muslim stereotype applied to a Central European merchant. Replaced with a plain dark hat."
+  }
+ ]
+}

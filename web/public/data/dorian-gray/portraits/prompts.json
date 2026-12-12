@@ -1,0 +1,243 @@
+{
+ "book": "dorian-gray",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c003",
+   "name": "Dorian Gray",
+   "kind": "person",
+   "prompt": "A young man of about twenty who still looks like a lad, with extraordinary personal beauty: a wonderfully beautiful face like ivory and rose-leaves, finely curved scarlet lips, frank blue eyes and crisp gold hair. He is clean-shaven, slender and well built, wearing a dark high-collared Victorian frock coat, a pale waistcoat and a knotted cravat. He stands head and shoulders, calm and self-possessed, with a faint laughing expression and a steady, direct gaze. Background: a softly blurred London drawing room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "Lord Henry Wotton",
+   "kind": "person",
+   "prompt": "A tall, graceful young aristocratic man with a romantic, olive-coloured face and a slightly worn expression. He has a pointed brown beard, dark crescent-shaped eyebrows, heavy eyelids and dreamy, languorous brown agate eyes. His hair is neatly groomed. He wears elegant period day clothes and patent-leather boots, and holds a tasselled ebony cane in one pale, fine-pointed hand with long nervous fingers. His cool, white, flowerlike hands are relaxed; his pose is languid and his expression coolly amused. Background: a softly blurred London drawing room in afternoon light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "Basil Hallward",
+   "kind": "person",
+   "prompt": "A middle-aged male artist with a rugged strong face, coal-black hair swept back, and stern eyes under a grave, thoughtful brow. He has a solid, broad-shouldered build and wears a plain dark Victorian coat with a high collar and a soft cravat. His expression is serious and intent, lips set, one hand resting near a paintbrush held loosely at his chest, head turned slightly as if studying a sitter. Background: a dim, cluttered painting studio with canvases. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "Sibyl Vane",
+   "kind": "person",
+   "prompt": "A girl of hardly seventeen with a little, flowerlike face and a small Greek head, her dark-brown hair in plaited coils clustering round her face like dark leaves round a pale rose. Violet eyes full of passion, lips like rose petals, a graceful, refined-looking build and a throat with the curves of a white lily. She wears a simple high-necked dress of soft muted colour, her little hands with cool ivory fingers clasped shyly before her, a startled fawn-like expression, head slightly turned. Background: a dim, softly lit Victorian theatre dressing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c024",
+   "name": "James Vane",
+   "kind": "person",
+   "prompt": "A sixteen-year-old sailor, male, with a thick-set, sturdy build and a weathered complexion. His rough brown hair is short and tousled, and his face has a heavy, serious youthfulness. He wears plain, worn clothes that fit loosely, and his large, work-roughened hands are visible; tattoos show on both bare forearms. He stands with a guarded, brooding expression, shoulders squared, one hand loosely clenched at his side. Background: a dim harbour street with moored ships. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "\"Dusky complexion\" is a loaded term for darker skin that, alongside repeated 'sullen' and 'coarse' descriptors, casts the character as a menacing person of colour. Replaced it with a neutral weathered complexion and removed the repeated sullen mouth and coarse fingers."
+  },
+  {
+   "id": "c022",
+   "name": "Mrs. Vane",
+   "kind": "person",
+   "prompt": "A faded, tired-looking middle-aged woman, her face lined and weary, with thin lips set in a faint, practiced smile. Her hair is plainly dressed and slightly grey. She wears a shabby but once-elegant theatrical dress with a modest collar, and her crooked fingers are adorned with false jewels that catch the light. She is shown head-and-shoulders, turned slightly, one hand raised near her collar in a gesture left over from the stage. Background: a dim, dusty theatre dressing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c047",
+   "name": "Duchess of Monmouth",
+   "kind": "person",
+   "prompt": "A pretty young aristocratic woman shown head-and-shoulders, with wonderful eyes, full red lips and teeth like white seeds in a scarlet fruit, her white hands lightly clasped before her. Her dark hair is dressed simply with a small ornament, and she wears a high-collared, richly trimmed evening gown of the period with a lace shawl. Her expression is playful and teasing, chin slightly raised, one hand lifted as if mid-banter. Background: a softly lit country-house drawing room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c037",
+   "name": "Alan Campbell",
+   "kind": "person",
+   "prompt": "A pale, stern-faced man in his late twenties, clean-shaven, with coal-black hair swept back and dark eyebrows drawn together. His eyes are dark and guarded, his jaw set. He wears a sober dark frock coat, high collar and dark cravat, a small leather case of instruments held at his side. He stands stiffly, shoulders tense, expression cold and reluctant. Background: a dim gas-lit study with dark wood panelling. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c038",
+   "name": "Lady Narborough",
+   "kind": "person",
+   "prompt": "An elderly woman, upright and alert, with a long face whose strong, sharp features retain a striking, unconventional handsomeness. Her hair is grey and dressed simply, her dark eyes bright and amused. She wears a high-necked dark velvet dinner gown with a small lace collar and a brooch at the throat, one ringed hand raised in a playful, teasing gesture. Her expression is witty and warmly flirtatious, lips curved in a knowing smile. Background: a softly lit Victorian dining room with candles. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Lady Agatha",
+   "kind": "person",
+   "prompt": "A middle-aged aristocratic English lady, upright and dignified, with a composed oval face, softly lined around the eyes and mouth, and grey hair dressed in long curls like black candles, though the curls are silver. Her eyes are calm and observant, her build slender and poised. She wears a high-collared dark silk gown with a lace fichu and a small brooch at the throat, holding a folded fan in one gloved hand. Her expression is kindly but faintly vexed, lips pressed, head turned slightly as if scolding a nephew. Background: a softly blurred Victorian drawing-room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c035",
+   "name": "Francis",
+   "kind": "person",
+   "prompt": "A middle-aged male servant, clean-shaven with a narrow, composed face, short dark hair neatly combed, and calm grey eyes. He is of medium build and wears a plain black tailcoat, a high white collar with a dark cravat, and a waistcoat. He stands with a respectful, upright posture, hands folded in front of him, his expression quiet and obedient. Background: a dim, softly lit London townhouse hallway. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c015",
+   "name": "Mr. Erskine of Treadley",
+   "kind": "person",
+   "prompt": "An elderly gentleman of refined bearing, clean-shaven with a lined, kindly face and soft white hair combed back, pale blue eyes behind thin spectacles. He wears a dark, well-cut Victorian frock coat over a high-collared shirt and dark cravat, a watch chain at his waistcoat. One hand rests lightly on the arm of an unseen companion as he leans in with a courteous, amused smile, head slightly tilted in conversation. Background: a softly blurred Victorian drawing room at luncheon. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c017",
+   "name": "Duchess of Harley",
+   "kind": "person",
+   "prompt": "A middle-aged noblewoman of ample, stout proportions, with a round pleasant face, soft cheeks, and a warm, good-humored smile. Her hair is dressed in an elegant updo with a small feathered ornament. She wears a rich, high-collared Victorian gown of deep plum silk with lace trim and a modest necklace. Her large hands rest clasped before her, one holding a folded fan. Her expression is cheerful and sociable, head slightly tilted as if listening across a table. Background: a softly blurred Victorian drawing room at luncheon. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "Mr. Isaacs",
+   "kind": "person",
+   "prompt": "A middle-aged man of stout build with a broad, calm face, thick dark eyebrows and neatly kept hair, short and receding at the temples, dressed in a dark frock coat of the period with a high collar and a dark cravat. He holds a lit cigar between two fingers, a faint, polite smile on his lips, his head held at an easy angle and his free hand resting at his side. Background: a dimly lit theatre corridor with gas lamps. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Flagged the stereotyped manner and features of a Jewish character: the 'pressing an offer' pose, the persuasive gesture, and the exaggerated fleshy face and heavy jaw. Rewritten with dignified features and a relaxed pose; clothing, cigar and build kept."
+  },
+  {
+   "id": "c031",
+   "name": "Adrian Singleton",
+   "kind": "person",
+   "prompt": "A young man of about twenty-five, slender and hollow-cheeked, with smooth yellow hair falling over his brow. His face is pale and drawn, eyes weary and downcast, expression listless and defeated. He wears a rumpled dark frock coat over a loosened cravat and waistcoat, shoulders slightly slumped. One hand rests limply at his side, the other loosely holds a small glass. Head-and-shoulders portrait, neutral weary pose. Background: a dim, smoky lamplit tavern interior. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "Sir Thomas Burdon",
+   "kind": "person",
+   "prompt": "A middle-aged English gentleman, clean-shaven with a full, ruddy face and short side-parted brown hair greying at the temples, small keen eyes behind plain spectacles. He has a solid, portly build and wears a dark formal frock coat, high starched collar and dark cravat. His tight lips are pressed firmly together, and he sits upright with one hand raised slightly as if making a point, his expression earnest and a little flushed. Background: a softly blurred Mayfair luncheon room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c014",
+   "name": "Lord Fermor",
+   "kind": "person",
+   "prompt": "An elderly aristocratic man, around seventy, with a ruddy, genial face and bushy white eyebrows. He has thinning white hair, a neatly trimmed white moustache, and small keen eyes. He is stout and portly, dressed in a dark formal Victorian frock coat with a high collar and dark cravat. He sits relaxed in an armchair, one hand resting on the arm, wearing a faintly amused, cynical smile. Background: a softly blurred Victorian drawing room with dark wood panelling. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c033",
+   "name": "Mr. Hubbard",
+   "kind": "person",
+   "prompt": "A florid, red-whiskered little man of middle age, short and stout, with a ruddy complexion and thick red side-whiskers framing a plain, friendly face. His eyes are small and pale, his expression obliging and slightly out of breath. He wears a sober Victorian tradesman's dark coat, waistcoat and cravat, and his fat freckled hands rest on the edge of a large gilt picture frame he has set down. Background: a dim hallway with brass picture chains. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c045",
+   "name": "Sir Geoffrey Clouston",
+   "kind": "person",
+   "prompt": "A middle-aged aristocratic English gentleman, clean-shaven with a ruddy, weathered face and keen narrowed eyes, his short greying hair neatly combed. He wears a tweed shooting jacket with a high collar and a soft cap, a shotgun held upright at his shoulder. His expression is hearty and slightly impatient, mouth open as if mid-laugh, shoulders squared in a confident sporting pose. Background: a misty English country estate at dawn. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c030",
+   "name": "Victor",
+   "kind": "person",
+   "prompt": "A middle-aged male servant of slender, upright build, shown head and shoulders. His face is smooth and composed like a placid mask of servility, with a deferential, faintly watchful expression. His eyes are thoughtful and treacherous, glancing sideways beneath level brows. He has neatly combed dark hair, sideburns, and clean-shaven cheeks. He wears a plain dark Victorian livery coat with a high collar and a simple cravat, hands folded in front of him. Background: a dim, softly lit Victorian townhouse hallway. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c056",
+   "name": "The woman at the bar",
+   "kind": "person",
+   "prompt": "A haggard middle-aged woman with a heavily painted face, her lips thickly rouged and her eyes tired and weary. Her hair is dark and untidy, her face drawn and lined, her mouth flat and set in a crooked, sneering smile. She wears a faded, shabby dress with a shawl around her shoulders, and she leans at a bar with one hand raised as if calling out. Her expression is mocking and wary, her pose turned slightly toward the viewer. Background: a dim, smoky bar at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Background describes an opium den, which is drug use. Removed it. Changed 'sodden' eyes to 'tired' so the portrait doesn't imply intoxication."
+  },
+  {
+   "id": "c020",
+   "name": "Lady Henry",
+   "kind": "person",
+   "prompt": "A middle-aged society woman with a slender build, her face framed by softly arranged hair, vague forget-me-not blue eyes and thin lips. She wears an elegant but slightly untidy dress, as though hastily put on, with lace and ribbons in disarray. She holds a small fan and a calling card, her expression sociable and talkative, one hand raised in greeting as she leans slightly forward in a poised, conversational pose. Background: a softly blurred drawing room with tall windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c032",
+   "name": "Mrs. Leaf",
+   "kind": "person",
+   "prompt": "An elderly woman, upright and weathered, with a lined face, pale eyes and grey hair drawn back neatly under a plain cap. She wears a black silk dress with a high collar and old-fashioned thread mittens on her wrinkled hands. Her expression is anxious and deferential, lips slightly pursed, one mitten-clad hand raised as if holding a ring of household keys. Head-and-shoulders portrait, turned slightly toward the viewer. Background: a dim, gas-lit Victorian hallway with dark wood panelling. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c009",
+   "name": "Parker",
+   "kind": "person",
+   "prompt": "A middle-aged male butler of English appearance, with a clean-shaven face, neatly combed short dark hair, and calm, deferential eyes. He has a trim, upright build and wears a formal black tailcoat, a crisp white shirt with a high collar, and a dark cravat. He stands with a slight bow, hands resting at his sides, his expression composed and polite. Background: a softly blurred Victorian drawing room with warm lamplight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c051",
+   "name": "Thornton",
+   "kind": "person",
+   "prompt": "A middle-aged English gamekeeper, weathered ruddy face, short greying sideburns, keen dark eyes, sturdy broad-shouldered build. He wears a rough brown tweed shooting jacket, a waistcoat, a dark neckerchief and a soft cap, and holds a wooden walking stick in one hand. His expression is deferential and slightly anxious, as if reporting grave news; he stands turned a little toward the viewer, head-and-shoulders portrait. Background: a misty country estate at early morning. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

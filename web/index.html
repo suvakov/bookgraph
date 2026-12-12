@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>BookGraph</title>
+    <script>
+      // Set the theme before first paint (no flash).
+      document.documentElement.dataset.theme =
+        localStorage.getItem("bg-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header id="top">
+      <a href="#/" class="brand" title="Library"><span class="logo" aria-hidden="true"></span><span>BookGraph</span></a>
+      <span id="book-title"></span>
+      <nav id="view-tabs" class="view-tabs" role="tablist" aria-label="View" hidden></nav>
+      <div id="toolbar" hidden>
+        <div class="tb-head compact-only"><b>Filters</b><button class="icon-btn" id="tb-close" aria-label="Close filters">✕</button></div>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="Find a character…" list="char-list" autocomplete="off" />
+          <datalist id="char-list"></datalist>
+        </div>
+        <label class="ctl" title="Hide relations weaker than this">
+          <span>Min weight</span> <input id="f-weight" type="range" min="0" max="0.6" step="0.02" value="0" />
+          <output id="f-weight-out"></output>
+        </label>
+        <label class="ctl switch"><input id="f-main" type="checkbox" /><span class="track"></span> Main only</label>
+        <label class="ctl" title="Spoiler-safe: show only what happened up to this chapter">
+          <span>Read up to</span> <input id="f-ch" type="range" min="0" max="0" step="1" value="0" />
+          <output id="f-ch-out"></output>
+        </label>
+        <div id="f-types" class="chips"></div>
+      </div>
+      <div class="hdr-actions">
+        <button id="btn-filters" class="icon-btn compact-only" hidden aria-label="Filters" title="Filters">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+        </button>
+        <button id="btn-about" class="icon-btn" aria-label="How this was made" title="How this was made">
+          <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12 11v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="currentColor"/></svg>
+        </button>
+        <button id="btn-theme" class="icon-btn" aria-label="Switch light / dark" title="Switch light / dark">
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg>
+        </button>
+      </div>
+    </header>
+    <main id="app"></main>
+    <div id="modal" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-card" role="dialog" aria-modal="true">
+        <button class="icon-btn modal-x" data-close aria-label="Close">✕</button>
+        <div class="modal-body"></div>
+      </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

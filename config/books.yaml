@@ -1,0 +1,133 @@
+# Corpus definition. `id` = Project Gutenberg ebook number.
+#
+# kind:        novel | play | collection | epistolary
+# narrator:    canonical name of a first-person narrator ("I" outside dialogue), if any
+# structure:   optional overrides for chapter detection (see bookgraph/segment.py)
+#   heading:   regex (full line, case-sensitive) for chapter headings; level-1 unit
+#   part:      regex for higher-level parts (BOOK / PART / ACT), null to disable
+#   start_at:  regex of the first line of the actual text (skips front matter / TOC)
+#   end_at:    regex of a line where narrative ends (e.g. appendix/notes), optional
+#   start_occurrence: use the n-th match of start_at (when the TOC repeats the heading)
+#   volume:    regex for a level above parts (Les Misérables: VOLUME > BOOK > CHAPTER)
+#   extra:     regex for standalone sections treated as chapters (PRELUDE, Letter 1, ...)
+#   titles:    false = don't take the short line after a heading as the chapter title
+#   min_chars: prose needed after a heading for it to count as real (TOC filter), default 300
+
+books:
+  # --- Gutenberg top 10 fiction (Top 100, last 30 days, 2026-12-05) ---
+  - id: 1342
+    slug: pride-and-prejudice
+    title: Pride and Prejudice
+    author: Jane Austen
+    kind: novel
+    group: top10
+    structure:
+      start_at: '^Chapter I\.$'          # skip G. Saintsbury's preface (heading sits in an illustration caption)
+  - id: 84
+    slug: frankenstein
+    title: "Frankenstein; or, The Modern Prometheus"
+    author: Mary Wollstonecraft Shelley
+    kind: epistolary
+    narrator: Robert Walton
+    group: top10
+    structure:
+      start_at: '^Letter 1$'
+      extra: '^Letter \d+$'              # Walton's four opening letters
+  - id: 2701
+    slug: moby-dick
+    title: "Moby Dick; Or, The Whale"
+    author: Herman Melville
+    kind: novel
+    narrator: Ishmael
+    group: top10
+    structure:
+      start_at: '^CHAPTER 1\. Loomings\.'
+      start_occurrence: 2               # 1st is the TOC; skips Etymology/Extracts (no characters)
+      part: null                        # "BOOK I. (Folio)" lines are whale taxonomy, not parts
+      min_chars: 50                     # ch. 122 "Midnight Aloft" is one tiny paragraph
+  - {id: 11, slug: alice-in-wonderland, title: "Alice's Adventures in Wonderland", author: Lewis Carroll, kind: novel, group: top10}
+  - {id: 1661, slug: sherlock-holmes, title: The Adventures of Sherlock Holmes, author: Arthur Conan Doyle, kind: collection, narrator: Dr. Watson, group: top10}
+  - {id: 345, slug: dracula, title: Dracula, author: Bram Stoker, kind: epistolary, group: top10}
+  - {id: 98, slug: tale-of-two-cities, title: A Tale of Two Cities, author: Charles Dickens, kind: novel, group: top10}
+  - id: 1513
+    slug: romeo-and-juliet
+    title: Romeo and Juliet
+    author: William Shakespeare
+    kind: play
+    group: top10
+    structure:
+      start_at: '^ +Dramatis Person'    # keep the cast list as its own unit
+  - id: 145
+    slug: middlemarch
+    title: Middlemarch
+    author: George Eliot
+    kind: novel
+    group: top10
+    structure:
+      titles: false                     # chapters open with epigraphs, not titles
+  - {id: 174, slug: dorian-gray, title: The Picture of Dorian Gray, author: Oscar Wilde, kind: novel, group: top10}
+
+  # --- Books previously analysed with chargraph (baseline comparison) ---
+  - id: 74
+    slug: tom-sawyer
+    title: The Adventures of Tom Sawyer
+    author: Mark Twain
+    kind: novel
+    group: chargraph
+    structure:
+      start_at: '^CHAPTER I$'           # skip TOC + list of illustrations
+  - {id: 16, slug: peter-pan, title: Peter Pan, author: J. M. Barrie, kind: novel, group: chargraph}
+  - id: 2638
+    slug: the-idiot
+    title: The Idiot
+    author: Fyodor Dostoyevsky
+    kind: novel
+    group: chargraph
+    structure:
+      part: '^PART [IVX]+$'
+      heading: '^[IVXL]+\.$'             # chapters are bare roman numerals
+  - {id: 1399, slug: anna-karenina, title: Anna Karenina, author: Leo Tolstoy, kind: novel, group: chargraph}
+  - id: 135
+    slug: les-miserables
+    title: Les Misérables
+    author: Victor Hugo
+    kind: novel
+    group: chargraph
+    structure:
+      start_at: '^PREFACE$'
+      end_at: '^LETTER TO M\. DAELLI'    # appendix letter, not narrative
+      volume: '^VOLUME [IVX]+'
+      part: '^BOOK [A-Z]+—'
+
+  # --- From the top-100 list (config/books_top100.yaml) ---
+  - id: 2554
+    slug: crime-and-punishment
+    title: Crime and Punishment
+    author: Fyodor Dostoyevsky
+    kind: novel
+    group: top100
+    structure:
+      start_at: '^PART I$'               # skip the translator's preface (TOC lines are indented)
+      part: '^(?:PART [IVX]+|EPILOGUE)$'
+      heading: '^(?:CHAPTER [IVXL]+|[IVX]+)$'   # the Epilogue's chapters are bare "I", "II"
+  - {id: 1184, slug: count-of-monte-cristo, title: The Count of Monte Cristo, author: Alexandre Dumas, kind: novel, group: top100}
+  - id: 2600
+    slug: war-and-peace
+    title: War and Peace
+    author: Leo Tolstoy
+    kind: novel
+    group: top100
+    structure:
+      part: '^(?:BOOK [A-Z]+: .*|FIRST EPILOGUE: .*|SECOND EPILOGUE)$'   # the epilogues are parts too
+  - id: 996
+    slug: don-quixote
+    title: Don Quixote
+    author: Miguel de Cervantes Saavedra
+    kind: novel
+    group: top100
+    structure:
+      start_at: '^CHAPTER I\.$'          # TOC entries have no full stop; skips the translator's introduction
+      heading: '^CHAPTER [IVXLC]+\.$'
+      part: '^Volume II$'                # Part I chapters carry no part; Part II restarts at CHAPTER I.
+      extra: '^(?:DEDICATION OF VOLUME II\.|THE AUTHOR’S PREFACE)$'
+  - {id: 1727, slug: odyssey, title: The Odyssey, author: Homer, kind: novel, group: top100}

@@ -1,0 +1,246 @@
+{
+ "book": "moby-dick",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c014",
+   "name": "Captain Ahab",
+   "kind": "person",
+   "prompt": "An old, tall, broad-shouldered man with an aged, robust, bronze-like build, a tawny scorched face and neck, and a lividly whitish rod-like scar running down his face and neck. His brow is ribbed and dented, his eyes wild and bloodshot, and torn iron-grey locks of hair escape from a half-slouched hat. He wears a dark weathered coat, one leg replaced by a barbaric white ivory leg carved from whale jawbone, and he grips a loaded musket, his expression grim and shaggy. Background: a weathered ship's deck under a stormy grey sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "Ishmael",
+   "kind": "person",
+   "prompt": "A young adult white American man of about twenty-five, with a lean, weathered build, a plain open face, and a short scruffy dark beard. His dark hair is somewhat unkempt under a worn round sailor's hat. He wears a coarse blue wool pea jacket over a rough shirt, a knotted neckerchief, and a simple canvas satchel strap across one shoulder. His grey eyes look outward with quiet wonder, and he stands with one hand resting on a coil of rope, his expression thoughtful and observant. Background: a misty harbour with distant ship masts. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c020",
+   "name": "Stubb",
+   "kind": "person",
+   "prompt": "A middle-aged white male sailor, weathered face with a short dark beard and steady eyes, wearing a rough dark blue woolen jacket over a checked shirt. A short, black little pipe sits in the corner of his mouth as a regular feature of his face. He looks cheerful and easy-going, head turned slightly, shoulders relaxed, one hand resting on a coil of rope. Background: a softly blurred ship deck at sea. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Queequeg",
+   "kind": "person",
+   "prompt": "A tall, broad-shouldered adult man with a shaven head and a small topknot of dark hair. His face has warm brown skin with fine tattooed patterns of dark squares and lines across the cheeks and brow, his nostrils finely shaped and his teeth even. Calm, deep dark eyes look out steadily. His chest, arms and back are covered in intricate geometric tattoos. He wears a thick, shaggy woollen coat, a pilot jacket and a tall beaver hat, holding a harpoon upright, expression quiet and dignified. Background: a softly blurred whaling ship deck at sea. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 17,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Filed-to-points teeth, exaggerated retreating brow and purplish-yellow skin description cast the islander as savage and caricatured; tattoos, clothing and harpoon are kept."
+  },
+  {
+   "id": "c003",
+   "name": "Moby Dick",
+   "kind": "creature",
+   "prompt": "A full-body portrait of an enormous aged male sperm whale rising from the sea, snow-white wrinkled forehead and brow, high pyramidical white hump smaller than a humpback's, body streaked, spotted and marbled with white, a deformed sickle-shaped lower jaw, broad fins scalloped like a lost sheep's ear, a broad majestic tail, thick blubber like a blanket, head black and hooded, hoary with mosses, pepper and salt colour at the summit, visible surface crossed with numberless straight marks like fine Italian line engravings, flanks scratched, wrecked planks on his back, calm and mighty. Background: a softly blurred open ocean under pale grey sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 17,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c011",
+   "name": "Starbuck",
+   "kind": "person",
+   "prompt": "A man of about thirty, long and thin, with a lean earnest face, not ill-looking, his flesh hard as twice-baked biscuit and his skin pure and tight over his cheekbones. His eyes are steady and grave, showing lingering images of perils. He wears a plain dark Quaker coat with a small white collar, hair combed flat and short. He stands head-and-shoulders, hands folded, expression sober and devout, lips slightly pressed as if murmuring a prayer. Background: a softly blurred ship's deck under grey sea light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "Flask",
+   "kind": "person",
+   "prompt": "A short, stout, ruddy young man with a round, cheerful face and a small, compact build. His flaxen hair is cropped close, with a hint of red at the temples, and his eyes are bright and alert. He wears a plain dark blue wool coat with brass buttons over a white shirt, a simple neckcloth, and holds a short boarding axe in one hand. His expression is brisk and obedient, mouth slightly open as if answering an order, shoulders squared in a ready stance. Background: a weathered ship's deck under grey sea light. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c022",
+   "name": "Tashtego",
+   "kind": "person",
+   "prompt": "A tall, lean adult man with a tawny, muscular build, shown head and shoulders. His face has high cheekbones, dark eyes, and a calm, watchful expression with lips closed. His long, dark hair hangs loose past his shoulders. He wears a simple dark sailor's shirt with a rough collar, and a harpoon shaft rests against one shoulder. His expression is alert and steady, head slightly turned, jaw set. Background: a softly blurred ship's deck at sea. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The shark-white teeth and wide grin exaggerate and animalise the character's features and set up a stereotyped, menacing portrayal of an Indigenous man. The rewrite keeps his build, hair, clothing, harpoon and alert expression, and gives him dignified, ordinary features."
+  },
+  {
+   "id": "c024",
+   "name": "Pip",
+   "kind": "person",
+   "prompt": "A small black boy of about five feet tall, with black skin and a crisp, curling black head of hair. He has a wistful, sorrowful expression, eyes downcast. He wears a plain, worn sailor's shirt and trousers, and stands with shoulders slightly hunched, hands loose at his sides. His face is youthful and dignified, with ordinary features and a calm, thoughtful pose. Background: a softly blurred ship's deck at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "The expression 'unearthly, vacant' and the 'hang-dog look' demean a character whose distress is portrayed as mental illness. Replaced with a wistful, sorrowful expression and a calm, thoughtful pose; the rest of the description is kept."
+  },
+  {
+   "id": "c013",
+   "name": "Captain Peleg",
+   "kind": "person",
+   "prompt": "An elderly, stout, brown and brawny man with a weathered face, a fine net-work of wrinkles interlacing round his eyes and crow's feet at their corners. He wears a plain blue pilot-cloth coat in the Quaker style with a broad collar. His eyes are keen and direct, his expression bluff and hearty, one hand raised as if mid-argument. Head-and-shoulders portrait, shoulders squared, short grey hair beneath a simple low-crowned hat. Background: a ship's outfitting office with timber and rope. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c015",
+   "name": "Captain Bildad",
+   "kind": "person",
+   "prompt": "A sixty-year-old Quaker man, tall and gaunt with a lank, lean build and no spare flesh, sits bolt-upright and never leans. His face is thin, with a soft, economical nap of beard on the chin like worn hat nap, and drab-coloured eyes behind spectacles on his nose. He wears a broad-brimmed hat, a drab vesture buttoned to the chin, and a broad-skirted straight-bodied drab coat. He holds a small religious tract, expression quietly pious, head-and-shoulders pose. Background: a plain Quaker meeting room, softly blurred. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 10,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "Daggoo",
+   "kind": "person",
+   "prompt": "A tall, broad-shouldered Black man of about six feet five, with dark skin, a strong jaw, and close-cropped dark hair. He wears two golden hoop earrings, one in each ear. Dressed in a plain sailor's shirt and a rough waistcoat, a harpoon held upright in one hand. His expression is steady and good-humoured, his pose calm and upright, his build powerful and well proportioned. Background: the deck of a whaling ship under grey sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Exaggerated facial features (wide nose, full lips) and the 'colossal, heavy limbs' framing lean on caricature of a Black man's body; neutralised while keeping his size, dress, harpoon and good-humoured expression."
+  },
+  {
+   "id": "c032",
+   "name": "Steelkilt",
+   "kind": "person",
+   "prompt": "A tall, noble-looking adult man, broad-shouldered and upright, with a head like a Roman and a flowing golden beard. His hair is sun-bleached and swept back, his eyes steady and proud beneath a strong brow. He wears a rough sailor's shirt of undyed canvas, open at the neck, and a knotted neckerchief. His expression is defiant but composed, chin lifted, one hand resting on a coiled rope over his shoulder. Background: a ship's deck under a pale grey sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "Peter Coffin",
+   "kind": "person",
+   "prompt": "A little withered old man, lean and weathered, with a narrow wrinkled face and a chuckling, teasing expression. He has thin grey hair, small bright eyes, and a hollow, reedy voice implied by his open mouth. He wears a plain dark wool coat, a waistcoat and a knotted neckerchief of the 1840s, and holds a brass candlestick. His shoulders are stooped, and he leans slightly forward in a welcoming pose. Background: a dim, softly blurred inn parlor with candlelight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c030",
+   "name": "Fedallah",
+   "kind": "person",
+   "prompt": "A tall, lean, dark-skinned man of middle years, head and shoulders portrait. His face is thin and calm, with deep-set eyes and a composed, serious mouth. He wears a glistening white plaited turban of braided hair wound close about his head, a rumpled black Chinese cotton jacket, and wide black trousers. His expression is quiet and reverent; he bows slightly forward, hands folded, one wrinkled hand holding a small carved tusk shaped like a snake's head. Background: a dim ship's deck at dusk, lantern glow. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Caricatured mouth and tooth on a dark-skinned character, plus 'shadow-like' and 'eerily' framing that casts him as sinister because of his ethnicity. Features rewritten; clothing, turban, posture and carved tusk kept."
+  },
+  {
+   "id": "c031",
+   "name": "the carpenter",
+   "kind": "person",
+   "prompt": "An old man of about sixty or more, short and little-bodied, with a grizzled, weathered face and a wheezing, humorous expression. He has thinning gray hair, bushy brows, and pale eyes, and wears a plain dark woolen ship's coat over a work shirt with a leather apron. He holds a measuring rule and a small plane, standing with a practical, stooped posture, head-and-shoulders view. Background: a dim ship's carpenter's workshop below deck. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c026",
+   "name": "Dough-Boy",
+   "kind": "person",
+   "prompt": "A nervous little adult man with a pale, white, loaf-of-bread face and a soft, doughy complexion, thin light hair, wide anxious eyes, and a slight, stooped build. He wears a plain dark steward's jacket with a white shirt and apron, hands clasped tightly, shoulders hunched, lips pressed in a worried grimace as he glances over one shoulder. No hat, no beard, clean-shaven, a small serving cloth tucked at his waist. Background: dim ship's galley with hanging lanterns and copper pots. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c012",
+   "name": "Mrs. Hussey",
+   "kind": "person",
+   "prompt": "A middle-aged woman with a freckled face and yellow hair, wearing a yellow gown, stands in a head-and-shoulders portrait. Her hair is plainly gathered, her eyes are direct and watchful, and her build is sturdy. A polished necklace of codfish vertebra hangs at her throat. She holds a small serving ladle, her expression firm and practical, her pose squared toward the viewer as if guarding her doorway. Background: a warmly lit Nantucket inn kitchen with hanging pots. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c046",
+   "name": "Captain Boomer",
+   "kind": "person",
+   "prompt": "A darkly-tanned, burly, fine-looking man of about sixty, with a weathered face, short grey hair and bright good-natured eyes, smiling warmly. He wears a spacious blue pilot-cloth roundabout, one sleeve hanging empty at his side. His other arm is a white arm of sperm whale bone ending in a wooden mallet-like head, held up in a hospitable gesture. Head-and-shoulders view, relaxed jesting pose. Background: a softly blurred ship's deck at sea. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c047",
+   "name": "Perth",
+   "kind": "person",
+   "prompt": "An older man of nearly sixty, grey head bowed, with a matted beard and a scarred face weathered and reddened from the forge's heat. He stands with a stooped back from an old injury, his frame lean and worn, wearing a shark-skin apron over a rough work shirt, hands resting on a hammer. His expression is calm and sorrowful, eyes downcast, his manner quiet and reserved. Background: dim, smoky blacksmith's forge aboard a whaling ship. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Disability described in demeaning terms ('chronically broken', 'voice small and shrunk'); reworded neutrally and dignified."
+  },
+  {
+   "id": "c002",
+   "name": "Gabriel",
+   "kind": "person",
+   "prompt": "A small, short youngish man with a freckled face, redundant yellow hair falling loose, and fanatic delirium in his eyes. He wears a long-skirted faded walnut coat with rolled-up sleeves. Head-and-shoulders portrait, he leans slightly forward with a glaring, intense expression, one hand raised as if in warning, the other gripping a boat-knife with a letter impaled on its blade. Background: a dim ship's deck under a stormy sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c033",
+   "name": "Radney",
+   "kind": "person",
+   "prompt": "A middle-aged male sailor with a weathered, harsh-featured face and a malignant eye, his head wrapped in a white bandage and his mouth swollen and injured. He wears a red woollen shirt, broad-shouldered and sturdy. His expression is scowling and defiant, one hand raised as if gripping a hammer. Shown head-and-shoulders, turned slightly toward the viewer with a tense, aggressive posture. Background: a ship's deck under a stormy grey sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c039",
+   "name": "Fleece",
+   "kind": "person",
+   "prompt": "An elderly Black man, head and shoulders, with a grizzled head of short grey hair and a weathered, deeply lined face. His withered lips are pressed in a sullen, testy expression, and his eyes look off to one side. He wears a plain, worn dark wool cook's jacket with a stained apron strap at the shoulder. He leans slightly, favouring a bad knee, one gnarled hand resting on a wooden ladle. Background: dim ship's galley with hanging pots. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c017",
+   "name": "Elijah",
+   "kind": "person",
+   "prompt": "A gaunt middle-aged man with a pockmarked, deeply scarred face from confluent small-pox, dark restless eyes, and unkempt greying hair. He wears a faded, worn jacket and patched trousers, with a black handkerchief knotted around his neck. His left arm hangs stiff and injured at his side, while his right hand is raised with a massive forefinger extended as if warning. His expression is intense, half-smiling and unsettling, leaning slightly forward. Background: a cobbled harbor street at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c007",
+   "name": "Father Mapple",
+   "kind": "person",
+   "prompt": "A venerable, robust old man with a wrinkled face showing mild gleams of a newly developing bloom, a swarthy brow, and eyes that flash light. He has a deep chest that heaves like a ground-swell and large brown hands. He wears a decent dark suit with a white shirt and plain neckcloth, stands with quiet authority, one hand resting on a small Bible, his expression mild and sincere. Background: a dim wooden whaleman's chapel interior. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

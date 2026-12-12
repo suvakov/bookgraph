@@ -1,0 +1,241 @@
+{
+ "book": "peter-pan",
+ "style": "Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c007",
+   "name": "Peter Pan",
+   "kind": "person",
+   "prompt": "A young boy, tall as a girl of his age, with a merry cocky face and a lovely gurgling laugh caught in his open smile. He has all his first teeth, pretty and white, and a small nose. His hair is short and tousled. He is slight and very light of build, clad in lacy dried leaves and tree juices that form a ragged green-brown tunic over his shoulders. He stands head-and-shoulders, chin lifted, one hand on his hip, grinning with bright self-assurance. Background: a softly blurred Neverland forest of tall trees. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "Wendy Moira Angela Darling",
+   "kind": "person",
+   "prompt": "A tall, beautiful young girl of about twelve, with long light-brown hair falling past her shoulders, fair skin and bright blue eyes, slender build. She wears a simple pale-blue nightgown with a soft white collar and a small ribbon at the throat, and holds a folded storybook against her chest. Her expression is gentle and motherly, her head tilted slightly, one hand raised as if calming a child. Background: a softly blurred candle-lit nursery at night. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "Captain Hook",
+   "kind": "person",
+   "prompt": "A tall, gaunt adult man with a cadaverous, swarthy, tallow-toned face, long black curls falling past his shoulders, and soft blue eyes. He wears a dark cloak and a wide-brimmed hat of ill omen, with a waistcoat, tie, proper shoes and socks beneath. His right hand is a gleaming iron hook. He holds a cigar holder with two lit cigars, his expression cunning and menacing, head turned slightly, shoulders squared. Background: a dim pirate ship deck at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 12,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c013",
+   "name": "the lost boys",
+   "kind": "group",
+   "prompt": "Three or four boys of about six to ten years old, all male, shown together in a head-and-shoulders group portrait. They have tousled hair, bright eyes and round, eager faces, with a sturdy, wiry build. They wear simple, patched woodland clothes: rough tunics, short breeches and soft leather shoes. One holds a wooden sword, another a small drum. Their expressions are bold and mischievous, and they stand close together in a confident, ready pose. Background: a leafy Neverland forest clearing at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c004",
+   "name": "John Darling",
+   "kind": "person",
+   "prompt": "A boy of about nine, male, with a round face, short neatly combed brown hair, and bright curious eyes. He wears a high-collared nightshirt of plain white cotton, slightly rumpled, and holds a small wooden toy sword in one hand. His expression is earnest and a little proud, shoulders squared in a confident pose. Background: a softly blurred nursery window at night. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c003",
+   "name": "Mr. Darling",
+   "kind": "person",
+   "prompt": "A middle-aged, balding man with a smooth bald crown and a neatly trimmed dark beard, his face worn with lines yet softened into a gentle, rueful expression. He wears a formal dark Victorian tailcoat, a high starched collar and a dark cravat. His shoulders are slightly stooped, and one hand rests near his chest in a quiet, apologetic pose. His eyes are tired but kind, looking mildly toward the viewer. Background: a softly blurred Victorian drawing room. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c005",
+   "name": "Michael Darling",
+   "kind": "person",
+   "prompt": "A young boy of about five or six, small and round-faced, with soft fair hair and bright curious eyes, taking after his older sister in his gentle features. He wears a long white nightshirt with a plain collar, barefoot, and holds a small wooden toy sword loosely at his side. His expression is earnest and a little brave, shoulders squared, head tilted slightly as if listening for adventure. Background: a softly blurred moonlit nursery window. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "Mrs. Darling",
+   "kind": "person",
+   "prompt": "A lovely lady in her thirties, fair-skinned with a gentle oval face, soft brown eyes and dark hair gathered in a low bun. She has a sweet, slightly mocking mouth, and in the right-hand corner of her lips a small hidden kiss. She wears a modest high-necked Victorian dress with lace at the collar and a small brooch. Her expression is warm and quietly amused, head tilted, one hand resting near her cheek. Background: a softly lit Victorian nursery at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c012",
+   "name": "Tinker Bell",
+   "kind": "creature",
+   "prompt": "A tiny fairy, no longer than a hand but still growing, shown full-body. She has a small round face with bright eyes and a sturdy, healthy build. She wears an exquisitely crafted lacy dried leaf dress with a square neckline, and has delicate translucent wings. Her expression is sharp and jealous, one hand on her hip, the other pointing accusingly. She hovers in the air with a faint glow around her. Background: a softly blurred moonlit nursery window. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true,
+   "review": "Describing the fairy's figure as plump and 'inclined to embonpoint' and cutting the dress low sexualises her body; replaced with a neutral build and a modest square neckline."
+  },
+  {
+   "id": "c020",
+   "name": "Tootles",
+   "kind": "person",
+   "prompt": "A young boy of about eight, slight and small for his age, with a gentle, melancholy countenance. His face is pale and soft-featured, with large, sad brown eyes and a small, serious mouth. His hair is short, dark and slightly tousled. He wears a simple, patched tunic of rough brown cloth, a rope belt, and soft leather shoes. He holds a small wooden bow loosely in one hand, an arrow in the other, and stands with a quiet, hesitant posture, his expression sorrowful and earnest. Background: a dim, leafy forest clearing at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c017",
+   "name": "the pirates",
+   "kind": "group",
+   "prompt": "Three or four adult male buccaneers in a head-and-shoulders group portrait, weathered faces with stubble and scars, ferret eyes sharp and wary, one with a black patch over an eye and a red scarf, another with a striped shirt and a cutlass at his belt, a third with a tricorn hat and a coiled rope over his shoulder, all in rough seafaring coats and boots, expressions sullen and watchful, shoulders turned as if ready to snarl or bolt. Background: a dim ship's deck under a cloudy night sky. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "Slightly",
+   "kind": "person",
+   "prompt": "A boy of about nine or ten, slight and wiry, with a round face, a snub nose tilted upward in an offensive, self-satisfied way, bright confident eyes and a smug, boastful grin. His hair is short and tousled. He wears a rough brown tunic and a patched cap, one hand raised as if pronouncing a cure, the other holding a small lantern. Background: a dim forest clearing at night. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Nana",
+   "kind": "animal",
+   "prompt": "A large, sturdy female Newfoundland dog with a broad head, soft filmy eyes, and a thick black coat, sitting upright in a prim, watchful pose. Her expression is gentle but alert, ears relaxed, muzzle slightly lifted as if listening. She wears a simple white nurse's apron tied at her neck, and a small cloth cap sits between her ears. One front paw rests on a folded blanket, and her tail curls calmly around her haunches. Background: a softly blurred candle-lit nursery at night. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c024",
+   "name": "Smee",
+   "kind": "person",
+   "prompt": "A middle-aged male pirate with a round, good-natured face, wearing small round spectacles on his nose. He has a weathered complexion, a stubbly chin, and short dark hair under a worn tricorn hat. He is dressed in a rough seafaring coat with a loose neckcloth. His expression is kindly and slightly puzzled, head tilted as if asking a naive question, one hand raised in a mild, open gesture. Background: a softly blurred pirate ship deck at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c022",
+   "name": "Nibs",
+   "kind": "person",
+   "prompt": "A boy of about eight, slight and wiry, with a round eager face, tousled light-brown hair falling over his brow, and wide bright eyes. He wears a patched, slightly too-large shirt of rough cloth, a knotted neckerchief and a small wooden toy sword tucked at his belt. His expression is cheerful and a little anxious, mouth open as if about to speak, one hand raised in a half-wave. Background: a softly blurred Neverland forest clearing at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "Curly",
+   "kind": "person",
+   "prompt": "A boy of about eight, slight and wiry, with a round freckled face, tousled dark curly hair, and bright brown eyes. He wears a ragged green tunic, patched brown breeches, and a soft pointed cap, with a small wooden sword tucked at his belt. He stands half-turned, one hand raised as if pointing, his expression eager and a little sulky. Background: a leafy forest clearing at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c025",
+   "name": "Starkey",
+   "kind": "person",
+   "prompt": "A middle-aged adult man, weathered and sharp-eyed, with a lined face, a stubbly jaw, and dark hair tucked under a broad-brimmed deep tarpaulin hat, watertight, its wide brim shadowing his brow. He wears a rough dark seafaring coat with a knotted neckerchief. He stands turned slightly, one hand raised near his chest, his expression wary and tense, mouth set in a nervous grimace. Background: a misty pirate ship deck at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c019",
+   "name": "the Twins",
+   "kind": "group",
+   "prompt": "Two identical young boys of about seven, fair-skinned and slight, shown side by side from the shoulders up. Each has a round face, small nose, and bright curious eyes, with short tousled brown hair. They wear simple, worn woodland clothes: rough tunics of green and brown cloth, patched and belted, with bare necks and no shoes visible. Their expressions are eager and slightly mischievous, one leaning forward while the other mirrors him, hands loosely clasped or resting at their sides. Background: a leafy Neverland forest clearing at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c018",
+   "name": "the redskins",
+   "kind": "group",
+   "prompt": "Three or four adult warriors of a Neverland tribe, mixed genders, standing shoulder to shoulder in a head-and-shoulders group portrait. They have warm brown skin, strong calm faces, dark eyes, and long straight black hair; one wears a single feather. They are dressed in simple fringed deerskin tunics with beadwork, one holding a wooden bow and another a stone-tipped spear. Their expressions are watchful and proud, bodies turned slightly toward the viewer. Background: a softly blurred forest clearing at dawn. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c044",
+   "name": "Jane",
+   "kind": "person",
+   "prompt": "A young girl of about ten, with a round face, fair skin and large curious eyes, her expression an odd inquiring look as she tilts her head slightly. Her dark hair is tied back simply with a ribbon. She wears a plain high-necked white nightgown with a soft collar, hands clasped lightly in front of her, shoulders turned toward the viewer in a gentle, questioning pose. Background: a dim nursery at night with a single candle. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c034",
+   "name": "Tiger Lily",
+   "kind": "person",
+   "prompt": "A beautiful young woman with a proudly erect posture, standing tall and poised. She has a warm brown complexion, long straight black hair falling past her shoulders, dark expressive eyes, and a calm, dignified expression. She wears a simple fringed buckskin dress with beadwork at the neckline, a single feather in her hair, and holds a slender bow at her side. Head-and-shoulders portrait, facing forward. Background: softly blurred forest clearing at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c036",
+   "name": "the crocodile",
+   "kind": "creature",
+   "prompt": "A large female crocodile shown full-body, with a long powerful body, rough scaly hide, heavy tail, and strong clawed legs. Her jaws are slightly open to show rows of teeth, and her eyes are fixed forward in a steady, patient stare. She rests low on the ground, head raised, body angled as if listening and waiting. A small round clock is visible inside her open mouth, hinting at the ticking she carries. Background: still dark water near a pirate ship. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c037",
+   "name": "the mermaids",
+   "kind": "creature",
+   "prompt": "Three mermaids shown full-body in a head-and-shoulders-style group portrait, each a young female sea creature with pale luminous skin, long flowing hair in shades of green and gold, and large bright eyes. Their upper bodies are modestly dressed and graceful, their lower halves shimmering fish tails. They wear simple woven shell and pearl ornaments, and their expressions are lovely but cool and unfriendly, one reaching out a hand as if to pull someone into the water. Background: a softly blurred moonlit lagoon with rocks. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Liza",
+   "kind": "person",
+   "prompt": "A very small young woman, a maid, shown head and shoulders. She has a plain round face, small dark eyes, and brown hair tucked under a white maid's cap. She wears a long dark skirt and a white apron over a high-necked blouse. Her expression is scornful, one brow raised, lips pursed, chin lifted in contempt. Her hands are folded at her waist, and she stands stiffly, looking down her nose. Background: a softly blurred dim nursery with a wash-stand. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c039",
+   "name": "the Never bird",
+   "kind": "creature",
+   "prompt": "A great white bird shown full-body, her plumage soft and bright, wings spread wide in a flustered, impatient pose. Her dark eyes are sharp and her beak slightly open as if scolding, giving her a very short temper. Beneath her, a woven nest holds two large white eggs. Her feathers are ruffled from struggling against the tide, and her head is turned toward the viewer with an indignant, determined expression. Background: a misty lagoon rock at dusk. Style: Edwardian storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  }
+ ]
+}

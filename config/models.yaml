@@ -1,0 +1,100 @@
+# Per-stage model choice. The first model that works is used; the rest are fallbacks
+# (tried on 404 / "model not found" / repeated 5xx). Free (`:free`) models change often —
+# check https://openrouter.ai/models before a big run.
+#
+# Prices noted are $/M tokens (input / output) from OpenRouter on 2026-12-05.
+
+providers:
+  openrouter:
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    # Free (:free) models: 20 req/min; 50 req/day (<$10 ever purchased) or 1000 req/day (>=$10).
+    requests_per_minute_free: 20
+    # Paid models: no OpenRouter per-minute cap for accounts with credit; stay polite.
+    requests_per_minute: 300
+  local:
+    base_url_env: LOCAL_LLM_BASE_URL
+    api_key: "local"
+    requests_per_minute: 600
+
+defaults:
+  temperature: 0.2
+  max_tokens: 8000
+  timeout_s: 600   # whole-book S0/S6 calls on 700k-token books can go quiet for over 5 min
+  max_retries: 6
+  # Models that reject `temperature` (with require_parameters the request would 404). Prefix match.
+  no_temperature: [anthropic/claude-haiku-5, anthropic/claude-sonnet-5, anthropic/claude-opus-5]
+
+stages:
+  # Model specs: "openrouter:<model>@<provider tag>". The provider tag is pinned manually to the
+  # cheapest endpoint that supports structured outputs (see `bookgraph providers`); OpenRouter is
+  # not allowed to fall back to pricier providers. The next spec in a list is the explicit fallback.
+  smoke:            # used by `bookgraph llm-test`
+    models:
+      - openrouter:openrouter/free
+      - openrouter:deepseek/deepseek-v4.1-flash@baidu/fp8
+  s0_cast:          # whole-book cast list (needs long context)
+    max_tokens: 64000   # 32000 ran out on long books: Nemotron spent it all on reasoning (Les Miserables, Middlemarch)
+    extra:
+      reasoning: {effort: low}
+    models:
+      # Peter Pan probe (2026-12-06): nemotron 45 chars (best recall, ~4 min);
+      # haiku 35 chars, clean, 13 s, $0.01; gpt-5-nano 25 + hallucinations;
+      # deepseek-v4.1-flash and gemini-2.5-flash-lite degenerate (looping output)
+      - openrouter:nvidia/nemotron-3.5-super-vl:free@nvidia   # free
+      - openrouter:anthropic/claude-haiku-5.5@google-vertex/global   # 0.10 / 0.50
+  s1_extract:       # per-chunk extraction
+    max_tokens: 12000
+    extra:
+      reasoning: {enabled: false}
+    models:
+      # Peter Pan probe, 4 chunks (2026-12-06): deepseek 100% quotes verified, richest output;
+      # haiku 100%, sparser; gpt-5-nano 93%; qwen3.5-flash ignores the schema; nemotron:free
+      # reasons past 12k tokens; gemma-4-31b:free rate-limited upstream.
+      # Provider check: baidu/fp8 100% verified, same richness, 2.8x cheaper than default routing.
+      - openrouter:deepseek/deepseek-v4.1-flash@baidu/fp8         # 0.05 / 0.20
+      - openrouter:deepseek/deepseek-v4.1-flash@deepinfra/fp8/flex # 0.112 / 0.336
+      - openrouter:anthropic/claude-haiku-5.5@google-vertex/global # 0.10 / 0.50
+  s3_resolve:       # same-character adjudication (short prompts)
+    max_tokens: 4000
+    extra:
+      reasoning: {enabled: false}
+    models:
+      - openrouter:deepseek/deepseek-v4.1-flash@baidu/fp8
+      - openrouter:anthropic/claude-haiku-5.5@google-vertex/global
+  s5_synthesize:    # per-pair relationship synthesis with citations
+    max_tokens: 4000
+    extra:
+      reasoning: {enabled: false}
+    models:
+      - openrouter:deepseek/deepseek-v4.1-flash@baidu/fp8
+      - openrouter:anthropic/claude-haiku-5.5@google-vertex/global
+  s6_refine:        # draft-and-refine over the whole book (long context)
+    max_tokens: 64000   # 32000 ran out on long books: Nemotron spent it all on reasoning (Les Miserables, Middlemarch)
+    extra:
+      reasoning: {effort: low}
+    models:
+      - openrouter:nvidia/nemotron-3.5-super-vl:free@nvidia
+      - openrouter:anthropic/claude-haiku-5.5@google-vertex/global
+  baseline_zeroshot: # chargraph-style whole-book zero-shot baseline (eval only); same model as s6_refine
+    max_tokens: 64000   # 32000 ran out on Peter Pan (13k reasoning + ~40k chars of JSON)
+    extra:
+      reasoning: {effort: low}
+    models:
+      - openrouter:nvidia/nemotron-3.5-super-vl:free@nvidia
+  portrait_prompt:  # M7: condense a character's stated appearance into an image prompt
+    max_tokens: 2000
+    extra:
+      reasoning: {enabled: false}
+    models:
+      - openrouter:deepseek/deepseek-v4.1-flash@baidu/fp8
+  portrait_review:  # M7: second-model check of portrait prompts for caricature and unsafe content
+    max_tokens: 8000   # 2000 ran out on reasoning (Anna Karenina)
+    extra:
+      reasoning: {effort: low}
+    models:
+      - openrouter:anthropic/claude-haiku-5.5@google-vertex/global
+  s6_judge:         # evidence check by a different model family than s1
+    max_tokens: 4000
+    models:
+      - openrouter:anthropic/claude-haiku-5.5@google-vertex/global

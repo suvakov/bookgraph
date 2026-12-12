@@ -1,0 +1,242 @@
+{
+ "book": "tale-of-two-cities",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c006",
+   "name": "Mr. Jarvis Lorry",
+   "kind": "person",
+   "prompt": "An elderly gentleman of about sixty, male, with a lined face and healthy colour in his cheeks, moist bright eyes and a composed, reserved expression. He wears a sleek, crisp flaxen wig set close to his head with a flat, shining surface. He is formally dressed in a worn but well-kept brown suit with large square cuffs and pocket flaps, white linen at the neck, brown stockings fitting sleek and close, and trim plain shoes with buckles. Head-and-shoulders portrait, calm upright pose, hands resting quietly. Background: a dim, orderly bank office with ledgers. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c013",
+   "name": "Doctor Manette",
+   "kind": "person",
+   "prompt": "A man of about forty-five, with a hollow, sunken cheek and cadaverous colour, an emaciated figure and hands, and a prematurely white head of confused white hair beneath dark eyebrows. His eyes are exceedingly bright and unnaturally large, haggard, and his white beard is raggedly cut but not very long. His lips and nails are pale lead-colour. He wears clothes faded to parchment-yellow, and his bearing is upright and intellectual of face. He stands with a low, grave expression, hands loosely clasped. Background: a dim, bare Parisian room with a shoemaker's bench. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 14,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c023",
+   "name": "Charles Darnay",
+   "kind": "person",
+   "prompt": "A young man of about twenty-five, well-grown and well-looking, with a sunburnt cheek and dark eye. His long dark hair is gathered in a ribbon at the back of his neck. He is plainly dressed in black or very dark grey, with a cravat and a coat, and wears boots. He has a bulk and stature that could match the wrapped passengers, and does not have a timorous air. He stands head-and-shoulders, calm and dignified, with a steady, direct gaze. Background: a softly blurred Paris prison courtyard at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c029",
+   "name": "Sydney Carton",
+   "kind": "person",
+   "prompt": "A man in his thirties, English, with a pale complexion and a careless, slovenly appearance. His long, untrimmed brown hair hangs loose around his face. He has tired, heavy-lidded eyes and a rugged air of fidelity in his expression. He wears plain English dress of the late eighteenth century: a dark coat, waistcoat and loose cravat. He is shown head and shoulders, turned slightly, with a weary, self-mocking look and a relaxed, unkempt posture. Background: a dim, smoky London tavern room at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 5,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Lucie Manette",
+   "kind": "person",
+   "prompt": "A young woman of about seventeen, short and slight with a pretty figure, a fair young face and a smooth forehead, soft blue eyes, rosy lips and a delicate, fine line of nose between the eyebrows. Her flowing golden hair is worn in long curls. She wears a plain dark dress akin to a mourning dress and a riding-cloak, holding a straw travelling-hat by its ribbon. Her expression is earnest and gentle, head slightly turned, shoulders relaxed. Background: a quiet London inn courtyard in soft daylight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "Monsieur Defarge",
+   "kind": "person",
+   "prompt": "A strongly built, bull-necked man of about thirty with a dark complexion, short crisply curling dark hair and bright good eyes, shown head and shoulders. He wears a yellow waistcoat over a shirt with sleeves rolled up above the elbows, revealing bare brown arms; no coat. His expression is watchful and resolute, jaw set, one hand resting at his waist. Background: a dim wine-shop interior in Saint Antoine. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 6,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c017",
+   "name": "Madame Defarge",
+   "kind": "person",
+   "prompt": "A stout, dark-complexioned woman of middle age, with strong features, a steady face and darkly defined eyebrows. Her dark eyes are watchful and her dark hair is tucked under a coarse red cap. She wears a rough robe carelessly over her broad frame. Her large, heavily ringed hands hold knitting, and a sharpened dagger is hidden at her waist. She sits upright, composed and intent, her gaze fixed forward. Background: a dim wine-shop in Saint Antoine. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c030",
+   "name": "Miss Pross",
+   "kind": "person",
+   "prompt": "A gaunt, wiry Englishwoman of middle years, short and tight-built, with a wild, grim, untamed appearance. Her hair is all of a red colour, and she wears a wonderful bonnet shaped like a Grenadier's wooden measure or a great Stilton cheese. She is dressed in an extraordinary tight-fitting fashion. Her face is plain and severe, her eyes sharp and watchful, and one brawny hand is raised as if guarding someone. Her expression is fierce and protective. Background: a quiet London lodging room, softly blurred. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c012",
+   "name": "The Marquis St. Evrémonde",
+   "kind": "person",
+   "prompt": "An aging aristocratic man of about sixty, slender and upright, with a face like a fine mask: transparently pale, clearly defined features, a nose slightly pinched at the top of each nostril with dints that change colour, thin too-horizontal mouth and eye lines giving a look of treachery and cruelty, an unchangeable expression. He wears a handsome dark coat with lace at the collar and cuffs, one gloved hand resting on a silver-headed cane. His pose is still and soft, like a refined tiger, head slightly tilted, eyes cold. Background: a dim stone terrace of a French chateau at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 9,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c007",
+   "name": "Jerry Cruncher",
+   "kind": "person",
+   "prompt": "A middle-aged working man, ruddy-faced and blunt-featured, with a broad blunt nose and a head raggedly bald on the crown, stiff spiky black hair standing jaggedly around it. His eyes are a surface black, set much too near together, giving a sinister expression. He wears an old three-cornered cocked hat and a great muffler wrapped around his chin and throat, descending nearly to his knees. He stands squarely, shoulders hunched, mouth set in a hoarse, wary scowl. Background: a dim cobbled street outside a bank at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c028",
+   "name": "Mr. Stryver",
+   "kind": "person",
+   "prompt": "A stout, portly man of little more than thirty who looks twenty years older, with a florid, red, bluff face and a precocious paunch. His eyes carry a wild, strained, seared marking about them. He has short, thick, receding hair and heavy brows. He wears a dark, well-cut barrister's coat with a high collar and a plain cravat, one hand resting on a rolled legal paper. His expression is loud, self-satisfied and confident, shoulders squared and chin lifted. Background: a dim, wood-panelled courtroom or law chambers. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c025",
+   "name": "John Barsad",
+   "kind": "person",
+   "prompt": "A man of about forty, about five feet nine in height, with black hair and dark eyes. His thin, long face is rather handsome, with a well-proportioned nose and a watchful, guarded expression. He wears a plain dark coat and neckcloth. He stands head-and-shoulders, turned slightly, lips parted as if speaking softly, one hand raised in a confiding gesture, his face alert and memorable. Background: a dim, smoky London tavern interior. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 11,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Pairing a dark complexion, sallow skin and an aquiline nose with a sinister look, plus a stereotyped insinuating gesture, ties menace to ethnic features. Rewritten with ordinary features and neutral expression; the character's watchfulness comes from his role."
+  },
+  {
+   "id": "c034",
+   "name": "The mender of roads",
+   "kind": "person",
+   "prompt": "A small, wiry man of about thirty-five who looks closer to sixty, with a grizzled, weathered face, deep lines and rough stubble. He wears a tattered blue cap on his head and wooden shoes, his clothes coarse and worn. He stands with composed, relaxed posture, hands at rest, with a calm, steady expression and bright, watchful eyes. Head-and-shoulders portrait, turned slightly toward the viewer. Background: a dusty country road at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 7,
+   "aspect_ratio": "4:5",
+   "reviewed": true,
+   "review": "Stereotyped manner: excessive, hand-waving gesturing and a grinning expression read as a caricature of a French peasant. Rewritten with composed posture and a calm expression; age, build, cap, shoes, clothing and watchful eyes kept."
+  },
+  {
+   "id": "c020",
+   "name": "Mrs. Cruncher",
+   "kind": "person",
+   "prompt": "A middle-aged working-class English woman, round-faced and weary, with pale skin and tired grey eyes. Her brown hair is pulled back plainly under a modest linen cap. She wears a faded dark wool gown with a white kerchief at the neck, sleeves rolled to the elbow. Her hands are clasped together in front of her chest as if in prayer, shoulders slightly bowed, expression meek and gentle. Background: a dim, plain London lodging room. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c040",
+   "name": "The Vengeance",
+   "kind": "person",
+   "prompt": "A short, rather plump middle-aged French woman with a round face, ruddy cheeks and small sharp dark eyes, her brown hair pinned up under a plain white linen cap. She wears a coarse dark-red woolen dress with a crossed shawl and a wooden knitting needle tucked at her waist. Her expression is fierce and eager, mouth open as if shouting, one fist raised in a defiant pose. Background: a crowded revolutionary street with blurred faces. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c045",
+   "name": "Little Lucie",
+   "kind": "person",
+   "prompt": "A young girl of about six or seven, with a blooming cheek, golden hair falling in soft curls to her shoulders, and blue eyes. She wears a simple pale muslin dress with a modest ribbon at the neck, and holds a small cloth doll against her chest. Her expression is gentle and trusting, her head slightly tilted, one hand raised as if reaching toward someone. Background: a quiet sunlit garden with soft green hedges. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 3,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c035",
+   "name": "Jacques Three",
+   "kind": "person",
+   "prompt": "A lean, hungry-faced man of middle age, with hollow cheeks, sharp cheekbones and restless dark eyes. His thin lips are slightly parted, and one hand is raised with fingers perpetually hovering about his lips, as if craving something. He wears a plain, dark, threadbare coat of the revolutionary period, a rough shirt and a neckerchief, his hair unkempt and pulled back. His expression is eager and unsettling, head tilted forward in a watchful, predatory pose. Background: a dim, smoky revolutionary tribunal hall. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c032",
+   "name": "Monsieur Gabelle",
+   "kind": "person",
+   "prompt": "A small, wiry middle-aged French man with a narrow, weathered face, dark watchful eyes and a thin mouth set in a wary, resentful expression. His hair is short and greying at the temples. He wears a plain dark coat of sober cut, a waistcoat and a white cravat, with a quill and folded papers held in one hand. He stands upright, shoulders slightly tense, head-and-shoulders view. Background: a dim village post-house with shuttered windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c021",
+   "name": "Young Jerry",
+   "kind": "person",
+   "prompt": "A thin, lath-like boy of about twelve with a narrow, sharp-featured face and eyes set close together, twinkling and restlessly watchful. His head is topped with tenderer spikes of short, upright hair. He wears a plain, slightly worn dark coat and a simple neckcloth of the period, standing with shoulders squared and a curious, eager half-smile, one hand raised as if about to ask a question. Background: a dim cobblestone street at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c024",
+   "name": "Mr. Attorney-General",
+   "kind": "person",
+   "prompt": "A middle-aged English barrister, male, with a full powdered wig of tight white curls framing a broad, clean-shaven face, heavy dark eyebrows and sharp, narrowed eyes. He wears a black gown over a dark coat with a white cravat, standing head-and-shoulders, one hand raised slightly as if addressing a court, his expression stern, confident and accusing. Background: a dim, crowded Old Bailey courtroom. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c048",
+   "name": "The jury (Old Bailey)",
+   "kind": "group",
+   "prompt": "Four jurors of a mixed jury, three men and one woman, seated shoulder to shoulder in a row. The men wear plain dark coats with white cravats, one older with grey hair and a stern lined face, one younger with a sharp narrow face and watchful eyes, one heavy-set with a ruddy complexion and a set jaw. The woman wears a dark bonnet and a plain shawl, her lips pressed thin. All look toward the viewer with grave, assessing expressions, hands folded or resting on a wooden rail. Background: a dim panelled courtroom with high windows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "The guard",
+   "kind": "person",
+   "prompt": "A middle-aged English man, weathered face, short dark hair, thick sideburns, sharp watchful eyes, sturdy build, wearing a heavy dark greatcoat with a high collar, a wide-brimmed hat, and a leather belt; he holds a lantern in one hand and a blunderbuss in the other, standing alert with a suspicious, wary expression, head turned as if listening to the road. Background: a misty road at night beside a mail coach. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c015",
+   "name": "Gaspard",
+   "kind": "person",
+   "prompt": "A gaunt, weathered peasant man of about forty, his head mostly out of a squalid nightcap, a tall figure with a lean, stooped build. His face is hollow-cheeked and stubbled, with dark, grief-shadowed eyes and a grim, set mouth. He wears a coarse, patched brown tunic and a rough neckerchief. His expression is weary and defiant, shoulders squared, one hand clenched at his chest. Background: a squalid, shadowed street in Saint Antoine. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c046",
+   "name": "The President (Tribunal)",
+   "kind": "person",
+   "prompt": "A middle-aged French man, clean-shaven with a stern, heavy-jawed face, dark eyes and thick dark hair swept back under a plain dark tricorne hat. He wears a sober dark coat with a white cravat and a tricolor cockade pinned to his lapel. He sits upright, one hand resting on a small brass handbell, the other raised slightly as if calling for order. His expression is cold, severe and inflexible. Background: a dim revolutionary courtroom with blurred benches. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c059",
+   "name": "The peasant boy",
+   "kind": "person",
+   "prompt": "A handsome young peasant boy of not more than seventeen, with a pale, drawn face, dark eyes and short dark hair, lying propped up on one elbow. He wears a coarse, worn brown peasant shirt, torn at the shoulder, and a dark cloak over his chest. One hand rests near his wound, the other lifted slightly. His expression is pained but resolute, lips parted as if speaking. Background: a dim, candle-lit peasant cottage at night. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

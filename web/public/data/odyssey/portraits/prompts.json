@@ -1,0 +1,240 @@
+{
+ "book": "odyssey",
+ "style": "storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting",
+ "backend": "openrouter",
+ "model": "black-forest-labs/flux-3-1-image",
+ "provider": "black-forest-labs",
+ "settings": {
+  "resolution": "1K",
+  "quality": "low",
+  "output_format": "jpeg"
+ },
+ "price_per_image": 0.0075,
+ "portraits": [
+  {
+   "id": "c005",
+   "name": "Ulysses",
+   "kind": "person",
+   "prompt": "A middle-aged man, powerfully built with strong thighs, calves, hands and neck, broad chest and shoulders, and mighty arms. His head is bald, with all his hair gone, and his face is comely and good looking, though weathered. He has a keen blade hanging by his thigh. He stands head-and-shoulders, expression resolute and weary, one brawny hand resting near the blade. Background: a rocky Mediterranean shore at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c019",
+   "name": "Telemachus",
+   "kind": "person",
+   "prompt": "A young man of about twenty, tall and well built, with a fine, smart-looking face and a clear, alert gaze. His head shape and dark hair resemble his father's, and his eyes carry the same steady expression. He wears a simple belted tunic of woven wool in muted earth tones, a cloak over one shoulder, and plain leather sandals; his hands are strong and well formed. He stands upright, one hand resting on a bronze-tipped spear, his expression composed and resolute. Background: a stone hall on a windy island, soft daylight. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c001",
+   "name": "the suitors",
+   "kind": "group",
+   "prompt": "A group of three or four adult men of noble birth, standing shoulder to shoulder in a head-and-shoulders portrait. They wear fine woolen and linen tunics in muted earth tones with simple bronze clasps, their hair and beards neatly kept. Their faces are ordinary and dignified, with calm, watchful expressions and neutral poses; one rests a hand on a bronze cup, another on a folded cloak. No weapons are drawn. Background: a softly blurred great hall with stone walls. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c020",
+   "name": "Penelope",
+   "kind": "person",
+   "prompt": "A dignified adult woman, queen of a Greek island household, shown head and shoulders. Her face is calm and beautiful, with a grave, watchful expression and steady eyes; her dark hair is gathered back simply. She wears a plain woven woolen gown with a modest neckline and a small headband, and holds a handloom shuttle in one hand. Her pose is upright and composed, as one who waits and keeps her own counsel. Background: a shadowed stone hall with a loom and olive-wood beams. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c013",
+   "name": "Minerva",
+   "kind": "creature",
+   "prompt": "A tall, dignified adult woman with a calm, wise face, clear grey eyes and a composed expression. Her hair is gathered in a simple classical knot. She wears a plain, flowing pale robe with a woven border and a small cloak over one shoulder, and holds a slender bronze-tipped spear upright in one hand. Her pose is upright and serene, head slightly turned as if listening. Background: softly blurred olive grove above a distant sea. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c002",
+   "name": "Jove",
+   "kind": "creature",
+   "prompt": "A mature, bearded male deity with a strong, dignified face, deep-set dark eyes and thick wavy hair and beard, seated in a calm, commanding pose. He wears a simple classical robe with a mantle over one shoulder, and holds a small pair of scales in one hand. His expression is grave and thoughtful, as one who weighs the deeds of mortals. Background: softly blurred clouds and distant mountain peaks. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c204",
+   "name": "Eumaeus",
+   "kind": "person",
+   "prompt": "A middle-aged Greek man with a weathered, sun-browned face, short dark hair and a close-cropped beard, kind dark eyes and a sturdy build with brawny shoulders. He wears a simple coarse woolen tunic in earthy brown, a leather belt and a rough cloak fastened at one shoulder. He holds a wooden staff in one hand and a small clay bowl in the other. His expression is warm and watchful, his pose relaxed and upright. Background: a rustic stone farmyard with olive trees. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c033",
+   "name": "Antinous",
+   "kind": "person",
+   "prompt": "A young adult man of athletic build, with a strong, handsome face, dark hair neatly trimmed, and dark eyes. He wears a fine linen tunic with a woven belt and a simple bronze brooch at the shoulder, and holds a shallow wine cup in one hand. His expression is haughty and self-satisfied, chin lifted, one shoulder turned forward in a confident, insolent pose. Background: a sunlit Greek palace hall with stone columns. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c030",
+   "name": "Menelaus",
+   "kind": "person",
+   "prompt": "A middle-aged adult man of regal bearing, with a broad, kindly face, a short beard, and warm observant eyes. His hair is dark and neatly kept. He wears a simple bronze-age tunic with a cloak pinned at the shoulder, and stands in a relaxed, welcoming pose with one hand open in greeting. His expression is compassionate and attentive, as of a gracious host. His feet are comely and bare. Background: a softly lit Spartan hall with columns and hangings. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 1,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c100",
+   "name": "Alcinous",
+   "kind": "person",
+   "prompt": "A mature, dignified middle-aged king with a broad, weathered face, a short grey beard and calm dark eyes, his hair cropped close. He is broad-shouldered and upright, wearing a simple heavy woollen tunic with a plain bronze clasp at the shoulder and a plain cloak. He stands with one hand resting on a carved wooden staff, his expression attentive and hospitable, his head slightly turned as if listening to a guest. Background: a softly blurred torch-lit stone hall with benches. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c006",
+   "name": "Neptune",
+   "kind": "creature",
+   "prompt": "A mature, powerfully built male sea deity with a broad weathered face, thick beard and flowing dark hair, shown from the shoulders up. He has deep-set stern eyes and a heavy brow, and wears a simple draped robe of sea-green cloth with a plain clasp at the shoulder. One hand grips a three-pronged fishing spear of dark metal. His expression is angry and commanding, his head turned slightly as if watching a distant ship. Background: a stormy sea horizon under dark clouds. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c036",
+   "name": "Euryclea",
+   "kind": "person",
+   "prompt": "An elderly Greek woman of dignified bearing, seen head and shoulders: a lined, kindly face with soft wrinkles, grey hair drawn back under a plain linen headscarf, calm dark eyes, and a sturdy frame. She wears a simple homespun wool tunic in muted earth tones with a woven shawl over her shoulders, and holds a small washing basin and folded cloth. Her expression is warm and watchful, her head slightly tilted as if listening, one hand resting on the basin rim. Background: a dim stone hall of an ancient household. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c097",
+   "name": "the Phaeacians",
+   "kind": "group",
+   "prompt": "Three or four prosperous seafaring islanders, men and women of middle age, standing together in a head-and-shoulders group portrait. They have weathered, sun-browned faces, clear eyes, and simple, neatly kept hair. Their build is sturdy and upright. They wear plain, well-made tunics and cloaks in muted sea blues, ochres, and undyed wool, with a bronze clasp or two. One holds a coiled rope, another a small wooden cup. Their expressions are calm, welcoming, and dignified, and their poses are open and neutral. Background: a sunlit stone harbor with calm sea beyond. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c024",
+   "name": "Laertes",
+   "kind": "person",
+   "prompt": "An elderly man with a grey head and grey hair, his face and figure showing the noble birth of a former lord, now dressed in a dirty, patched and shabby old shirt with sleeves of leather, his legs bound round with thongs of oxhide, and a goat skin cap on his head. He stands head-and-shoulders, weathered and sorrowful but dignified, one hand resting on a wooden staff, gazing steadily forward. Background: a bare stone farm courtyard under grey sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 8,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c034",
+   "name": "Eurymachus",
+   "kind": "person",
+   "prompt": "A robust adult Greek man with a smooth, handsome face, dark eyes, and short black hair, wearing a fine bronze-colored tunic and a simple cloak clasped at the shoulder. He holds a shallow gold drinking cup in one hand, his expression a confident, ingratiating half-smile, head slightly tilted as if flattering a listener. His pose is relaxed but watchful, shoulders turned toward the viewer. Background: a sunlit palace hall with blurred columns. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c008",
+   "name": "Agamemnon",
+   "kind": "person",
+   "prompt": "A mature adult man, kingly and weathered, with a broad face, short dark beard and close-cropped dark hair. His eyes are sorrowful and hollow, and he has a sturdy, broad-shouldered build. He wears a simple bronze-studded tunic and a plain dark cloak, with a bronze sword hilt at his shoulder. His expression is grieving and pleading, one arm stretched out as if in entreaty, the other hand pressed to his chest. Background: a dim, misty underworld hall of shadows. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c031",
+   "name": "Nestor",
+   "kind": "person",
+   "prompt": "An elderly man with a weathered, dignified face, deep-set eyes and a full white beard, his hair thinning and grey. He has a sturdy, broad-shouldered build and wears a simple woolen chiton in muted earth tones, pinned at the shoulders with a bronze fibula, and a plain cloak. He holds a shallow libation cup in one hand, the other raised in a calm gesture of welcome. His expression is warm and thoughtful, head slightly tilted as if listening. Background: a sunlit stone hall with columns. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c137",
+   "name": "Circe",
+   "kind": "creature",
+   "prompt": "A graceful immortal woman in her prime, with a calm, knowing face and long dark hair flowing loose over her shoulders. She wears a flowing ankle-length gown of deep red and gold, a woven shawl over one arm, and holds a slender wand in one hand. Her expression is composed and watchful, her head slightly turned, one hand raised in a quiet gesture of greeting. Background: a sunlit stone hall with bronze and tapestries. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c007",
+   "name": "Calypso",
+   "kind": "creature",
+   "prompt": "A graceful, ageless woman with a calm, beautiful face, dark hair dressed in long curls like black candles falling over her shoulders, and clear, steady eyes. She wears a simple flowing white robe with a woven belt and a light shawl, and holds a small wooden cup in one hand. Her expression is proud and wistful, her pose composed and turned slightly aside. Background: a sunlit island cave opening onto the sea. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c214",
+   "name": "Melanthius",
+   "kind": "person",
+   "prompt": "A middle-aged Greek man, weathered and lean from life outdoors, with a sun-browned face, a short dark beard, and deep-set dark eyes. He wears a coarse woolen chiton in undyed brown, a goatskin cloak over one shoulder, and a leather belt; a wooden goatherd's staff is held in one hand. His expression is sullen and wary, shoulders slightly hunched, head turned as if glancing back along a road. Background: a dusty hillside path under a pale sky. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c102",
+   "name": "Nausicaa",
+   "kind": "person",
+   "prompt": "A young woman of marriageable age with a lovely, goddess-like face and graceful figure, her hair gathered in a simple knot with a few loose curls. She wears a plain, flowing ankle-length linen dress with a woven belt and a light shawl over her shoulders. Her expression is calm and steady, her posture upright and poised, one hand resting lightly on the folds of her dress. Background: a sunlit riverbank with reeds and calm water. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c016",
+   "name": "Polyphemus",
+   "kind": "creature",
+   "prompt": "A gigantic male Cyclops, far larger than any human, with a single round eye set in the middle of his broad forehead. His face is rugged and mountain-like, with heavy brows and a thick beard. He has a huge, heavy paunch and a massive build. He wears a rough, simple tunic of coarse wool, and holds a large wooden cup. His expression is sullen and fierce, his mouth open as if shouting, one hand raised. Background: a dim, rocky cave entrance. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 4,
+   "aspect_ratio": "1:1",
+   "reviewed": true
+  },
+  {
+   "id": "c072",
+   "name": "Helen",
+   "kind": "person",
+   "prompt": "A woman of mature years, lovely as the goddess Diana, with a serene oval face, clear eyes and smooth skin. Her hair is dressed in long curls like black candles, falling to her shoulders. She wears a flowing embroidered robe of rich fabric, a golden diadem and a simple necklace. Her expression is calm and gracious, one hand raised in a gentle gesture of welcome, the other holding a folded embroidered robe. Background: a sunlit hall in Sparta with soft columns. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 2,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c054",
+   "name": "Pisistratus",
+   "kind": "person",
+   "prompt": "A young unmarried man of about twenty, beardless, with a smooth oval face, warm brown eyes and short dark hair. He has a lean, athletic build and wears a simple belted woolen tunic in muted earth tones with a plain bronze clasp at the shoulder. He stands with a calm, courteous expression, one hand resting on a short chariot rein, the other open in a welcoming gesture. Background: a sunlit stone courtyard of a Greek palace. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  },
+  {
+   "id": "c228",
+   "name": "Philoetius",
+   "kind": "person",
+   "prompt": "A middle-aged Greek man with a weathered, sun-browned face, short dark hair and a close-cropped beard, broad-shouldered and sturdy. He wears a plain, coarse woolen tunic in undyed brown, belted at the waist, with a leather strap over one shoulder. His hands are calloused; one rests on a wooden staff. He looks out with a steady, loyal, slightly sorrowful expression, head-and-shoulders pose. Background: a rustic stone farmyard at dusk. Style: storybook illustration, watercolour and pen-and-ink, soft muted colours, fine linework, plain warm paper texture, gentle lighting.",
+   "stated_details": 0,
+   "aspect_ratio": "4:5",
+   "reviewed": true
+  }
+ ]
+}

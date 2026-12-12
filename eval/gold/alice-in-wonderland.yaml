@@ -1,0 +1,114 @@
+# Gold set: Alice's Adventures in Wonderland (Lewis Carroll, Gutenberg #11).
+# Drafted by Claude from knowledge of the book, NOT from pipeline output; please correct by hand.
+# Format as in peter-pan.yaml.
+
+book: alice-in-wonderland
+
+characters:
+  - {name: Alice}
+  - {name: White Rabbit, aliases: [the White Rabbit, the Rabbit, W. Rabbit]}
+  - {name: the Mouse, aliases: [Mouse]}
+  - {name: the Dodo, aliases: [Dodo]}
+  - {name: the Lory, aliases: [Lory]}
+  - {name: the Eaglet, aliases: [Eaglet]}
+  - {name: the Duck, aliases: [Duck]}
+  - {name: Bill the Lizard, aliases: [Bill, the Lizard]}
+  - {name: Pat}
+  - {name: the puppy, aliases: [puppy]}
+  - {name: the Caterpillar, aliases: [Caterpillar]}
+  - {name: the Pigeon, aliases: [Pigeon]}
+  - {name: the Fish-Footman, aliases: [Fish-Footman]}
+  - {name: the Frog-Footman, aliases: [Frog-Footman]}
+  - {name: the Duchess, aliases: [Duchess]}
+  - {name: the cook, aliases: [cook, the Duchess's cook]}
+  - {name: the baby, aliases: [baby, the pig]}
+  - {name: the Cheshire Cat, aliases: [Cheshire Cat, Cheshire Puss, the Cat]}
+  - {name: the March Hare, aliases: [March Hare]}
+  - {name: the Hatter, aliases: [Hatter]}
+  - {name: the Dormouse, aliases: [Dormouse]}
+  - {name: the Queen of Hearts, aliases: [the Queen, Queen]}
+  - {name: the King of Hearts, aliases: [the King, King]}
+  - {name: the Knave of Hearts, aliases: [the Knave, Knave]}
+  - {name: Two}
+  - {name: Five}
+  - {name: Seven}
+  - {name: the executioner, aliases: [executioner]}
+  - {name: the Gryphon, aliases: [Gryphon]}
+  - {name: the Mock Turtle, aliases: [Mock Turtle]}
+  - {name: the soldiers, group: true, aliases: [soldiers]}
+  - {name: the jury, group: true, aliases: [jury, the jurors, jurors]}
+  - {name: the guinea-pigs, group: true, aliases: [guinea-pigs]}
+  - {name: Alice's sister, aliases: [her sister]}
+  - {name: Dinah}
+
+# optional = names that only occur inside poems, songs, lessons or stories told within the story,
+#   unnamed crowds, and alternative group names for scored characters. Applied the same way to every system.
+optional:
+  [Pope, Edwin, Morcar, Edgar Atheling, Fury, the cur, the youth, the Snail, Snail, the Porpoise, Porpoise,
+   the Shark, Shark, Tortoise, the Tortoise, Drawling-master, the Drawling-master, the Eel, the Lobster-Quadrille,
+   the three gardeners, the gardeners, Elsie, Lacie, Tillie, Mabel, Ada, Mary Ann, William the Conqueror,
+   Father William, the old Crab, the young Crab, the Magpie, the Canary, the lobsters, the whiting, Shakespeare,
+   the Classics master, the Owl, the Panther, the royal children, the guests, the courtiers,
+   the officers of the court, the Lobster, the Rabbit-Hole, the birds, the animals, the pack of cards,
+   the Duck and the Dodo, Edwin and Morcar, Stigand, Pepper]
+
+relations:
+  # Alice's encounters
+  - {a: Alice, b: White Rabbit, types: [acquaintances, other, master_servant, leader_follower], tier: 1}
+  - {a: Alice, b: the Mouse, types: [acquaintances, other], tier: 1}
+  - {a: Alice, b: the Dodo, types: [acquaintances, other], tier: 2}
+  - {a: Alice, b: the Lory, types: [acquaintances, rivals, other], tier: 2}
+  - {a: Alice, b: the Caterpillar, types: [acquaintances, mentor_student, other], tier: 1}
+  - {a: Alice, b: the Pigeon, types: [enemies, acquaintances, other], tier: 2}
+  - {a: Alice, b: the Duchess, types: [acquaintances, other], tier: 1}
+  - {a: Alice, b: the Cheshire Cat, types: [acquaintances, friends, mentor_student, other], tier: 1}
+  - {a: Alice, b: the Hatter, types: [acquaintances, rivals, other], tier: 1}
+  - {a: Alice, b: the March Hare, types: [acquaintances, rivals, other], tier: 1}
+  - {a: Alice, b: the Dormouse, types: [acquaintances, other], tier: 2}
+  - {a: Alice, b: the Queen of Hearts, types: [enemies, acquaintances, other], tier: 1}
+  - {a: Alice, b: the King of Hearts, types: [acquaintances, other], tier: 2}
+  - {a: Alice, b: the Gryphon, types: [acquaintances, friends, other], tier: 1}
+  - {a: Alice, b: the Mock Turtle, types: [acquaintances, friends, other], tier: 1}
+  - {a: Alice, b: Bill the Lizard, types: [other, enemies, acquaintances], tier: 2}
+  - {a: Alice, b: the puppy, types: [acquaintances, other], tier: 2}
+  - {a: Alice, b: Dinah, types: [owner_pet], tier: 1}
+  - {a: Alice, b: Alice's sister, types: [siblings], tier: 1}
+  - {a: Alice, b: the baby, types: [acquaintances, other, parent_child], tier: 2}
+  - {a: Alice, b: the Frog-Footman, types: [acquaintances, other], tier: 2}
+  - {a: Alice, b: [Two, Five, Seven, the three gardeners], types: [allies, acquaintances, other], tier: 2}
+  - {a: Alice, b: the cook, types: [acquaintances, enemies, other], tier: 2}
+  # the court
+  - {a: the Queen of Hearts, b: the King of Hearts, types: [spouses], tier: 1}
+  - {a: the Queen of Hearts, b: the Knave of Hearts, types: [master_servant, leader_follower, enemies], tier: 1}
+  - {a: the King of Hearts, b: the Knave of Hearts, types: [master_servant, leader_follower, enemies, other], tier: 1}
+  - {a: the Queen of Hearts, b: the Duchess, types: [enemies, acquaintances], tier: 2}
+  - {a: the Queen of Hearts, b: the Cheshire Cat, types: [enemies], tier: 2}
+  - {a: the King of Hearts, b: the Cheshire Cat, types: [enemies, acquaintances], tier: 2}
+  - {a: the Queen of Hearts, b: [Two, Five, Seven, the three gardeners], types: [master_servant, leader_follower, enemies], tier: 2}
+  - {a: the Queen of Hearts, b: the executioner, types: [master_servant, leader_follower], tier: 2}
+  - {a: the King of Hearts, b: the executioner, types: [master_servant, leader_follower], tier: 2}
+  - {a: the Queen of Hearts, b: the Hatter, types: [enemies, acquaintances], tier: 2}
+  - {a: the King of Hearts, b: the Hatter, types: [acquaintances, enemies, other], tier: 2}
+  - {a: the Queen of Hearts, b: the soldiers, types: [leader_follower, master_servant], tier: 2}
+  - {a: the King of Hearts, b: the jury, types: [leader_follower, other], tier: 2}
+  - {a: the Queen of Hearts, b: the Gryphon, types: [master_servant, leader_follower, acquaintances], tier: 2}
+  - {a: White Rabbit, b: the Queen of Hearts, types: [master_servant, leader_follower], tier: 1}
+  - {a: White Rabbit, b: the King of Hearts, types: [master_servant, leader_follower], tier: 2}
+  - {a: White Rabbit, b: the Duchess, types: [master_servant, acquaintances], tier: 2}
+  - {a: White Rabbit, b: Bill the Lizard, types: [master_servant], tier: 2}
+  - {a: White Rabbit, b: Pat, types: [master_servant], tier: 2}
+  - {a: Two, b: Five, types: [allies, rivals, acquaintances], tier: 2}
+  - {a: Five, b: Seven, types: [allies, rivals, acquaintances], tier: 2}
+  # the Duchess's house
+  - {a: the Duchess, b: the baby, types: [parent_child], tier: 1}
+  - {a: the Duchess, b: the cook, types: [master_servant], tier: 1}
+  - {a: the Duchess, b: the Frog-Footman, types: [master_servant], tier: 2}
+  - {a: the Frog-Footman, b: the Fish-Footman, types: [acquaintances, other], tier: 2}
+  - {a: the Duchess, b: the Cheshire Cat, types: [owner_pet], tier: 2}
+  # the tea party and the sea
+  - {a: the Hatter, b: the March Hare, types: [friends, allies], tier: 1}
+  - {a: the Hatter, b: the Dormouse, types: [friends, acquaintances], tier: 1}
+  - {a: the March Hare, b: the Dormouse, types: [friends, acquaintances], tier: 1}
+  - {a: the Gryphon, b: the Mock Turtle, types: [friends], tier: 1}
+  # the pool of tears
+  - {a: the Mouse, b: the Dodo, types: [acquaintances, other], tier: 2}
